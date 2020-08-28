@@ -7,4 +7,4 @@ The Vanilla Expanded Framework is a code library that adds some shared behaviour
 Right now, the Vanilla Expanded Framework has all these sub-libraries, which will be explained in detail in this Wiki:
 
 - [Item Processor](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Item-Processor-Basics): defines code for buildings that take 1 to 3 items as input and produce an output
-- Cuisine: defines code for cooking, brewing, plants and fishing mods
+- [Cuisine](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Cuisine-Basics): defines code for cooking, brewing, plants and fishing mods
