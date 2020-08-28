@@ -4,6 +4,7 @@ Most of the code in the cuisine mods (Cooking, Brewing, Plants and Fishing) is v
 
 * [Cuisine Comp Classes](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Cuisine-Comp-Classes), several classes that can be accessed through XML to give certain behaviours to items
 * [Hediff causing Thought](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Hediff-causing-Thought), a system to make ingredients produce a thought, and then that thought immediately cause a hediff in the pawn
+* [Hediff while having Thought](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Hediff-while-having-Thought), a Hediff comp class that checks the pawn every 10 seconds to see if it has a Thought, and when the Thought ends, destroys the Hediff
 
 # How do I use this code?
 
