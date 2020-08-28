@@ -8,3 +8,5 @@
 * [CombinationDef](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CombinationDef)
 
 # Cuisine
+
+* [Cuisine Basics](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Cuisine-Basics)
