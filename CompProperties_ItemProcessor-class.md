@@ -1,6 +1,7 @@
 The CompProperties_ItemProcessor class is the heart of the Item Processor code. You add it in XML to a Building, and you can define all its variables there. A lot of possible machine combinations are possible, and it is all well commented in the code. We copy here all this code so it can serve as a reference:
 
 `
+
 using Verse;
 
 namespace ItemProcessor
@@ -12,7 +13,7 @@ namespace ItemProcessor
         //For 2 or 3, the process also needs a CombinationDef in XML
         //In both cases, there is a ItemAcceptedDef to define what ingredients are accepted by what building
         public int numberOfInputs = 1;
-
+`
         //This makes sense for 2 or 3 inputs, so one or two of them can be empty in CombinationDefs
         public bool acceptsNoneAsInput = false;
 
