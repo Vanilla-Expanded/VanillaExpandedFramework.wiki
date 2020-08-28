@@ -13,4 +13,4 @@ For an example of this, you can check out the ItemAcceptedDefs [of our Vanilla C
         //A list of ingredient defNames
         public List<string> items;
 
-New item accepted defs can be added via patching too. Imagine for example you want to add a new type of milk to the already existing Cheese Press in Vanilla Cooking Expanded. [You can check an example here](https://github.com/juanosarg/VanillaCookingExpanded/blob/8703c73ad585166a79f9e1a1f54be216a914691c/1.2/Patches/GeneticRimCosmicHorrorsPatch.xml#L104)
+New item accepted defs can be added via patching too. Imagine for example you want to add a new type of milk to the already existing Cheese Press in Vanilla Cooking Expanded. [You can check an example here](https://github.com/juanosarg/VanillaCookingExpanded/blob/8703c73ad585166a79f9e1a1f54be216a914691c/1.2/Patches/GeneticRimCosmicHorrorsPatch.xml#L104). NOTE that you'll also need to create a [CombinationDef](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CombinationDef) that tells the press what to do with that milk! Only adding the input wouldn't do much.
