@@ -13,7 +13,7 @@ Right now, the Vanilla Expanded Framework has all these sub-libraries, which wil
 
 First of all, you'll need to add the framework as a dependency. You do this by adding this to your mod's about.xml file:
 
-        <modDependencies>
+	<modDependencies>
 		<li>
 			<packageId>OskarPotocki.VanillaFactionsExpanded.Core</packageId>
 			<displayName>Vanilla Expanded Framework</displayName>
@@ -21,5 +21,7 @@ First of all, you'll need to add the framework as a dependency. You do this by a
 			<downloadUrl>https://github.com/AndroidQuazar/VanillaExpandedFramework</downloadUrl>
 		</li>
 	</modDependencies>
+
+It is also recommended that you add in Steam this framework mod to your list of Required Items.
 
 Then, you'll need to link the classes you want to use from your mod's XML code. Each class has a different way to use them, so we have divided this wiki into different pages explaining how to use most of them.
