@@ -1,6 +1,8 @@
 # Item Processor
 
 * [Item Processor Basics](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Item-Processor-Basics)
-* Bla bla
+* [The CompProperties_ItemProcessor class](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_ItemProcessor-class)
+* [ItemAcceptedDef](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/ItemAcceptedDef)
+* [CombinationDef](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CombinationDef)
 
-# Cooking
+# Cuisine
