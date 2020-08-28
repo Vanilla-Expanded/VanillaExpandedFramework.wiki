@@ -46,3 +46,5 @@ For an example of several CombinationDefs, you can check out [our Vanilla Cookin
         public bool differentProductsByQuality = false;
         //A list of products if this combination produces different products by quality level (it must have 7 items)
         public List<string> productsByQuality = new List<string>();
+
+New combination defs can be added via patching too. Imagine for example you want to add a new recipe that turns a new type of milk into a new type of cheese to the already existing Cheese Press in Vanilla Cooking Expanded. [You can check an example here](https://github.com/juanosarg/VanillaCookingExpanded/blob/master/1.2/Patches/GeneticRimCosmicHorrorsPatch.xml#L21). NOTE that you'll also need to create an [ItemAcceptedDef](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/ItemAcceptedDef) that allows insertion of that milk in the press! Only adding the recipe wouldn't do much.
