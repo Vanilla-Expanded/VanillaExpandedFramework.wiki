@@ -11,19 +11,13 @@ Right now, the Vanilla Expanded Framework has all these sub-libraries, which wil
 
 # How do I use the framework?
 
-First of all, you'll need to add the framework as a dependancy. You do this by adding this to your mod's about.xml file:
+First of all, you'll need to add the framework as a dependency. You do this by adding this to your mod's about.xml file:
 
-`<modDependencies>`
-		`<li>`
-			`<packageId>brrainz.harmony</packageId>`
-			`<displayName>Harmony</displayName>`
-			`<steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>`
-			`<downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>`
-		`</li>`
-		`<li>`
-			`<packageId>OskarPotocki.VanillaFactionsExpanded.Core</packageId>`
-			`<displayName>Vanilla Expanded Framework</displayName>`
-			`<steamWorkshopUrl>https://steamcommunity.com/workshop/filedetails/?id=2023507013</steamWorkshopUrl>`
-			`<downloadUrl>https://github.com/AndroidQuazar/VanillaExpandedFramework</downloadUrl>`
-		`</li>`
-	`</modDependencies>`
+       `<modDependencies>
+		<li>
+			<packageId>OskarPotocki.VanillaFactionsExpanded.Core</packageId>
+			<displayName>Vanilla Expanded Framework</displayName>
+			<steamWorkshopUrl>https://steamcommunity.com/workshop/filedetails/?id=2023507013</steamWorkshopUrl>
+			<downloadUrl>https://github.com/AndroidQuazar/VanillaExpandedFramework</downloadUrl>
+		</li>
+	</modDependencies>`
