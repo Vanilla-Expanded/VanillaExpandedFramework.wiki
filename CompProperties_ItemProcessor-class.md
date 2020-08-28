@@ -1,6 +1,7 @@
 The CompProperties_ItemProcessor class is the heart of the Item Processor code. You add it in XML to a Building, and you can define all its variables there. A lot of possible machine combinations are possible, and it is all well commented in the code. We copy here all this code so it can serve as a reference:
 
-`using Verse;
+`
+using Verse;
 
 namespace ItemProcessor
 {
