@@ -1,4 +1,6 @@
-The CompProperties_ItemProcessor class is the heart of the Item Processor code. You add it in XML to a Building, and you can define all its variables there. A lot of possible machine combinations are possible, and it is all well commented in the code. We copy here all this code so it can serve as a reference:
+The CompProperties_ItemProcessor class is the heart of the Item Processor code. You add it in XML to a Building, and you can define all its variables there. A lot of possible machine combinations are possible, and it is all well commented in the code. We copy here all this code so it can serve as a reference.
+
+Note that all the values shown here are the defaults, and they are overriden by anything fed through XML, for example <numberOfInputs>2</numberOfInputs> would override the 1. 
 
 
 
