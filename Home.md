@@ -9,7 +9,7 @@ Right now, the Vanilla Expanded Framework has all these sub-libraries, which wil
 - [Item Processor](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Item-Processor-Basics): defines code for buildings that take 1 to 3 items as input and produce an output
 - [Cuisine](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Cuisine-Basics): defines code for cooking, brewing, plants and fishing mods
 
-# How do I use the framework?
+# How do I use the framework itself?
 
 First of all, you'll need to add the framework as a dependency. You do this by adding this to your mod's about.xml file:
 
