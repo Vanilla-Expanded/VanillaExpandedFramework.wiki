@@ -2,7 +2,7 @@ The CompProperties_ItemProcessor class is the heart of the Item Processor code. 
 
 Note that all the values shown here are the defaults, and they are overriden by anything fed through XML, for example `<numberOfInputs>`2`</numberOfInputs>` would override the 1. 
 
-For an example of how to use all this, you can take a look at our [Vanilla Cooking Expanded mod here](https://github.com/juanosarg/VanillaCookingExpanded/blob/master/1.2/Defs/ThingDefs_Buildings/Buildings.xml)
+For an example of how to use all this, you can take a look at our [Vanilla Cooking Expanded mod here](https://github.com/juanosarg/VanillaCookingExpanded/blob/master/1.2/Defs/ThingDefs_Buildings/Buildings.xml#L58)
 
 
 
