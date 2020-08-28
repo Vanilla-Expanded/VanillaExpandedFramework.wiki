@@ -16,3 +16,5 @@ All the functionality of the mod is handled by three classes, that are accessibl
 * The CompProperties class, [CompProperties_ItemProcessor](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_ItemProcessor-class), that is added to the building you want to add as an item processor.
 * A new Def, [ItemAcceptedDef](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/ItemAcceptedDef), that assigns products to buildings, and slots.
 * A new Def, [CombinationDef](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CombinationDef), that defines a list of items as ingredients, and the resulting product, as well as yield. They are the "recipes" of this system.
+
+Inside the library, the namespace to access all the Item Processor classes is "ItemProcessor"
