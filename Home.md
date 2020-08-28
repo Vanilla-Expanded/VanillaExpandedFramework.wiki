@@ -13,11 +13,13 @@ Right now, the Vanilla Expanded Framework has all these sub-libraries, which wil
 
 First of all, you'll need to add the framework as a dependency. You do this by adding this to your mod's about.xml file:
 
-       `<modDependencies>
+        <modDependencies>
 		<li>
 			<packageId>OskarPotocki.VanillaFactionsExpanded.Core</packageId>
 			<displayName>Vanilla Expanded Framework</displayName>
 			<steamWorkshopUrl>https://steamcommunity.com/workshop/filedetails/?id=2023507013</steamWorkshopUrl>
 			<downloadUrl>https://github.com/AndroidQuazar/VanillaExpandedFramework</downloadUrl>
 		</li>
-	</modDependencies>`
+	</modDependencies>
+
+Then, you'll need to link the classes you want to use from your mod's XML code. Each class has a different way to use them, so we have divided this wiki into different pages explaining how to use most of them.
