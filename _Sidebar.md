@@ -13,3 +13,6 @@
 * [Cuisine Comp Classes](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Cuisine-Comp-Classes)
 * [Hediff causing Thought](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Hediff-causing-Thought)
 * [Hediff while having Thought](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Hediff-while-having-Thought)
+
+# Comps
+* [CompApparelHediffs](test)
