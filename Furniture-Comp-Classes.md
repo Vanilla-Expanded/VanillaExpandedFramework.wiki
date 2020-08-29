@@ -6,13 +6,13 @@ The Furniture module of the framework has two comp classes that can be added to 
 
 This second building needs to have:
 
-`
+
        ` <clearBuildingArea>false</clearBuildingArea>
 	<building>
 		<isEdifice>false</isEdifice>
 		<canPlaceOverWall>true</canPlaceOverWall>
 	</building>`
-`
+
 
 Or it will just delete the first one! Though maybe that's what you want, I won't judge
 
