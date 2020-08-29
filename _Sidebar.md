@@ -14,5 +14,6 @@
 * [Hediff causing Thought](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Hediff-causing-Thought)
 * [Hediff while having Thought](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Hediff-while-having-Thought)
 
-# Comps
+# VFE Core
+* [VFE Core Basics](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/VFE-Core-Basics)
 * [CompApparelHediffs](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompApparelHediffs)
