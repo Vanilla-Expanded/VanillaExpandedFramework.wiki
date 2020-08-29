@@ -1,4 +1,4 @@
-CompApparelHediffs allows you to define a list of hediffs that will be applied to the wearer and will be removed as soon as the apparel with this comp is removed. This allows the introduction of various kinds of wearable effects that affect the pawn. Example of usage:
+CompApparelHediffs allows you to define a list of hediffs that will be applied to a wearer and will be vanish as soon as the apparel with this comp is removed from the wearer. This allows the introduction of various kinds of wearable effects that affect the pawn. Example of usage:
 
 ```
 		<tickerType>Normal</tickerType>
