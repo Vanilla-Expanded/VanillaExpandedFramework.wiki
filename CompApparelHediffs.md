@@ -10,4 +10,4 @@ CompApparelHediffs allows you to define a list of hediffs that will be applied t
 			</li>
 		</comps>
 ```
-This xml block must be placed in a xml of apparel. if the list of comps is present, then you just need to add <li> node. Note: it is very important to put the ```<tickerType>Normal</tickerType>``` value in xml, since it is needed to enable the comp functionality.
+This xml block must be placed in a xml of apparel. if the list of comps is present, then you just need to add ```<li>``` node. Note: it is very important to put the ```<tickerType>Normal</tickerType>``` value in xml, since it is needed to enable the comp functionality.
