@@ -15,4 +15,4 @@
 * [Hediff while having Thought](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Hediff-while-having-Thought)
 
 # Comps
-* [CompApparelHediffs](test)
+* [CompApparelHediffs](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompApparelHediffs)
