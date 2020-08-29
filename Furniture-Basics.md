@@ -2,8 +2,8 @@
 
 The furniture module includes code shared by the Vanilla Furniture Expanded series of mods:
 
-* Furniture Comp Classes, several classes that can be accessed through XML to give certain behaviours to items
-* Furniture Thought Classes, several classes that add different Thoughts to pawns
+* [Furniture Comp Classes](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Furniture-Comp-Classes), several classes that can be accessed through XML to give certain behaviours to items
+* [Furniture Thought Classes](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Furniture-Thought-Classes), several classes that add different Thoughts to pawns
 
 # How do I use this code?
 
