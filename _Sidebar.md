@@ -1,5 +1,9 @@
 [Home](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki)
 
+# VFE Core
+* [VFE Core Basics](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/VFE-Core-Basics)
+* [CompApparelHediffs](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompApparelHediffs)
+
 # Item Processor
 
 * [Item Processor Basics](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Item-Processor-Basics)
@@ -14,6 +18,8 @@
 * [Hediff causing Thought](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Hediff-causing-Thought)
 * [Hediff while having Thought](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Hediff-while-having-Thought)
 
-# VFE Core
-* [VFE Core Basics](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/VFE-Core-Basics)
-* [CompApparelHediffs](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompApparelHediffs)
+# Furniture
+
+* [Furniture Basics](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Furniture-Basics)
+* [Furniture Comp Classes](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Furniture-Comp-Classes)
+* [Furniture Thought Classes](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Furniture-Thought-Classes)
