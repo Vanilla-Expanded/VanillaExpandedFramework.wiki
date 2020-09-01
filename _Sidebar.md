@@ -11,6 +11,10 @@
 * [ItemAcceptedDef](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/ItemAcceptedDef)
 * [CombinationDef](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CombinationDef)
 
+# Animal Behaviours
+
+* [Animal Behaviours Basics](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Behaviours-Basics)
+
 # Cuisine
 
 * [Cuisine Basics](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Cuisine-Basics)
