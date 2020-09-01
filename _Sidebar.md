@@ -3,7 +3,7 @@
 # VFE Core
 * [VFE Core Basics](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/VFE-Core-Basics)
 * [CompApparelHediffs](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompApparelHediffs)
-* [QuestNode_GetFaction]()
+* [QuestNode_GetFaction](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/QuestNode_GetFaction)
 # Item Processor
 
 * [Item Processor Basics](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Item-Processor-Basics)
