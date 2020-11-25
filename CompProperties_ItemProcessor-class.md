@@ -6,13 +6,12 @@ For an example of how to use all this, you can take a look at our [Vanilla Cooki
 
 
 
-        //Buildings can be set to a number between 1 and 3. The code ignores values outside this.
+        //Buildings can be set to a number between 1 and 4. The code ignores values outside this.
         //The process also needs a CombinationDef in XML
         //In both cases, there is a ItemAcceptedDef to define what ingredients are accepted by what building
-
         public int numberOfInputs = 1;
 
-       //This makes sense for 2 or 3 inputs, so one or two of them can be empty in CombinationDefs
+        //This makes sense for 2 or 3 inputs, so one or two of them can be empty in CombinationDefs
         public bool acceptsNoneAsInput = false;
 
         //Does the resulting product use quality levels?
@@ -20,6 +19,9 @@ For an example of how to use all this, you can take a look at our [Vanilla Cooki
 
         //Can this building automatically grab ingredients from nearby hoppers (aka auto mode)?
         public bool isAutoMachine = false;
+
+        //Is this building 100% automated, and pawns can't even bring things to it?
+        public bool isCompletelyAutoMachine = false;
 
         //Semi automatic machines don't auto grab ingredients, but ingredient only needs to be set once, and pawns will instantly bring them in without
         //a "bring ingredients" order. The machine also won't "forget" the set ingredient. WARNING: only for 1 slot machines
@@ -34,6 +36,12 @@ For an example of how to use all this, you can take a look at our [Vanilla Cooki
         //Does this building accept category recipes?
         public bool isCategoryBuilding = false;
 
+        //Does this building have the player specify output instead of input?
+        public bool isMachineSpecifiesOutput = false;
+
+        //Can this processor be "paused"
+        public bool isMachinePausable = false;
+
         //Transfer ingredients: instead of adding the inputs as ingredients, it adds the inputs' ingredients as ingredients. Yeah, confusing...
         //Example, if false, and input = Milk and output = Cheese, Cheese will have Milk as an ingredient
         //If true, and input = Uncooked Soup and output = Cooked Soup, Cooked Soup will have the same ingredients list as Uncooked Soup (for example human meat and corn)
@@ -43,6 +51,7 @@ For an example of how to use all this, you can take a look at our [Vanilla Cooki
         public string InsertFirstItemDesc = "IP_InsertFirstItemDesc";
         public string InsertSecondItemDesc = "IP_InsertSecondItemDesc";
         public string InsertThirdItemDesc = "IP_InsertThirdItemDesc";
+        public string InsertFourthItemDesc = "IP_InsertFourthItemDesc";
 
         //Custom image for choosing a new ingredient
         public string chooseIngredientsIcon = "UI/IP_NoIngredient";
@@ -111,4 +120,5 @@ For an example of how to use all this, you can take a look at our [Vanilla Cooki
         //This defines whether the building shows a progress bar
         public bool showProgressBar = false;
 
-
+        //Full auto machines specify input slots for their hoppers
+        public List<IntVec3> inputSlots = null;
