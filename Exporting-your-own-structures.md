@@ -29,7 +29,7 @@ You now need to choose a defName for this structure. Good practice is to add an 
 :warning: It is possible that no new symbols are needed, that's because a lot of vanilla symbols are already exported in this framework.
 
 You should have something looking like this (exemples are from Vanilla Faction Expanded: Mechanoid):
-> layouts <li> have been reduced for lisibilty
+> layouts `<li>` have been reduced for lisibilty
 
 ```xml
 <KCSG.StructureLayoutDef>
