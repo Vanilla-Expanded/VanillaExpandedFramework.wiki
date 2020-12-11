@@ -32,4 +32,4 @@
 
 # Custom Structure Generation
 
-* [Exporting your own structure](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Create-custom-structure-layout)
+* [Exporting your own structures](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Create-custom-structure-layout)
