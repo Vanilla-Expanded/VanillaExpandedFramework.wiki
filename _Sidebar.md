@@ -13,6 +13,10 @@
 * [ItemAcceptedDef](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/ItemAcceptedDef)
 * [CombinationDef](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CombinationDef)
 
+# Custom Structure Generation
+
+* [Exporting your own structure](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Create-custom-structure-layout)
+
 # Animal Behaviours
 
 * [Animal Behaviours Basics](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Behaviours-Basics)
