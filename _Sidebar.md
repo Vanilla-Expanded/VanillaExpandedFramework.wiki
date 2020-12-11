@@ -33,3 +33,4 @@
 # Custom Structure Generation
 
 * [Exporting your own structures](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Create-custom-structure-layout)
+* [Custom faction bases](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Custom-faction-bases)
