@@ -8,7 +8,7 @@ With it you can:
 
 ### Use multiple layouts
 
-⚠️ This is subject to changes in coming updates
+⚠️⚠️ This will change in upcoming updates ⚠️⚠️
 
 In that case you will need to set a `gridSize` different to `settlementSize`, all the structure you are going to use for this settlement def should be able to be contained in a square of this size.
 * Use `<vanillaLikeDefense>` to set if vanilla defense should be used.
