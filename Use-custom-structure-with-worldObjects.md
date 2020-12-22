@@ -9,8 +9,13 @@ You can the `KCSG.FactionSettlement` modExtension. Exemple below (from VFE Mecha
         <expandingIconTexture>World/WorldObjects/Expanding/Sites/MechanoidShipFrigate</expandingIconTexture>
         <description>Slightly increases mechanoid presence.</description>
         <modExtensions>
+            <li Class="VFEMech.MechanoidBaseExtension">
+                <raisesPresence>300</raisesPresence>
+                <nameMaker>VFE_NamerShipFrigate</nameMaker>
+            </li>
             <li Class="KCSG.FactionSettlement">
-                <chooseFrom>
+                <useStructureLayout>True</useStructureLayout>
+                <chooseFromlayouts>
                     <li>VFEM_Frigate1</li>
                     <li>VFEM_Frigate2</li>
                     <li>VFEM_Frigate3</li>
@@ -35,7 +40,7 @@ You can the `KCSG.FactionSettlement` modExtension. Exemple below (from VFE Mecha
                     <li>VFEM_FrigateDLC10</li>
                     <li>VFEM_FrigateDLC11</li>
                     <li>VFEM_FrigateDLC12</li>
-                </chooseFrom>
+                </chooseFromlayouts>
                 <symbolResolver>vfem_ships</symbolResolver>
             </li>
         </modExtensions>
