@@ -10,7 +10,7 @@ Right now, the Vanilla Expanded Framework has all these sub-libraries, which wil
 - [Item Processor](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Item-Processor-Basics): defines code for buildings that take 1 to 3 items as input and produce an output
 - [Cuisine](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Cuisine-Basics): defines code for cooking, brewing, plants and fishing mods
 - [Furniture](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Furniture-Basics): defines code shared by the Vanilla Furniture Expanded series of mods
-- [Custom Structure Generation](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Create-custom-structure-layout): defines code used to generate custom structure into the world, from faction bases to worldobject
+- [Custom Structure Generation](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Exporting-your-own-structures): defines code used to generate custom structure into the world, from faction bases to worldobject
 
 
 # How do I use the framework itself?
