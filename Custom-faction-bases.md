@@ -9,7 +9,7 @@ This need to be added so the game know your faction is using the custom generati
 The `<li>` must contain `<useStructureLayout>True</useStructureLayout>` if you want to use only `StructureLayoutDef`.
 The `<li>` must also contain a list of `StructureLayoutDef`, the list tag is `chooseFromlayouts`. There is no limits in the amount of `StructureLayoutDef` you can use.
 
-Exemple of use (from VFE Vikings):
+Exemple of use (from VFE Vikings, located in the `factionDef` of the mod):
 ```xml
 <modExtensions>
   <li Class="KCSG.FactionSettlement">
