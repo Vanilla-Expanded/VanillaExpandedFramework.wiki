@@ -47,4 +47,4 @@ You can the `KCSG.FactionSettlement` modExtension. Exemple below (from VFE Mecha
     </WorldObjectDef>
 ```
 
-Replace the settlement def inside `chooseFrom` with your own. If you don't want to use a custom symbolResolver, remove `<symbolResolver>`.
+Replace the `StructureLayoutDef` inside `chooseFromlayouts` with your own. If you don't want to use a custom symbolResolver, remove `<symbolResolver>`.
