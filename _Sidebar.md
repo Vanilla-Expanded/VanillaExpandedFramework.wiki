@@ -32,7 +32,7 @@
 
 # Custom Structure Generation
 
-* [Exporting your own structures](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Create-custom-structure-layout)
+* [Exporting your own structures](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Exporting-your-own-structures)
 * [Custom faction bases](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Custom-faction-bases)
 * [Use custom structure in quests](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Use-custom-structure-in-quests)
 * [Use custom structure in scenarios](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Use-custom-structure-in-scenarios)
