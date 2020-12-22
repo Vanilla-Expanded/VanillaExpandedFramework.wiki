@@ -1,52 +1,38 @@
 ⚠️ First you need to export your own structures ➡️ [Exporting your own structures](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Exporting-your-own-structures)
 
-## Create settlement layout def
+# Create the `KCSG.FactionSettlement` modExtension
 
-`KCSG.SettlementLayoutDef` are what's used by the modExtension to know wich layout to use, the size of the base and much more!
+This need to be added so the game know your faction is using the custom generation code. Add it to your factionDef. First thing first, you need to determine if you want to use a single `structureLayoutDef`, or multiple one.
 
-With it you can:
+## Directly use `StructureLayoutDef` for a faction base
 
-### Use multiple layouts
+The `<li>` must contain `<useStructureLayout>True</useStructureLayout>` if you want to use only `StructureLayoutDef`.
+The `<li>` must also contain a list of `StructureLayoutDef`, the list tag is `chooseFromlayouts`. There is no limits in the amount of `StructureLayoutDef` you can use.
 
-⚠️⚠️ This will change in upcoming updates ⚠️⚠️
-
-In that case you will need to set a `gridSize` different to `settlementSize`, all the structure you are going to use for this settlement def should be able to be contained in a square of this size.
-* Use `<vanillaLikeDefense>` to set if vanilla defense should be used.
-* Use `<path>` to set if you want to have path between the structures.
-* Use `<pathType>` to set the type of path to be used (need a `TerrainDef`)
-* Use `<pathWidth>` to set the path width (space between room)
-* `<roomLayout>` should contain multiple `StructureLayoutDef`
-
-### Use only one layout
-
-In this case both `gridSize` and `settlementSize` should be equal.
-* `<roomLayout>` should contain only one `StructureLayoutDef`
-
-### Option usable in both cases
-
-* `<clearEverything>` will remove all non walkable object before generation if set to `true`
-* `<requireRoyalty>` if set to true, all non-royalty users won't see this `SettlementLayoutDef` ingame.
-
-## Add the `KCSG.FactionSettlement` modExtension
-
-This need to be added so the game know your faction is using the custom generation code.
-
-Exemple (from Vanilla Faction Expanded Vikings):
-
-Simply replace the `SettlementLayoutDef` defName with your own defName. There is no limits in the amount of `SettlementLayoutDef` `chooseFrom` can accept.
+Exemple of use (from VFE Vikings):
 ```xml
 <modExtensions>
   <li Class="KCSG.FactionSettlement">
-    <chooseFrom>
+    <useStructureLayout>True</useStructureLayout>
+    <chooseFromlayouts>
       <li>VFEV_Viking_Village_1</li>
       <li>VFEV_Viking_Village_2</li>
       <li>VFEV_Viking_Village_3</li>
       <li>VFEV_Viking_Village_4</li>
       <li>VFEV_Viking_Village_5</li>
       <li>VFEV_Viking_Village_6</li>
-    </chooseFrom>
+    </chooseFromlayouts>
   </li>
 </modExtensions>
 ```
+
+## Using `SettlementLayoutDef` for a faction base ⚠️⚠️ With the current version of the framework this option isn't yet supported.
+
+- `<useStructureLayout>False</useStructureLayout>` if you want to use `SettlementLayoutDef`.
+
+Exemple (from Vanilla Faction Expanded Vikings):
+
+Simply replace the `SettlementLayoutDef` defName with your own defName. There is no limits in the amount of `SettlementLayoutDef` `chooseFrom` can accept.
+
 
 The extension can also be added using patches.
