@@ -2,7 +2,7 @@
 
 # Create the `KCSG.FactionSettlement` modExtension
 
-This need to be added so the game know your faction is using the custom generation code. Add it to your factionDef. First thing first, you need to determine if you want to use a single `structureLayoutDef`, or multiple one.
+This need to be added so the game know your faction is using the custom generation code. You need to add it to your `factionDef`. The extension can also be added to other `factionDef` using patches. First thing first, you need to determine if you want to use a single `structureLayoutDef`, or multiple one.
 
 ## Directly use `StructureLayoutDef` for a faction base
 
@@ -29,10 +29,3 @@ Exemple of use (from VFE Vikings, located in the `factionDef` of the mod):
 ## Using `SettlementLayoutDef` for a faction base ⚠️⚠️ With the current version of the framework this option isn't yet supported.
 
 - `<useStructureLayout>False</useStructureLayout>` if you want to use `SettlementLayoutDef`.
-
-Exemple (from Vanilla Faction Expanded Vikings):
-
-Simply replace the `SettlementLayoutDef` defName with your own defName. There is no limits in the amount of `SettlementLayoutDef` `chooseFrom` can accept.
-
-
-The extension can also be added using patches.
