@@ -15,12 +15,12 @@ Exemple of use (from VFE Vikings, located in the `factionDef` of the mod):
   <li Class="KCSG.FactionSettlement">
     <useStructureLayout>True</useStructureLayout>
     <chooseFromlayouts>
-      <li>VFEV_Viking_Village_1</li>
-      <li>VFEV_Viking_Village_2</li>
-      <li>VFEV_Viking_Village_3</li>
-      <li>VFEV_Viking_Village_4</li>
-      <li>VFEV_Viking_Village_5</li>
-      <li>VFEV_Viking_Village_6</li>
+      <li>VFEV_VikingVillage1</li>
+      <li>VFEV_VikingVillage2</li>
+      <li>VFEV_VikingVillage3</li>
+      <li>VFEV_VikingVillage4</li>
+      <li>VFEV_VikingVillage5</li>
+      <li>VFEV_VikingVillage6</li>
     </chooseFromlayouts>
   </li>
 </modExtensions>
