@@ -2,7 +2,7 @@
 
 # Create the `KCSG.FactionSettlement` modExtension
 
-This need to be added so the game know your faction is using the custom generation code. You need to add it to your `factionDef`. The extension can also be added to other `factionDef` using patches. First thing first, you need to determine if you want to use a single `structureLayoutDef`, or multiple one.
+This need to be added so the game know your faction is using the custom generation code. You need to add it to your `factionDef`. The extension can also be added to other `factionDef` using patches. First thing first, you need to determine if you want to use `StructureLayoutDef`, or `SettlementLayoutDef`.
 
 ## Directly use `StructureLayoutDef` for a faction base
 
