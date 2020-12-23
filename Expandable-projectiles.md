@@ -1,5 +1,5 @@
 Expandable projectile def can be used to create flames or other liquid-shaped projectiles that need to expand in size. The basic XML example is:
-```
+```xml
 	<VFECore.ExpandableProjectileDef ParentName="BaseBullet">
 		<defName>Flamethrower</defName>
 		<label>flamethrower</label>
