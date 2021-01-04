@@ -25,7 +25,8 @@ No matter wich tool you will be using, the export window will show up:
 ![](https://i.imgur.com/PcsTLGj.png)
 
 - You now need to choose a defName for this structure. Good practice is to add an identifier (for exemple VFEM for Vanilla Faction Expanded Mechanoid) before your defName.
-- You can tag a structure to only be choosed when royalty is found. ⚠️ Don't use royalty only structures, always add at least one non royalty alternative.
+- You can tag a structure to only be choosed when royalty is found. ⚠️ Don't use only royalty only structures, always add at least one non royalty alternative.
+- You can also add tags to a structure, this is only needed if you plan on using the structure with `SettlementDef`
 
 Now that you are done, you can copy the structure layout, paste in your mod Defs folder, and do the same for the symbols.
 
