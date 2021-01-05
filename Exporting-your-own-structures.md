@@ -22,7 +22,7 @@ Can be used to export structure without size limitation. Allow to export non-squ
 
 No matter wich tool you will be using, the export window will show up:
 
-![](https://i.imgur.com/gh8Ee41.png)
+![](https://i.imgur.com/1MKMKpg.png)
 
 - You now need to choose a defName for this structure. Good practice is to add an identifier (for exemple VFEM for Vanilla Faction Expanded Mechanoid) before your defName.
 - You can tag a structure to only be choosed when royalty is found. ⚠️ Don't use only royalty only structures, always add at least one non royalty alternative.
