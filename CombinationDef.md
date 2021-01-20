@@ -11,36 +11,33 @@ For an example of several CombinationDefs, you can check out [our Vanilla Cookin
 
         //This is to signal this is a single ingredient (slot) recipe. Unused. Kept here for compatibility with previous versions.
         public bool singleIngredientRecipe = true;
-
         //defName of the building accepting this combination of ingredients
         public string building;
-
         //A list of combination's ingredient defNames
         public List<string> items;
         public List<string> secondItems = null;
         public List<string> thirdItems = null;
         public List<string> fourthItems = null;
-
         //defName of the resulting product
         public string result = "";
-
         //This is used in cases where you can't easily get an items graphic because there are no unified rules
         public bool resultUsesSpecialIcon = false;
         public string resultSpecialIcon = "";
-
         //This is used in cases where you want the result to be stuffed
         public bool resultUsesStuffed = false;
         public string resultStuff = "";
-
         //yield of the resulting product
         public int yield = 1;
-
+        //If it's a butchery recipe, calculate yield accordingly
+        public bool isButcheryRecipe = false;
+        public float efficiency = 1;
+        //Does this recipe accept output stack limit control?
+        public bool outputLimitControlled = false;
+        public int maxTotalOutput = 1;
         //Amount of the ingredients
         public List<int> amount;
-
         //This defines the recipe as a category instead of single item one
         public bool isCategoryRecipe = false;
-
         //Does the product's quality increase with time?
         public bool useQualityIncreasing = false;
 
@@ -61,7 +58,6 @@ For an example of several CombinationDefs, you can check out [our Vanilla Cookin
 
         //Does this combination produce different products in each quality level?
         public bool differentProductsByQuality = false;
-
         //A list of products if this combination produces different products by quality level (it must have 7 items)
         public List<string> productsByQuality = new List<string>();
 
