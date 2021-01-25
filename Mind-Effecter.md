@@ -1,4 +1,4 @@
-CompMindEffecter is a comp class that makes an animal cause mind states in nearby pawns
+CompMindEffecter is a comp class that makes an animal cause mental states in nearby pawns
 
         //A comp class that makes an animal cause mental states in nearby pawns
 
@@ -9,7 +9,7 @@ CompMindEffecter is a comp class that makes an animal cause mind states in nearb
 
 # How do I use this code?
 
-It is a comp class, so you just add it in XML in the `<comps>` tag. For example, this allows Chorts in RimWorld - Witcher Monster Hunt to cause Berserk mind state in nearby pawns
+It is a comp class, so you just add it in XML in the `<comps>` tag. For example, this allows Chorts in RimWorld - Witcher Monster Hunt to cause Berserk mental state in nearby pawns
 
 ```
 <comps>
