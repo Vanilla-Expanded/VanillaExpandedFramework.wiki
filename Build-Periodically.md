@@ -1,7 +1,7 @@
 CompBuildPeriodically is a comp class that allows an animal to periodically create a building
 
-        //A comp class to make animals periodically create buildings around them. Terrains where buildings are accepted can
-        //be specified 
+        //A comp class to make animals periodically create buildings around them. Terrains where
+        // buildings are accepted can be specified 
 
         public string defOfBuilding = "";
         public int ticksToBuild = 1000;
