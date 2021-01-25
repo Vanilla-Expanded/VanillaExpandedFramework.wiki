@@ -1,10 +1,11 @@
-CompDigWhenHungry allows an animal to dig in the ground for a given resource, but only when hungry
+CompDigWhenHungry allows an animal to dig in the ground for a given resource, but only when hungry. A list of accepted terrain defNames can be specified
 
         //Similar to CompProperties_DigPeriodically, but only when hungry
 
         public string customThingToDig = "";
         public int customAmountToDig = 1;
         public int timeToDig = 40000;
+        public List<string> acceptedTerrains = null;
 
 # How do I use this code?
 
