@@ -2,6 +2,30 @@ The AnimalBehaviours module of the framework has A LOT of comp classes that can 
 
 * [Animal Resources](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Resources): An alternative to Milkable and Shearable, to allow animals to produce things that aren't milk or wood. Customizable to produce a random item, as well as to sometimes produce additional items.
 * [Asexual Reproduction](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Asexual-Reproduction): Animals that reproduce by either sporulation, strobilation or partition.
+* [Build Periodically](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Build-Periodically)
+* [Change Weather](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Change-Weather)
+* [Corpse Decayer](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Corpse-Decayer)
+* [Destroy This Item](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Destroy-This-Item)
+* [Dig Periodically](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Dig-Periodically)
+* [Dig When Hungry](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Dig-When-Hungry)
+* [Electrified](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Electrified)
+* [Exploding Hatcher](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Exploding-Hatcher)
+* [Fertilizer](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Fertilizer)
+* [Fixed Gender](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Fixed-Gender)
+* [Gas Producer](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Gas-Producer)
+* [Hediff Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Hediff-Effecter)
+* [Highly Flammable](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Highly-Flammable)
+* [Infecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Infecter)
+* [Initial Hediff](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Initial-Hediff)
+* [Metamorphosis](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Metamorphosis)
+* [Mind Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Mind-Effecter)
+* [Nearby Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Nearby-Effecter)
+* [Passive Regenerator](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Passive-Regenerator)
+* [Regeneration](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Regeneration)
+* [State After Health Loss](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/State-After-Health-Loss)
+* [Summon On Spawn](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Summon-On-Spawn)
+* [Thought Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Thought-Effecter)
+* [Untameable](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Untameable)
 
 # How do I use this code?
 
