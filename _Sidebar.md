@@ -16,6 +16,7 @@
 # Animal Behaviours
 
 * [Animal Behaviours Basics](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Behaviours-Basics)
+* [Animal Behaviours Comp Classes](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Behaviours-Comp-Classes)
 
 # Cuisine
 
