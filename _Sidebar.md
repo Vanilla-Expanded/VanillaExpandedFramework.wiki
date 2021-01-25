@@ -35,6 +35,7 @@
   * [Dig When Hungry](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Dig-When-Hungry)
   * [Electrified](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Electrified)
   * [Exploding Hatcher](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Exploding-Hatcher)
+  * [Extreme Xenophobia](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Extreme-Xenophobia)
   * [Fertilizer](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Fertilizer)
   * [Fixed Gender](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Fixed-Gender)
   * [Gas Producer](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Gas-Producer)
