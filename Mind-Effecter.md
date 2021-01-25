@@ -1,0 +1,22 @@
+CompMindEffecter is a comp class that makes an animal cause mind states in nearby pawns
+
+        //A comp class that makes an animal cause mental states in nearby pawns
+
+        public int radius = 1;
+        public int tickInterval = 1000;
+        public string mentalState = "Berserk";
+        public bool notOnlyAffectColonists = false;
+
+# How do I use this code?
+
+It is a comp class, so you just add it in XML in the `<comps>` tag. For example, this allows Chorts in RimWorld - Witcher Monster Hunt to cause Berserk mind state in nearby pawns
+
+```
+<comps>
+	<li Class="AnimalBehaviours.CompProperties_MindEffecter">
+		<radius>20</radius>
+		<tickInterval>750</tickInterval>
+		<mentalState>Berserk</mentalState>
+	</li>
+</comps>
+```
