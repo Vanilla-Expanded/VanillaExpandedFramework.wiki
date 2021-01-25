@@ -1,6 +1,6 @@
 The AnimalBehaviours module of the framework has A LOT of comp classes that can be added to any animal to provide special behaviours:
 
-<!--* CompProperties_MaturingAlcohol: copied from CompProperties_Rotable, with a few tweaks. Instead of destroying an item when it rots, this code will swap the item for a different one. For example, it is used with Vanilla Brewing Expanded Ambrosia mush to turn it into Ambrandy must. [You can check an example here](https://github.com/juanosarg/VanillaBrewingExpanded/blob/6d4844d8e7990b2e804aba78a287dbc2a499adc7/1.2/Defs/ThingDefs_Items/Items_Musts.xml#L58).-->
+* [Animal Resources](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Resources): An alternative to Milkable and Shearable, to allow animals to produce things that aren't milk or wood. Customizable to produce a random item, as well as to sometimes produce additional items.
 
 
 # How do I use this code?
