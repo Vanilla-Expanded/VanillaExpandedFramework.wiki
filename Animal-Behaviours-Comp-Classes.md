@@ -12,20 +12,20 @@ The AnimalBehaviours module of the framework has A LOT of comp classes that can 
 * [Exploding Hatcher](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Exploding-Hatcher): Makes an egg item explode when hatching
 * [Fertilizer](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Fertilizer): Makes animal change floor terrain when it passes through
 * [Fixed Gender](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Fixed-Gender): Makes animal always spawn with a given gender
-* [Gas Producer](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Gas-Producer): Makes an animal spawn a cloud of gas around it. WARNING: this is a laggy class, since gasses in RimWorld are laggy. Use sparingly.
-* [Hediff Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Hediff-Effecter)
-* [Highly Flammable](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Highly-Flammable)
-* [Infecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Infecter)
-* [Initial Hediff](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Initial-Hediff)
-* [Metamorphosis](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Metamorphosis)
-* [Mind Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Mind-Effecter)
-* [Nearby Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Nearby-Effecter)
-* [Passive Regenerator](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Passive-Regenerator)
-* [Regeneration](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Regeneration)
-* [State After Health Loss](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/State-After-Health-Loss)
-* [Summon On Spawn](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Summon-On-Spawn)
-* [Thought Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Thought-Effecter)
-* [Untameable](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Untameable)
+* [Gas Producer](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Gas-Producer): Makes an animal spawn a cloud of gas around it.WARNING: this is a laggy class, since gasses in RimWorld are laggy. Use sparingly
+* [Hediff Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Hediff-Effecter): Makes the animal cause a health condition (hediff) on nearby pawns
+* [Highly Flammable](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Highly-Flammable): Makes the animal take extra damage from fire
+* [Infecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Infecter): Makes the animal's attacks cause extra infections
+* [Initial Hediff](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Initial-Hediff): Makes the animal always spawn with an initial health condition (hediff)
+* [Metamorphosis](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Metamorphosis): Makes the animal change into a different animal after a given time
+* [Mind Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Mind-Effecter): Makes the animal cause a mind state on nearby pawns
+* [Nearby Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Nearby-Effecter): Makes the animal affect nearby Things and turn them into other Things
+* [Passive Regenerator](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Passive-Regenerator): Makes the animal regenerate wounds on nearby pawns
+* [Regeneration](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Regeneration): Makes the animal regenerate its own health
+* [State After Health Loss](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/State-After-Health-Loss): Makes the animal get a given mind state after losing a given amount of health
+* [Summon On Spawn](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Summon-On-Spawn): Summons other animals when this animal is spawned on a map
+* [Thought Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Thought-Effecter): Makes the animal cause a thought on nearby pawns
+* [Untameable](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Untameable): Makes this animal untameable, and either go wild if tamed, or manhunter
 
 # How do I use this code?
 
