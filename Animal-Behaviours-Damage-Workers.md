@@ -8,7 +8,7 @@ The AnimalBehaviours module of Vanilla Expanded Framework adds two types of Dama
 
 # How do I use this code?
 
-Damage Workers must be added as a custom class of the desired DamageDef. For example, the Xiezhi in Magical menagerie uses this DamageDef to ass extra damage to Pirates:
+Damage Workers must be added as a custom class of the desired DamageDef. For example, the Xiezhi in Magical menagerie uses this DamageDef to cause extra damage to Pirates:
 
 ```
 <DamageDef>
