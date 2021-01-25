@@ -18,7 +18,7 @@ The AnimalBehaviours module of the framework has A LOT of comp classes that can 
 * [Infecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Infecter): Makes the animal's attacks cause extra infections
 * [Initial Hediff](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Initial-Hediff): Makes the animal always spawn with an initial health condition (hediff)
 * [Metamorphosis](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Metamorphosis): Makes the animal change into a different animal after a given time
-* [Mind Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Mind-Effecter): Makes the animal cause a mind state on nearby pawns
+* [Mind Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Mind-Effecter): Makes the animal cause a mental state on nearby pawns
 * [Nearby Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Nearby-Effecter): Makes the animal affect nearby Things and turn them into other Things
 * [Passive Regenerator](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Passive-Regenerator): Makes the animal regenerate wounds on nearby pawns
 * [Regeneration](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Regeneration): Makes the animal regenerate its own health
