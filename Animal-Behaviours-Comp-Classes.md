@@ -2,8 +2,8 @@ The AnimalBehaviours module of the framework has A LOT of comp classes that can 
 
 * [Animal Resources](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Resources): An alternative to Milkable and Shearable, to allow animals to produce things that aren't milk or wood. Customizable to produce a random item, as well as to sometimes produce additional items.
 * [Asexual Reproduction](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Asexual-Reproduction): Animals that reproduce by either sporulation, strobilation or partition.
-* [Build Periodically](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Build-Periodically)
-* [Change Weather](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Change-Weather)
+* [Build Periodically](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Build-Periodically): Allows an animal to periodically create a building
+* [Change Weather](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Change-Weather): Animal changes the map's weather when spawned
 * [Corpse Decayer](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Corpse-Decayer)
 * [Destroy This Item](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Destroy-This-Item)
 * [Dig Periodically](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Dig-Periodically)
