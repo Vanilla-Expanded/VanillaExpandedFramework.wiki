@@ -13,6 +13,14 @@
 * [ItemAcceptedDef](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/ItemAcceptedDef)
 * [CombinationDef](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CombinationDef)
 
+# Custom Structure Generation
+
+* [Exporting your own structures](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Exporting-your-own-structures)
+* [Custom faction bases](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Custom-faction-bases)
+* [Use custom structure in quests](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Use-custom-structure-in-quests)
+* [Use custom structure in scenarios](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Use-custom-structure-in-scenarios)
+* [Use custom structure with worldObjects](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Use-custom-structure-with-worldObjects)
+
 # Animal Behaviours
 
 * [Animal Behaviours Basics](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Behaviours-Basics)
@@ -58,11 +66,3 @@
 * [Furniture Basics](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Furniture-Basics)
 * [Furniture Comp Classes](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Furniture-Comp-Classes)
 * [Furniture Thought Classes](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Furniture-Thought-Classes)
-
-# Custom Structure Generation
-
-* [Exporting your own structures](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Exporting-your-own-structures)
-* [Custom faction bases](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Custom-faction-bases)
-* [Use custom structure in quests](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Use-custom-structure-in-quests)
-* [Use custom structure in scenarios](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Use-custom-structure-in-scenarios)
-* [Use custom structure with worldObjects](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Use-custom-structure-with-worldObjects)
