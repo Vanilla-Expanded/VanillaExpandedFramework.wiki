@@ -23,3 +23,29 @@ CompAnimalProduct is a comp class that is offered as alternative to base game's 
         public int additionalItemsProb = 1;
         public int additionalItemsNumber = 1;
         public List<string> additionalItems = null;
+
+# How do I use this code?
+
+It is a comp class, so you just add it in XML in the `<comps>` tag. For example, this allows a Bouldermit to produce random stone chunks
+
+```
+<comps>
+	<li Class="AnimalBehaviours.CompProperties_AnimalProduct">
+		<resourceDef>AA_RandomStones</resourceDef>
+		<gatheringIntervalDays>1</gatheringIntervalDays>
+		<resourceAmount>1</resourceAmount>
+		<customResourceString>StoneChunkDesc</customResourceString>
+		<isRandom>true</isRandom>
+		<randomItems>
+			<li>ChunkSandstone</li>
+			<li>ChunkGranite</li>
+			<li>ChunkLimestone</li>
+			<li>ChunkSlate</li>
+			<li>ChunkMarble</li>
+		</randomItems>
+
+	</li>
+			
+
+</comps>
+```
