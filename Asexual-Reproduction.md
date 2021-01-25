@@ -19,7 +19,7 @@ CompAsexualReproduction is a comp class that is offered as alternative to base g
 
 # How do I use this code?
 
-It is a comp class, so you just add it in XML in the `<comps>` tag. For example, this allows Red Goo in alpha Biomes to reproduce every 10 days, but it will stop working once there are a total of 15 on the map:
+It is a comp class, so you just add it in XML in the `<comps>` tag. For example, this allows Red Goo in Alpha Biomes to reproduce every 10 days, but it will stop working once there are a total of 15 on the map:
 
 ```
 <comps>
