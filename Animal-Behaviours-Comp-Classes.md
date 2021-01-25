@@ -12,7 +12,7 @@ The AnimalBehaviours module of the framework has A LOT of comp classes that can 
 * [Exploding Hatcher](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Exploding-Hatcher): Makes an egg item explode when hatching
 * [Fertilizer](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Fertilizer): Makes animal change floor terrain when it passes through
 * [Fixed Gender](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Fixed-Gender): Makes animal always spawn with a given gender
-* [Gas Producer](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Gas-Producer)
+* [Gas Producer](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Gas-Producer): Makes an animal spawn a cloud of gas around it. WARNING: this is a laggy class, since gasses in RimWorld are laggy. Use sparingly.
 * [Hediff Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Hediff-Effecter)
 * [Highly Flammable](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Highly-Flammable)
 * [Infecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Infecter)
