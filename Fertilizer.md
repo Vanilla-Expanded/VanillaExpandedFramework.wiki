@@ -2,7 +2,8 @@ CompFertilizer is a comp class that makes an animal change a terrain permanently
 
 Optionally, it can also make this changed terrain change to a third one when the animal passes through it again.
 
-        //Makes the animal change a given terrain to a second one, and then (optionally) that second one to a third one
+        //Makes the animal change a given terrain to a second one, and then (optionally) 
+        //that second one to a third one
 
         public string FirstStageTerrain = "";
         public string SecondStageTerrain = "";
