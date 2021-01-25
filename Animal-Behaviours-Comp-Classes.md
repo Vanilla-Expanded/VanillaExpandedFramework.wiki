@@ -9,7 +9,7 @@ The AnimalBehaviours module of the framework has A LOT of comp classes that can 
 * [Dig Periodically](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Dig-Periodically): Allows an animal to dig in the ground for a given resource
 * [Dig When Hungry](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Dig-When-Hungry): Allows an animal to dig in the ground for a given resource, but only when hungry
 * [Electrified](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Electrified): Makes creatures recharge batteries nearby
-* [Exploding Hatcher](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Exploding-Hatcher)
+* [Exploding Hatcher](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Exploding-Hatcher): Makes an egg item explode when hatching
 * [Fertilizer](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Fertilizer)
 * [Fixed Gender](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Fixed-Gender)
 * [Gas Producer](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Gas-Producer)
