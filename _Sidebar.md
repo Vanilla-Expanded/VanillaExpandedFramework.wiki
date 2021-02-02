@@ -25,6 +25,7 @@
 
 * [Animal Behaviours Basics](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Behaviours-Basics)
 * [Animal Behaviours Comp Classes](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Behaviours-Comp-Classes)
+  * [Acid Attacks and Acid Immunity](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Acid-Attacks-and-Acid-Immunity)
   * [Animal Resources](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Resources)
   * [Asexual Reproduction](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Asexual-Reproduction)
   * [Build Periodically](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Build-Periodically)
