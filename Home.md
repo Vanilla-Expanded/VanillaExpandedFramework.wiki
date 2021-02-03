@@ -8,7 +8,7 @@ Right now, the Vanilla Expanded Framework has all these sub-libraries, which wil
 
 - [VFE Core](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/VFE-Core-Basics): defines code shared by the Vanilla Factions Expanded series of mods
 - [Item Processor](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Item-Processor-Basics): defines code for buildings that take 1 to 3 items as input and produce an output
-- [Multi Verb Combat Framework] (MVCF)(https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Multi-Verb-Combat-Framework): allows use of attack verbs on races, hediffs, equipment and more
+- [Multi Verb Combat Framework] (https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Multi-Verb-Combat-Framework)(MVCF): allows use of attack verbs on races, hediffs, equipment and more
 - [Animal Behaviours](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Behaviours-Basics): defines code to add new behaviours to animals
 - [Cuisine](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Cuisine-Basics): defines code for cooking, brewing, plants and fishing mods
 - [Furniture](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Furniture-Basics): defines code shared by the Vanilla Furniture Expanded series of mods
