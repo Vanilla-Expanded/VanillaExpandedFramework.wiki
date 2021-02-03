@@ -1,7 +1,7 @@
 The AnimalBehaviours module of Vanilla Expanded Framework adds two types of Damage Workers that can be used:
 
 * DamageWorker_ExtraInfecter: A damage class that causes additional infections when causing damage. The percentage chance is passed by adding a comp class, CompInfecter, to the animal using this damage class. So to use this Damage Worker you'll need to add both: the Comp Class is added to the animal, while the Damage Worker is added to the DamageDef you want to modify. 
-* Extra damage: We have included three Damage Worker that cause extra damage
+* Extra damage: We have included three Damage Workers that cause extra damage
   * DamageWorker_ExtraDamageInsectoids: Causes extra Cut damage to any pawn with FleshTypeDefOf.Insectoid
   * DamageWorker_ExtraDamageMechanoids: Causes extra EMP damage to any pawn with FleshTypeDefOf.Mechanoid
   * DamageWorker_ExtraDamagePirates: Causes extra Scratch damage to any pawn belonging to the Pirate base game faction
