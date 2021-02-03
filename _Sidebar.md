@@ -21,6 +21,10 @@
 * [Use custom structure in scenarios](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Use-custom-structure-in-scenarios)
 * [Use custom structure with worldObjects](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Use-custom-structure-with-worldObjects)
 
+# Multi Verb Combat Framework - MVCF
+
+* [Multi Verb Combat Framework](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Multi-Verb-Combat-Framework)
+
 # Animal Behaviours
 
 * [Animal Behaviours Basics](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Behaviours-Basics)
