@@ -86,11 +86,113 @@ Here is an example of a hediff that adds an independently firing and rendered mi
 # Equipment
 Here is an example of a weapon with multiple verbs, where on has its own texture and fires independently:
 ```xml
-TODO
+<ThingDef ParentName="BaseHumanMakeableGun">
+  <defName>MVCF_Gun_SuperChargeRifle</defName>
+  <label>super charge rifle</label>
+  <description>A charged-shot assault rifle. Pulse-charge technology charges each shot with unstable energy as it leaves the barrel. Released on impact, the charged energy greatly increases the damage done.</description>
+  <techLevel>Spacer</techLevel>
+  <graphicData>
+    <texPath>Things/Item/Equipment/WeaponRanged/ChargeRifle</texPath>
+    <graphicClass>Graphic_Single</graphicClass>
+  </graphicData>
+  <soundInteract>Interact_ChargeRifle</soundInteract>
+  <statBases>
+    <Mass>4.6</Mass>
+    <AccuracyTouch>0.55</AccuracyTouch>
+    <AccuracyShort>0.64</AccuracyShort>
+    <AccuracyMedium>0.55</AccuracyMedium>
+    <AccuracyLong>0.45</AccuracyLong>
+    <RangedWeapon_Cooldown>2.00</RangedWeapon_Cooldown>
+  </statBases>
+  <verbs>
+    <li>
+      <verbClass>Verb_Shoot</verbClass>
+      <hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>Bullet_ChargeRifle</defaultProjectile>
+      <warmupTime>1.0</warmupTime>
+      <range>25.9</range>
+      <ticksBetweenBurstShots>12</ticksBetweenBurstShots>
+      <burstShotCount>3</burstShotCount>
+      <soundCast>Shot_ChargeRifle</soundCast>
+      <soundCastTail>GunTail_Medium</soundCastTail>
+      <muzzleFlashScale>9</muzzleFlashScale>
+      <label>primary</label>
+    </li>
+    <li>
+      <verbClass>Verb_Shoot</verbClass>
+      <hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>Bullet_ChargeLance</defaultProjectile>
+      <warmupTime>1.7</warmupTime>
+      <range>29.9</range>
+      <soundCast>ChargeLance_Fire</soundCast>
+      <soundCastTail>GunTail_Heavy</soundCastTail>
+      <muzzleFlashScale>9</muzzleFlashScale>
+      <label>secondary</label>
+    </li>
+  </verbs>
+  <comps Inherit="False">
+    <li Class="MVCF.Comps.CompProperties_VerbProps">
+      <compClass>CompEquippable</compClass>
+      <verbProps>
+        <li>
+          <canFireIndependently>true</canFireIndependently>
+          <graphic>
+            <texPath>Things/Item/Equipment/WeaponRanged/ChargeLance</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+          </graphic>
+          <draw>true</draw>
+          <label>secondary</label>
+          <canBeToggled>true</canBeToggled>
+        </li>
+        <li>
+          <label>primary</label>
+          <canBeToggled>true</canBeToggled>
+        </li>
+      </verbProps>
+    </li>
+  </comps>
+</ThingDef>
 ```
 
 # Apparel
-Here is an example of a piece of armor that adds two different attacks:
+Here is an example of a piece of armor with an attack: (Credit to Fraudecon)
 ```xml
-TODO
+<ThingDef ParentName="ApparelArmorReconBase">
+	<defName>Test_SteamArmor</defName>
+	<label>steam armor</label>
+	<description>A suit of armor with an onboard steam generator that steadily creates steam pressure. This steam can be used to power additional steam devices including accessories, apparel, and weapons. It also comes with an internal steam repeater.</description>
+	<apparel>
+		<tags>
+			<li>SpacerMilitary</li>
+		</tags>
+	</apparel>
+	<verbs>
+		<li>
+			<verbClass>Verb_Shoot</verbClass>
+			<label>steamshot</label>
+			<defaultProjectile>Bullet_AutocannonTurret</defaultProjectile>
+			<warmupTime>0</warmupTime>
+			<minRange>8.9</minRange>
+			<range>32.9</range>
+			<ticksBetweenBurstShots>17</ticksBetweenBurstShots>
+			<burstShotCount>3</burstShotCount>
+			<soundCast>Shot_Autocannon</soundCast>
+			<soundCastTail>GunTail_Heavy</soundCastTail>
+			<muzzleFlashScale>12</muzzleFlashScale>
+		</li>
+	</verbs>
+	<tickerType>Normal</tickerType>
+	<comps>
+		<li Class="MVCF.Comps.CompProperties_VerbGiver">
+			<verbProps>
+				<li>
+					<label>steamshot</label>
+					<visualLabel>steam autocannon</visualLabel>
+					<canBeToggled>true</canBeToggled>
+					<description>A mounted steam-based autocannon</description>
+				</li>
+			</verbProps>
+		</li>
+	</comps>
+</ThingDef>
 ```
