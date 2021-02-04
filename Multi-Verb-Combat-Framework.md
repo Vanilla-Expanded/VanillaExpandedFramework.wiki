@@ -1,7 +1,7 @@
 Multi Verb Combat Framework (MVCF) enables pawns to use ranged attacks provided by hediffs, apparel, and their race. In addition, it provides many unique features for additional flexibility in defining your attacks.
 
 # Getting started
-The first thing you have to do to use MVCF is create a MVCF mod definition. In some def file in your mod, add a `MVCF.ModDef`, and enter a `defName`, `label`, and `description`. `defName` must be unique to your mod, and the other two do not matter, they just must not be empty. None of these fields will ever be shown the the player. Next, add a `Features` tag, which will be filled as you develop. Whenever this documentation mentions "You must enable the `SomeFeatureHere` feature in your `ModDef`", it means you need to add a `SomeFeatureHere` tag to this `Features` area and set it to true. For example, here's a mod def enabling the `RangedAnimals`, `HediffVerbs`, and `IntegratedToggle` features:
+The first thing you have to do to use MVCF is create a MVCF mod definition. In some def file in your mod, add a `MVCF.ModDef`, and enter a `defName`, `label`, and `description`. `defName` must be unique to your mod, and the other two do not matter, they just must not be empty. None of these fields will ever be shown the the player. Next, add a `Features` tag, which will be filled as you develop. Whenever this documentation mentions "You must enable the `SomeFeatureHere` feature in your `ModDef`", it means you need to add a `SomeFeatureHere` tag to this `Features` area and set it to true. For example, here's a mod def enabling the `RangedAnimals`, `HediffVerbs`, and `IntegratedToggle` features: (Credit to Sarg)
 ```xml
 <MVCF.ModDef>
 	<defName>MM_MagicalMenagerie</defName>
