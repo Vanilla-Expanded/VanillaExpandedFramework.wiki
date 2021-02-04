@@ -26,6 +26,7 @@
 * [Multi Verb Combat Framework](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Multi-Verb-Combat-Framework)
 * [AdditionalVerbProps](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/AdditionalVerbProps)
 * [More Details](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/More-Details)
+* [New Verbs](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/New-Verbs)
 
 # Animal Behaviours
 
