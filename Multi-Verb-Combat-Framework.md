@@ -41,3 +41,6 @@ Switch `HediffCompProperties_VerbGiver` to `MVCF.Comps.HediffCompProperties_Exte
 
 ## Equipment
 Switch the `li` in `comps` with `compClass` of `CompEquippable` to have a `Class` of `MVCF.Comps.CompProperties_VerbProps`, then add a `verbProps` field.
+
+## RaceDef
+Unfortunately, there is no way to provide props for verbs in a pawn's race's def. However, verbs on animals will always be togglable.
