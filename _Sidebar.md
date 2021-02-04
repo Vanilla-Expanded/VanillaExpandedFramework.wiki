@@ -27,6 +27,7 @@
 * [AdditionalVerbProps](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/AdditionalVerbProps)
 * [More Details](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/More-Details)
 * [New Verbs](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/New-Verbs)
+* [Examples](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Examples)
 
 # Animal Behaviours
 
