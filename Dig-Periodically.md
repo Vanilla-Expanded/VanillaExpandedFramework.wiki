@@ -5,6 +5,7 @@ CompDigPeriodically allows an animal to dig in the ground for a given resource
         public List<string> customThingToDig = null;
         public List<int> customAmountToDig = null;
         public int ticksToDig = 60000;
+        public bool onlyWhenTamed = false;
 
 # How do I use this code?
 
