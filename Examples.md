@@ -84,7 +84,7 @@ Here is an example of a hediff that adds an independently firing and rendered mi
 ```
 
 # Equipment
-Here is an example of a weapon with multiple verbs, where on has its own texture and fires independently:
+Here is an example of a weapon with multiple verbs, where one has its own texture and fires independently:
 ```xml
 <ThingDef ParentName="BaseHumanMakeableGun">
   <defName>MVCF_Gun_SuperChargeRifle</defName>
