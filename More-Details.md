@@ -1,12 +1,12 @@
 # Verb Label Strategy
-The label of a verb is the first one of these that is not null or the empty string:
+The label of a verb is the first one of these that is not null or empty:
 1. The `visualLabel` field of the corresponding `AdditionalVerbProps`.
 2. The `label` field of the verb.
 3. The label of the projectile fired by the verb, if it fires projectiles.
 4. The label of the owner of this verb.
 
 # Verb Icon Strategy
-The icon of a verb is the first one of these that is not null or a bad texture.
+The icon of a verb is the first one of these that is a valid texture:
 1. If this is a toggle gizmo, the `toggleIcon` field of the corresponding `AdditionalVerbProps`.
 2. The `graphic` field of the corresponding `AdditionalVerbProps`.
 3. The `commandIcon` field of the verb.
