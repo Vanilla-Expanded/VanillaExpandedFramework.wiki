@@ -6,6 +6,8 @@ CompDigWhenHungry allows an animal to dig in the ground for a given resource, bu
         public int customAmountToDig = 1;
         public int timeToDig = 40000;
         public List<string> acceptedTerrains = null;
+        public bool spawnForbidden = false;
+
 
 # How do I use this code?
 
