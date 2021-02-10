@@ -23,6 +23,7 @@ The AnimalBehaviours module of the framework has A LOT of comp classes that can 
 * [Mind Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Mind-Effecter): Makes the animal cause a mental state on nearby pawns
 * [Nearby Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Nearby-Effecter): Makes the animal affect nearby Things and turn them into other Things
 * [Passive Regenerator](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Passive-Regenerator): Makes the animal regenerate wounds on nearby pawns
+* [Refueling](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Refueling): Makes an animal refuel nearby specified buildings
 * [Regeneration](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Regeneration): Makes the animal regenerate its own health
 * [State After Health Loss](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/State-After-Health-Loss): Makes the animal get a given mind state after losing a given amount of health
 * [Summon On Spawn](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Summon-On-Spawn): Summons other animals when this animal is spawned on a map
