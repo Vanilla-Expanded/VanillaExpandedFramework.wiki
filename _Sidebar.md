@@ -56,6 +56,7 @@
   * [Mind Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Mind-Effecter)
   * [Nearby Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Nearby-Effecter)
   * [Passive Regenerator](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Passive-Regenerator)
+  * [Refueling](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Refueling)
   * [Regeneration](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Regeneration)
   * [State After Health Loss](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/State-After-Health-Loss)
   * [Summon On Spawn](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Summon-On-Spawn)
