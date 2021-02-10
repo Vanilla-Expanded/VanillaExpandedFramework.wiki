@@ -62,6 +62,7 @@
   * [Summon On Spawn](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Summon-On-Spawn)
   * [Thought Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Thought-Effecter)
   * [Untameable](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Untameable)
+* [Animal Behaviours Hediff Comp Classes](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Behaviours-Hediff-Comp-Classes)
 * [Animal Behaviours Damage Workers](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Behaviours-Damage-Workers)
 * [Animal Behaviours Def Extensions](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Behaviours-Def-Extensions)
 
