@@ -1,0 +1,7 @@
+The AnimalBehaviours module of the framework has some comp classes that can be added to hediffs to provide special behaviours:
+
+* [Turn When Dead](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Turn-When-Dead): When this animal dies, it will turn into another
+
+# How do I use this code?
+
+They are all comp classes, so you just add them in XML in the `<comps>` tag of an appropiate hediff. Check any of the examples to see.
