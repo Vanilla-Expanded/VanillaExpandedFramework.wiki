@@ -42,5 +42,8 @@ Switch `HediffCompProperties_VerbGiver` to `MVCF.Comps.HediffCompProperties_Exte
 ## Equipment
 Switch the `li` in `comps` with `compClass` of `CompEquippable` to have a `Class` of `MVCF.Comps.CompProperties_VerbProps`, then add a `verbProps` field. Or, you can give them a new comp of type `Comp_VerbProps`, with properties of `MVCF.Comps.CompProperties_VerbProps`.
 
+### Weapons that act like ranged weapons.
+One unique feature of MVCF is the ability to give ranged attacks to melee weapons, and have them still considered melee. This is useful if you want extra abilities on your spear or axe or whatever. To do this, provide `<ConsiderMelee>true</ConsiderMelee>` as a sibling node to the `verbProps` for your weapon.
+
 ## RaceDef
 Verbs on animals with no props will always be togglable. That being said, you can provide them with some by giving the pawn a `Comp_VerbProps`.
