@@ -40,7 +40,7 @@ Simply add a `verbProps` field to your `VerbGiver` comp.
 Switch `HediffCompProperties_VerbGiver` to `MVCF.Comps.HediffCompProperties_ExtendedVerbGiver` and add a `verbProps` field.
 
 ## Equipment
-Switch the `li` in `comps` with `compClass` of `CompEquippable` to have a `Class` of `MVCF.Comps.CompProperties_VerbProps`, then add a `verbProps` field.
+Switch the `li` in `comps` with `compClass` of `CompEquippable` to have a `Class` of `MVCF.Comps.CompProperties_VerbProps`, then add a `verbProps` field. Or, you can give them a new comp of type `Comp_VerbProps`, with properties of `MVCF.Comps.CompProperties_VerbProps`.
 
 ## RaceDef
-Unfortunately, there is no way to provide props for verbs in a pawn's race's def. However, verbs on animals will always be togglable.
+Verbs on animals with no props will always be togglable. That being said, you can provide them with some by giving the pawn a `Comp_VerbProps`.
