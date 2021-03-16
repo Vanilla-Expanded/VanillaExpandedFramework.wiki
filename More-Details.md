@@ -25,3 +25,18 @@ The default position, if the current rotation does not have a entry.
 
 ### `Up`, `Down`, `Left`, and `Right` : `Vector2` (default: `Default`)
 Specific positions depending on the rotation of the pawn.
+
+### `bodyType` : `BodyTypeDef` (optional)
+If provided, only applies this `DrawPosition` to pawns with this body type.
+
+# Scaling
+To scale the drawn verb differently based on the owner, you can provide a `scalings` list, which is a list `Scaling` objects.
+
+### `BodyType` : `BodyTypeDef` (optional)
+If provided, this scaling only applies to pawns of this body type.
+
+### `defName` : `string`
+Limits this scaling to only pawns with this defName.
+
+### `scaling` : `float` (required)
+What scale to draw at if this scaling's prereqs match.
