@@ -42,6 +42,9 @@ How much to scale the icon when drawing. Only used if `draw` is true.
 ### `scalings` : `List<Scaling>` (optional)
 Specific scalings to use. This is explained in [More Details](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/More-Details#scaling).
 
+### `humanAsDefault` : `bool` (default: `false`)
+If true, pawns that do not match any specific `defName` in `scalings` and/or `specificPositions` will search for the ones with a `defName` of `Human`. Useful to support modded races easily.
+
 ### `canFireIndependently` : `bool` (default: `false`)
 Should this verb fire independent of its owner? Verbs with this set will fire at enemies regardless of the state of the owner and will not change the stance of the owner.
 
