@@ -1,4 +1,4 @@
-CompDieAfterPeriodis a comp class that is added to an animal and creates a counter that kills the animal when it reaches a configurable amount. This method has the advantage of making animals that actually DIE when you want, since the game just makes them accumulate diseases but doesn't kill them of old age.
+CompDieAfterPeriod is a comp class that is added to an animal and creates a counter that kills the animal when it reaches a configurable amount. This method has the advantage of making animals that actually DIE when you want, since the game just makes them accumulate diseases but doesn't kill them of old age.
 
         //A pretty simple comp class that will kill the animal after timeToDieInTicks ticks.
         //"effect" is just an effectFilth splash around the animal, and a hive spawn sound being played        
