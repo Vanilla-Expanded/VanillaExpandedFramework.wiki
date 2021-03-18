@@ -7,12 +7,14 @@ The AnimalBehaviours module of the framework has A LOT of comp classes that can 
 * [Change Weather](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Change-Weather): Animal changes the map's weather when spawned
 * [Corpse Decayer](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Corpse-Decayer): Makes an animal detect nearby corpses and increase its hunger meter by decaying them, rotting them in the process
 * [Destroy This Item](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Destroy-This-Item): Can be used to allow the player to get rid of unwanted animal products that aren't otherwise easy to get rid of
+* [Die After Period](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Die-After-Period): Kills an animal after a configurable time
 * [Dig Periodically](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Dig-Periodically): Allows an animal to dig in the ground for a given resource
 * [Dig When Hungry](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Dig-When-Hungry): Allows an animal to dig in the ground for a given resource, but only when hungry
 * [Electrified](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Electrified): Makes creatures recharge batteries nearby
 * [Exploding Hatcher](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Exploding-Hatcher): Makes an egg item explode when hatching
 * [Extreme Xenophobia](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Extreme-Xenophobia): Makes a colonist attack any other colonist that isn't from a given list of pawnkinddefs (useful only if you have different races by using Humanoid Alien Races)
 * [Fertilizer](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Fertilizer): Makes animal change floor terrain when it passes through
+* [Filth Producer](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Filth-Producer): Makes animal spawn filth around it (WARNING, may be laggy if used constantly)
 * [Fixed Gender](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Fixed-Gender): Makes animal always spawn with a given gender
 * [Gas Producer](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Gas-Producer): Makes an animal spawn a cloud of gas around it.WARNING: this is a laggy class, since gasses in RimWorld are laggy. Use sparingly
 * [Hediff Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Hediff-Effecter): Makes the animal cause a health condition (hediff) on nearby pawns
