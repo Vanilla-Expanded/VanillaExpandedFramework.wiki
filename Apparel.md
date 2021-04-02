@@ -10,4 +10,4 @@ It is a comp classes, so you just add it in XML in the `<comps>` tag of the appa
      <SwitchTo></SwitchTo>                   //ThingDef to switch to
      <graphicPath></graphicPath>             //graphicPath for the gizmo icon (default is UI/Gizmo/Switch)
      <label></label>                         //description label for the gizmo
- </li>`
+ </li>``
