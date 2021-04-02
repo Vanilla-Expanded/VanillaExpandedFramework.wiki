@@ -69,6 +69,10 @@
 * [Animal Behaviours Damage Workers](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Behaviours-Damage-Workers)
 * [Animal Behaviours Def Extensions](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Behaviours-Def-Extensions)
 
+# Apparel
+
+* [Apparel Comp Classes](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Apparel)
+
 # Cuisine
 
 * [Cuisine Basics](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Cuisine-Basics)
