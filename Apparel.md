@@ -4,7 +4,7 @@ The Apparel module of the framework has one comp class that can be added to any 
 
 # How do I use this code?
 
-It is a comp classes, so you just add it in XML in the `<comps>` tag of the apparel item you want to be able to be swapped.
+It is a comp class, so you just add it in XML in the `<comps>` tag of the apparel item you want to be able to be swapped.
 
 ```
 <comps>
