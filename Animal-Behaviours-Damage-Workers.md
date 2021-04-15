@@ -6,6 +6,7 @@ The AnimalBehaviours module of Vanilla Expanded Framework adds three types of Da
   * DamageWorker_ExtraDamageInsectoids: Causes extra Cut damage to any pawn with FleshTypeDefOf.Insectoid
   * DamageWorker_ExtraDamageMechanoids: Causes extra EMP damage to any pawn with FleshTypeDefOf.Mechanoid
   * DamageWorker_ExtraDamagePirates: Causes extra Scratch damage to any pawn belonging to the Pirate base game faction
+  * DamageWorker_ExtraDamageAnimals: Causes extra Cut damage to animals
 
 # How do I use this code?
 
