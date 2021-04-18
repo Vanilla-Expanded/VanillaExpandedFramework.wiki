@@ -3,6 +3,7 @@ The AnimalBehaviours module of the framework has A LOT of comp classes that can 
 * [Acid Attacks and Acid Immunity](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Acid-Attacks-and-Acid-Immunity): A type of attack that causes damage over time, as well as a comp class to make animals immune to it.
 * [Animal Resources](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Resources): An alternative to Milkable and Shearable, to allow animals to produce things that aren't milk or wood. Customizable to produce a random item, as well as to sometimes produce additional items.
 * [Asexual Reproduction](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Asexual-Reproduction): Animals that reproduce by either sporulation, strobilation or partition.
+* [Blink](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Blink): Animal changes position uncontrollably every X ticks. This behaviour only happens when the animal is iddle.
 * [Build Periodically](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Build-Periodically): Allows an animal to periodically create a building
 * [Change Weather](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Change-Weather): Animal changes the map's weather when spawned
 * [Corpse Decayer](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Corpse-Decayer): Makes an animal detect nearby corpses and increase its hunger meter by decaying them, rotting them in the process
