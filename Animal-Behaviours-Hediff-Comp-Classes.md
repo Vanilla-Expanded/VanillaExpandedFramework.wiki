@@ -1,6 +1,7 @@
 The AnimalBehaviours module of the framework has some comp classes that can be added to hediffs to provide special behaviours:
 
 * [Turn When Dead](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Turn-When-Dead): When this animal dies, it will turn into another
+* [Resurrect](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Resurrect): When this animal dies, it will resurrect a configurable amount of times
 
 # How do I use this code?
 
