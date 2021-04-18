@@ -66,6 +66,7 @@
   * [Untameable](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Untameable)
 * [Animal Behaviours Hediff Comp Classes](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Behaviours-Hediff-Comp-Classes)
   * [Turn When Dead](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Turn-When-Dead)
+  * [Resurrect](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Resurrect)
 * [Animal Behaviours Damage Workers](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Behaviours-Damage-Workers)
 * [Animal Behaviours Def Extensions](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Behaviours-Def-Extensions)
 
