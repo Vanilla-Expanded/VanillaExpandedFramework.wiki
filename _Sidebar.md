@@ -50,6 +50,7 @@
   * [Fertilizer](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Fertilizer)
   * [Filth Producer](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Filth-Producer)
   * [Fixed Gender](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Fixed-Gender)
+  * [Floating](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Floating)
   * [Gas Producer](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Gas-Producer)
   * [Hediff Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Hediff-Effecter)
   * [Highly Flammable](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Highly-Flammable)
