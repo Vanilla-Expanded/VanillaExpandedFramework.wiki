@@ -17,6 +17,7 @@ The AnimalBehaviours module of the framework has A LOT of comp classes that can 
 * [Fertilizer](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Fertilizer): Makes animal change floor terrain when it passes through
 * [Filth Producer](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Filth-Producer): Makes animal spawn filth around it (WARNING, may be laggy if used constantly)
 * [Fixed Gender](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Fixed-Gender): Makes animal always spawn with a given gender
+* [Floating](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Floating): Makes animal ignore terrain movement costs
 * [Gas Producer](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Gas-Producer): Makes an animal spawn a cloud of gas around it.WARNING: this is a laggy class, since gasses in RimWorld are laggy. Use sparingly
 * [Hediff Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Hediff-Effecter): Makes the animal cause a health condition (hediff) on nearby pawns
 * [Highly Flammable](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Highly-Flammable): Makes the animal take extra damage from fire
