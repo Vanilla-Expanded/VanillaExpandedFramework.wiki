@@ -57,6 +57,7 @@
   * [Highly Flammable](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Highly-Flammable)
   * [Infecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Infecter)
   * [Initial Hediff](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Initial-Hediff)
+  * [Light Sustenance](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Light-Sustenance)
   * [Metamorphosis](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Metamorphosis)
   * [Mind Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Mind-Effecter)
   * [Nearby Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Nearby-Effecter)
