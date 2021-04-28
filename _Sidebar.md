@@ -52,6 +52,7 @@
   * [Fixed Gender](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Fixed-Gender)
   * [Floating](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Floating)
   * [Gas Producer](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Gas-Producer)
+  * [Graphic by Terrain](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Graphic-by-Terrain)
   * [Hediff Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Hediff-Effecter)
   * [Highly Flammable](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Highly-Flammable)
   * [Infecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Infecter)
