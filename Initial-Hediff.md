@@ -5,6 +5,11 @@ CompInitialHediff is a comp class that makes an animal always spawn with a given
         public string hediffname = "";
         public float hediffseverity = 0f;      
 
+        //This can be set to apply the hediff to a given body part
+
+        public bool applyToAGivenBodypart = false;
+        public BodyPartDef part = null;
+
 # How do I use this code?
 
 It is a comp class, so you just add it in XML in the `<comps>` tag. For example, this allows Hym in RimWorld - Witcher Monster Hunt to have a hediff reducing their pain sensitivity to 0
