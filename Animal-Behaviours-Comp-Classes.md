@@ -11,6 +11,7 @@ The AnimalBehaviours module of the framework has A LOT of comp classes that can 
 * [Die After Period](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Die-After-Period): Kills an animal after a configurable time
 * [Dig Periodically](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Dig-Periodically): Allows an animal to dig in the ground for a given resource
 * [Dig When Hungry](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Dig-When-Hungry): Allows an animal to dig in the ground for a given resource, but only when hungry
+* [Eat Weird Food](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Eat-Weird-Food): Makes animals have any dietary needs you choose
 * [Electrified](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Electrified): Makes creatures recharge batteries nearby
 * [Exploding Hatcher](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Exploding-Hatcher): Makes an egg item explode when hatching
 * [Extreme Xenophobia](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Extreme-Xenophobia): Makes a colonist attack any other colonist that isn't from a given list of pawnkinddefs (useful only if you have different races by using Humanoid Alien Races)
