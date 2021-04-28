@@ -19,6 +19,7 @@ The AnimalBehaviours module of the framework has A LOT of comp classes that can 
 * [Fixed Gender](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Fixed-Gender): Makes animal always spawn with a given gender
 * [Floating](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Floating): Makes animal ignore terrain movement costs
 * [Gas Producer](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Gas-Producer): Makes an animal spawn a cloud of gas around it.WARNING: this is a laggy class, since gasses in RimWorld are laggy. Use sparingly
+* [Graphic by Terrain](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Graphic-by-Terrain): Makes an animal change its graphic to a different one when it steps on some terrains
 * [Hediff Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Hediff-Effecter): Makes the animal cause a health condition (hediff) on nearby pawns
 * [Highly Flammable](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Highly-Flammable): Makes the animal take extra damage from fire
 * [Infecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Infecter): Makes the animal's attacks cause extra infections
