@@ -1,8 +1,10 @@
-CompBlink is a comp class that makes the animal "blink" uncontrollably between different positions. Note that this behaviour only happens if the animal is "wandering" or it would affect sleep, feeding and attacking
-
+CompBlink is a comp class that makes the animal "blink" uncontrollably between different positions. Note that this behaviour only happens if the animal is "wandering" or it would affect sleep, feeding and attacking, unless blinkWhenManhunter is set to true, in which case the animal will blink close to its target.
+       
         public int blinkInterval = 500;
         public IntRange distance = new IntRange(5, 10);
         public bool warpEffect = false;
+        public bool effectOnlyWhenManhunter = false;
+        public bool blinkWhenManhunter = false;
 
 # How do I use this code?
 
