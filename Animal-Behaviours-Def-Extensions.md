@@ -9,6 +9,15 @@ public class AnimalStatExtension : DefModExtension
     }
 ```
 
+It also allows you to put an image of an animal in its info card
+
+```
+        public bool showImageInInfoCard = false;
+        public string ImageToShowInInfoCard = "UI/EmptyImage";
+```
+
+Image is recommended to be 300 x 300 px and have a transparen background.
+
 # How do I use this code?
 
 Def Extensions are added to the ThingDef of the animal you want to add them to. For example, the Lernaean Hydra in Magical menagerie uses this to display details about its roles and ranged abilities. All entries point to translateable strings in Languages/English/Keyed/Misc_Gameplay.xml
