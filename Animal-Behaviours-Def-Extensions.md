@@ -16,7 +16,7 @@ It also allows you to put an image of an animal in its info card
         public string ImageToShowInInfoCard = "UI/EmptyImage";
 ```
 
-Image is recommended to be 300 x 300 px and have a transparen background.
+Image is recommended to be 300 x 300 px and have a transparent background.
 
 # How do I use this code?
 
