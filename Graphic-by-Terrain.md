@@ -1,4 +1,4 @@
-CompGasProducer makes an animal change graphic when it steps on some terrains
+CompGraphicByTerrain makes an animal change graphic when it steps on some terrains
 
         
 
