@@ -21,6 +21,7 @@
 * [Use custom structure in quests](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Use-custom-structure-in-quests)
 * [Use custom structure in scenarios](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Use-custom-structure-in-scenarios)
 * [Use custom structure with worldObjects](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Use-custom-structure-with-worldObjects)
+* [Prevent settlement spawning](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Prevent-settlement-spawning)
 
 # Multi Verb Combat Framework - MVCF
 
