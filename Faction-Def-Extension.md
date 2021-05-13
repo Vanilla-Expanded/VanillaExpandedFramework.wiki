@@ -114,3 +114,58 @@ If, for some reason, two or more factions both have `startingGoodwillByFactionDe
 ```
 
 In this case, the *final* mutual goodwill between the Foobar and the Wahoo factions will be a random value between **-90** and **-65**
+
+# Restricting biomes that faction settlements can spawn in
+
+If your faction prefers to spawn its settlements in only some biomes, add an `allowedBiomes` containing a list of `BiomeDef`s:
+
+```xml
+<FactionDef>
+	<defName>FactionA</defName>
+	<!-- Remaining XML nodes and tags omitted for clarity -->
+	<modExtensions>
+		<li Class="VFECore.FactionDefExtension">			
+			<allowedBiomes>
+				<!-- List of allowed BiomeDefs -->
+			</allowedBiomes>			
+		</li>
+	</modExtensions>
+</FactionDef>
+```
+
+Conversely, if your faction can spawn in most biomes except for a few that they'd rather avoid, add an `disallowedBiomes` containing a list of `BiomeDef`s:
+
+```xml
+<FactionDef>
+	<defName>FactionA</defName>
+	<!-- Remaining XML nodes and tags omitted for clarity -->
+	<modExtensions>
+		<li Class="VFECore.FactionDefExtension">			
+			<disallowedBiomes>
+				<!-- List of disallowed BiomeDefs -->
+			</disallowedBiomes>	
+		</li>
+	</modExtensions>
+</FactionDef>
+```
+
+**Example**
+
+In the [Vanilla Factions Expanded: Vikings mod](https://github.com/AndroidQuazar/Vanilla-Factions-Expanded-Vikings), the following configuration makes Viking factions prefer Ice Sheets, Sea Ice, Boreal Forests, Cold Bogs and Tundras:
+
+```xml
+<FactionDef ParentName="HumanFactionBase" Name="VFEV_VikingBase" Abstract="True">
+	<!-- Remaining XML nodes and tags omitted for clarity -->
+	<modExtensions>
+		<li Class="VFECore.FactionDefExtension">			
+			<allowedBiomes>
+				<li>IceSheet</li>
+				<li>SeaIce</li>
+				<li>BorealForest</li>
+				<li>ColdBog</li>
+				<li>Tundra</li>
+			</allowedBiomes>	
+		</li>
+	</modExtensions>
+</FactionDef>
+```
