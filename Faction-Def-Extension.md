@@ -37,4 +37,80 @@ Possible use cases include:
 * Multiple factions of the same `Faction_Republic` type are mutual rivals
 * Different starting goodwill for different starting player factions/scenarios; for instance, `Faction_CatEmpire` is initially friendly with `PlayerColony`, `PlayerTribe` and `Faction_CatPlayerColony`, but extremely hostile towards `Faction_MousePlayerColony` from another mod
 
-Details on how to specify these initial relations will be described shortly.
+To specify custom initial goodwill by faction type, add a `startingGoodwillByFactionDefs` node, containing a list of `FactionDef`s with their corresponding allowed starting goodwill ranges:
+
+```xml
+<FactionDef>
+	<defName>FactionA</defName>
+	<!-- Remaining XML nodes and tags omitted for clarity -->
+	<modExtensions>
+		<li Class="VFECore.FactionDefExtension">			
+			<startingGoodwillByFactionDefs>
+				<FactionB>-100~-80</FactionB> <!-- Faction A's starting goodwill with Faction B will be between -100 and -80 -->
+				<FactionC>-25~25</FactionC> <!-- Faction A's starting goodwill with Faction C will be between -25 and 25 -->
+				<FactionD>42~-69</FactionD> <!-- Faction A's starting goodwill with Faction D will be between 42 and 69 -->
+			</startingGoodwillByFactionDefs>			
+		</li>
+	</modExtensions>
+</FactionDef>
+```
+
+Upon initial world generation or when a new faction is added to an existing savegame, the game will iterate through every possible pair of relations between `FactionA` and any other faction, and if the other faction's type matches `FactionB`, `FactionC` or `FactionD`, it will set their starting relations with `FactionA` to within the specified range allowed for each faction type.
+
+**Example 1**
+
+In the [Mousekin Race mod](https://github.com/sumghai/MousekinRace), the following configuration makes `Mousekin_FactionKingdom` factions:
+* Neutral or mildly friendly to Mousekin settler and refugee starting players
+* Hostile or neutral to other Mousekin Kingdoms (representing possible alliances or rivalries with other Kingdoms)
+* Hostile to Independent/Rebel Mousekins
+* Friendly to Mousekin Gypsies
+
+```xml
+<FactionDef>
+	<defName>Mousekin_FactionKingdom</defName>
+	<!-- Remaining XML nodes and tags omitted for clarity -->
+	<modExtensions>
+		<li Class="VFECore.FactionDefExtension">
+			<startingGoodwillByFactionDefs>
+				<Mousekin_PlayerFaction_Settlers>10~20</Mousekin_PlayerFaction_Settlers>
+				<Mousekin_PlayerFaction_Refugees>10~20</Mousekin_PlayerFaction_Refugees>
+				<Mousekin_FactionKingdom>-20~20</Mousekin_FactionKingdom>
+				<Mousekin_FactionIndyTown>-100~-80</Mousekin_FactionIndyTown>
+				<Mousekin_FactionGypsy>30~40</Mousekin_FactionGypsy>
+			</startingGoodwillByFactionDefs>
+		</li>
+	</modExtensions>
+</FactionDef>
+```
+
+**Example 2**
+
+If, for some reason, two or more factions both have `startingGoodwillByFactionDefs` lists with entries that reference each other, the resulting mutual relation will be the *worst possible* of the specified ranges.
+
+```xml
+<FactionDef>
+	<defName>Faction_Foobar</defName>
+	<!-- Remaining XML nodes and tags omitted for clarity -->
+	<modExtensions>
+		<li Class="VFECore.FactionDefExtension">
+			<startingGoodwillByFactionDefs>
+				<Faction_Wahoo>-90~-20</Faction_Wahoo>
+			</startingGoodwillByFactionDefs>
+		</li>
+	</modExtensions>
+</FactionDef>
+
+<FactionDef>
+	<defName>Faction_Wahoo</defName>
+	<!-- Remaining XML nodes and tags omitted for clarity -->
+	<modExtensions>
+		<li Class="VFECore.FactionDefExtension">
+			<startingGoodwillByFactionDefs>
+				<Faction_Foobar>-75~-65</Faction_Foobar>
+			</startingGoodwillByFactionDefs>
+		</li>
+	</modExtensions>
+</FactionDef>
+```
+
+In this case, the *final* mutual goodwill between the Foobar and the Wahoo factions will be a random value between **-90** and **-65**
