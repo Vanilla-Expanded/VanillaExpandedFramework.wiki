@@ -5,6 +5,7 @@
 * [CompApparelHediffs](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompApparelHediffs)
 * [QuestNode_GetFaction](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/QuestNode_GetFaction)
 * [Expandable projectiles](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Expandable-projectiles)
+* [Faction Def Extension](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Faction-Def-Extension)
 
 # Item Processor
 
