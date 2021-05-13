@@ -18,7 +18,7 @@ public class FactionDefExtension : DefModExtension
 
 # How do I use this code?
 
-Add the `VFECore.FactionDefExtension` Def Extension to the `FactionDef` you want to customize, and specify the optional parameters as desired:
+Add the `VFECore.FactionDefExtension` Def Extension to the `FactionDef` you want to customize, and specify optional parameters as desired:
 
 ```xml
 <modExtensions>
@@ -27,3 +27,14 @@ Add the `VFECore.FactionDefExtension` Def Extension to the `FactionDef` you want
 	</li>
 </modExtensions>
 ```
+
+# Setting initial relations between factions
+
+This allows you to set initial goodwill values and relations between your faction and any number of `FactionDef`s. 
+
+Possible use cases include:
+* `Faction_Kingdom` and `Faction_Rebels` are mutual enemies, so even if both factions are friendly with the player, they should attack each other if their caravans happen to meet on the player colony map
+* Multiple factions of the same `Faction_Republic` type are mutual rivals
+* Different starting goodwill for different starting player factions/scenarios; for instance, `Faction_CatEmpire` is initially friendly with `PlayerColony`, `PlayerTribe` and `Faction_CatPlayerColony`, but extremely hostile towards `Faction_MousePlayerColony` from another mod
+
+Details on how to specify these initial relations will be described shortly.
