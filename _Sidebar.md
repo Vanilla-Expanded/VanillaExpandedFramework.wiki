@@ -39,6 +39,7 @@
   * [Acid Attacks and Acid Immunity](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Acid-Attacks-and-Acid-Immunity)
   * [Animal Resources](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Resources)
   * [Asexual Reproduction](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Asexual-Reproduction)
+  * [Auto Nutrition](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Auto-Nutrition)
   * [Blink](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Blink)
   * [Build Periodically](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Build-Periodically)
   * [Change Weather](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Change-Weather)
