@@ -48,6 +48,7 @@
   * [Die After Period](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Die-After-Period)
   * [Dig Periodically](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Dig-Periodically)
   * [Dig When Hungry](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Dig-When-Hungry)
+  * [Disease Immunity](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Disease-Immunity)
   * [Eat Weird Food](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Eat-Weird-Food)
   * [Electrified](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Electrified)
   * [Exploding Hatcher](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Exploding-Hatcher)
