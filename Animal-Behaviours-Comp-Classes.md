@@ -13,6 +13,7 @@ The AnimalBehaviours module of the framework has A LOT of comp classes that can 
 * [Dig Periodically](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Dig-Periodically): Allows an animal to dig in the ground for a given resource
 * [Dig When Hungry](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Dig-When-Hungry): Allows an animal to dig in the ground for a given resource, but only when hungry
 * [Disease Immunity](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Disease-Immunity): Makes an animal recover from specified diseases
+* [Drop on Death](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Drop-on-Death): Makes an animal drop resources immediately when killed
 * [Eat Weird Food](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Eat-Weird-Food): Makes animals have any dietary needs you choose
 * [Electrified](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Electrified): Makes creatures recharge batteries nearby
 * [Exploding Hatcher](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Exploding-Hatcher): Makes an egg item explode when hatching
