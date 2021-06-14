@@ -14,7 +14,7 @@ It is a comp class, so you just add it in XML in the `<comps>` tag of the animal
 
 ```
 <comps>
-	<li Class="VFEI.CompProperties_FilthProducer">
+	<li Class="AnimalBehaviours.CompProperties_FilthProducer">
 		<filthType>VFEI_Filth_Slime</filthType> 
 		<rate>0.3</rate> 
 		<radius>1</radius> 
