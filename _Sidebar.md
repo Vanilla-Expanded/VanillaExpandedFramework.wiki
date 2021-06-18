@@ -85,6 +85,8 @@
 # Apparel
 
 * [Apparel Comp Classes](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Apparel)
+  * [Camouflage](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Camouflage)
+  * [Switch Apparel](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Switch-Apparel)
 
 # Cuisine
 
