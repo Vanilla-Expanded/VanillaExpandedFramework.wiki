@@ -1,17 +1,10 @@
-The Apparel module of the framework has one comp class that can be added to any apparel item to provide special behaviours:
+The Apparel module of the framework has two comp classes that can be added to any apparel item to provide special behaviours:
 
-* CompProperties_SwitchApparel: New Comp that allows switching between different apparels, but only if they have the same layers and bodypartgroups.
+* [Camouflage](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Camouflage): Hostile pawns that wear this apparel will have their name hidden from the player, and they cannot be manually selected while on the map.
+* [Switch Apparel](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Switch-Apparel): New Comp that allows switching between different apparels, but only if they have the same layers and bodypartgroups.
 
 # How do I use this code?
 
-It is a comp class, so you just add it in XML in the `<comps>` tag of the apparel item you want to be able to be swapped.
+They are all comp classes, so you just add them in XML in the `<comps>` tag of an appropiate hediff. Check any of the examples to see.
 
-```
-<comps>
-	<li Class="VanillaApparelExpanded.CompProperties_SwitchApparel">
-		<SwitchTo></SwitchTo>                   //ThingDef to switch to
-		<graphicPath></graphicPath>             //graphicPath for the gizmo icon (default is UI/Gizmo/Switch)		
-		<label></label>                         //description label for the gizmo
-	</li>
-</comps>
-```
+
