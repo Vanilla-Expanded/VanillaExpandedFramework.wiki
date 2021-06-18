@@ -76,6 +76,7 @@
   * [Thought Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Thought-Effecter)
   * [Untameable](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Untameable)
 * [Animal Behaviours Hediff Comp Classes](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Behaviours-Hediff-Comp-Classes)
+  * [Hediff Thought Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Hediff-Thought-Effecter)
   * [Turn When Dead](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Turn-When-Dead)
   * [Resurrect](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Resurrect)
 * [Animal Behaviours Damage Workers](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Behaviours-Damage-Workers)
