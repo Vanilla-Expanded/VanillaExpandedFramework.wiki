@@ -1,0 +1,37 @@
+This is a new DefModExtension, that you can add to any Thing with the Building_WorkTable class (or one that inherit from it). It will allow your Thing to inherit all the recipes (including modded ones) of the wanted other Building_WorkTable.
+
+# How to use this code?
+
+Here is the simplest example (from Vanilla Furniture Expanded Production):
+```xml
+<modExtensions>
+  <li Class="RecipeInheritance.ThingDefExtension">
+    <inheritRecipesFrom>
+      <li>TableMachining</li>
+    </inheritRecipesFrom>
+  </li>
+</modExtensions>
+```
+It will make your bench inherit from all the recipes of the machining table.
+Other xml tags you can use:
+- allowedProductFilter, allow only the recipes that produce a thing matching this filter
+- allowedRecipes, to only allow specific recipes
+- disallowedProductFilter, disallow all the recipes that produce a thing matching this filter
+- disallowedRecipes, to disallow specific recipes
+
+Here is a more advanced example:
+```xml
+<modExtensions>
+  <li Class="RecipeInheritance.ThingDefExtension">
+    <inheritRecipesFrom>
+      <li>FabricationBench</li>
+    </inheritRecipesFrom>
+    <allowedProductFilter>
+      <categories>
+        <li>Manufactured</li>
+      </categories>
+    </allowedProductFilter>
+  </li>
+</modExtensions>
+```
+It inherits all recipes of the fabrication bench that produce a thing of the manufactured category.
