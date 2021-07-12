@@ -7,6 +7,7 @@
 * [Expandable projectiles](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Expandable-projectiles)
 * [Faction Def Extension](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Faction-Def-Extension)
 * [Toggable patches](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Toggable-patches)
+* [Recipes Inheritance](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Recipes-Inheritance)
 
 # Item Processor
 
