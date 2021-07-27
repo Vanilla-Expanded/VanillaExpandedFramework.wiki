@@ -22,6 +22,8 @@ CompDigWhenHungry allows an animal to dig in the ground for a given resource, bu
         public int timeToDigForced = 120000;
         //Frostmites dig for dead wildmen
         public bool isFrostmite = false;
+        //Dig only if during growing season
+        public bool digOnlyOnGrowingSeason = false;
 
 
 # How do I use this code?
