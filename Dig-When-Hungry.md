@@ -24,6 +24,8 @@ CompDigWhenHungry allows an animal to dig in the ground for a given resource, bu
         public bool isFrostmite = false;
         //Dig only if during growing season
         public bool digOnlyOnGrowingSeason = false;
+        public int minTemperature = 0;
+        public int maxTemperature = 58;
 
 
 # How do I use this code?
