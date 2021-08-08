@@ -34,6 +34,9 @@ CompEatWeirdFood forks the whole vanilla animal eating classes so the animal can
         public bool drainBattery = false;
         public float percentageDrain = 0.1f;
 
+        //If food is a plant, receive nutrition according to growth
+        public bool areFoodSourcesPlants = false;       
+
         //This is just for No Water No Life compatibility
         public bool needsWater = true;
 
