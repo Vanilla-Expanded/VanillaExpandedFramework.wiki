@@ -86,6 +86,7 @@
   * [Resurrect](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Resurrect)
 * [Animal Behaviours Damage Workers](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Behaviours-Damage-Workers)
 * [Animal Behaviours Def Extensions](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Behaviours-Def-Extensions)
+* [Animal Behaviours Extra Defs](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Behaviours-Extra-Defs)
 
 # Apparel
 
