@@ -56,6 +56,7 @@
   * [Drop on Death](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Drop-on-Death)
   * [Eat Weird Food](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Eat-Weird-Food)
   * [Electrified](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Electrified)
+  * [Enrage Other Pawns](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Enrage-Other-Pawns)
   * [Exploding Hatcher](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Exploding-Hatcher)
   * [Extreme Xenophobia](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Extreme-Xenophobia)
   * [Fertilizer](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Fertilizer)
