@@ -7,6 +7,7 @@ The AnimalBehaviours module of the framework has A LOT of comp classes that can 
 * [Auto Nutrition](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Auto-Nutrition): Makes an animal eat automatically without consuming anything visible to the player (ants, air, etc)
 * [Blink](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Blink): Animal changes position uncontrollably every X ticks. This behaviour only happens when the animal is iddle.
 * [Build Periodically](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Build-Periodically): Allows an animal to periodically create a building
+* [Cause Incident](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Cause-Incident): Periodically triggers an ingame incident (eclipse, aurora, etc)
 * [Change Weather](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Change-Weather): Animal changes the map's weather when spawned
 * [Corpse Decayer](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Corpse-Decayer): Makes an animal detect nearby corpses and increase its hunger meter by decaying them, rotting them in the process
 * [Destroy This Item](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Destroy-This-Item): Can be used to allow the player to get rid of unwanted animal products that aren't otherwise easy to get rid of
