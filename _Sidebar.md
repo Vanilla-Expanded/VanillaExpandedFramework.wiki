@@ -45,6 +45,7 @@
   * [Blink](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Blink)
   * [Build Periodically](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Build-Periodically)
   * [Cause Incident](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Cause-Incident)
+  * [Change Def if Not Unique](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Change-Def-if-Not-Unique)
   * [Change Weather](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Change-Weather)
   * [Corpse Decayer](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Corpse-Decayer)
   * [Destroy This Item](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Destroy-This-Item)
