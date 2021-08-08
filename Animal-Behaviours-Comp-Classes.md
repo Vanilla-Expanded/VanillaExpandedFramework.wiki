@@ -19,6 +19,7 @@ The AnimalBehaviours module of the framework has A LOT of comp classes that can 
 * [Drop on Death](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Drop-on-Death): Makes an animal drop resources immediately when killed
 * [Eat Weird Food](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Eat-Weird-Food): Makes animals have any dietary needs you choose
 * [Electrified](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Electrified): Makes creatures recharge batteries nearby
+* [Enrage Other Pawns](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Enrage-Other-Pawns): Causes other animals to go manhunter when it does
 * [Exploding Hatcher](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Exploding-Hatcher): Makes an egg item explode when hatching
 * [Extreme Xenophobia](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Extreme-Xenophobia): Makes a colonist attack any other colonist that isn't from a given list of pawnkinddefs (useful only if you have different races by using Humanoid Alien Races)
 * [Fertilizer](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Fertilizer): Makes animal change floor terrain when it passes through
