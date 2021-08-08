@@ -34,3 +34,4 @@ Defs are added just by creating an XML file for them. Examples:
 </AnimalBehaviours.AnimalsDisabledFromQuestsDef>
 ```
 
+Poor rat, why do you hate rats? You monster
