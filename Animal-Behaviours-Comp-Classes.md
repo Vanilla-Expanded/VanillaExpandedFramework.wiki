@@ -41,6 +41,7 @@ The AnimalBehaviours module of the framework has A LOT of comp classes that can 
 * [Regeneration](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Regeneration): Makes the animal regenerate its own health
 * [State After Health Loss](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/State-After-Health-Loss): Makes the animal get a given mind state after losing a given amount of health
 * [Summon On Spawn](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Summon-On-Spawn): Summons other animals when this animal is spawned on a map
+* [Swallow Whole](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Swallow-Whole): Makes animal capable of swallowing other animals or colonists whole, and digesting them after its stomach is full
 * [Thought Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Thought-Effecter): Makes the animal cause a thought on nearby pawns
 * [Untameable](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Untameable): Makes this animal untameable, and either go wild if tamed, or manhunter
 
