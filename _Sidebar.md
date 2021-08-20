@@ -78,6 +78,7 @@
   * [Regeneration](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Regeneration)
   * [State After Health Loss](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/State-After-Health-Loss)
   * [Summon On Spawn](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Summon-On-Spawn)
+  * [Swallow Whole](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Swallow-Whole)
   * [Thought Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Thought-Effecter)
   * [Untameable](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Untameable)
 * [Animal Behaviours Hediff Comp Classes](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Behaviours-Hediff-Comp-Classes)
