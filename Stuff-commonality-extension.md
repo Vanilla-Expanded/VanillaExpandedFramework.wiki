@@ -15,3 +15,5 @@ VEF Framework provides you with a way to manage commonality of stuff materials a
 
 
 Offset values allow you to offset the default commonality value that the game has for the given material. Factor fields are used to multiply on the default commonality value. You can combine both fields and offset values will be calculated first and then factor values.
+
+All the provided fields are optional. You can omit any fields that you do not want to set.
