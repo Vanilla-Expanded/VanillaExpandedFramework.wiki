@@ -8,6 +8,7 @@
 * [Faction Def Extension](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Faction-Def-Extension)
 * [Toggable patches](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Toggable-patches)
 * [Recipes Inheritance](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Recipes-Inheritance)
+* [Stuff commonality extension](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Stuff-commonality-extension)
 
 # Item Processor
 
