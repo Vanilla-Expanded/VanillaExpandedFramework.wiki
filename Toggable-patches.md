@@ -1,8 +1,5 @@
-You can now add toggables patches, they can be turned on/off from the Vanilla Framework Expanded settings :
-
-![Framework settings](https://i.imgur.com/6TBfZ1e.png)
-
-This is how to define them (exemple from Vanilla Expanded - Royalty Patches), they still need to be in the Patches folder :
+You can now add toggables patches, they can be turned on/off from the Vanilla Framework Expanded settings.
+This is how to define them (example from Vanilla Expanded - Royalty Patches), they still need to be in the Patches folder :
 
 ```xml
   <Operation Class="VFECore.PatchOperationToggableSequence">
@@ -22,3 +19,7 @@ This is how to define them (exemple from Vanilla Expanded - Royalty Patches), th
     </operations>
   </Operation>
 ```
+
+- enabled: Default value of the patch
+- label: Text that will be used in the VFE settings
+- operations: same as the vanilla sequence operations tag [Rimworld wiki](https://rimworldwiki.com/wiki/Modding_Tutorials/PatchOperations#PatchOperationSequence)
