@@ -1,8 +1,8 @@
-⚠️ First you need to export your own structures ➡️ [Exporting your own structures](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Exporting-your-own-structures)
+First you need to export your own structures ➡️ [Exporting your own structures](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Exporting-your-own-structures)
 
 # Prerequisites
 
-First create a new `SitePartDef`, here is an exemple (from Vanilla Faction Expanded Mechanoid):
+First create a new `SitePartDef`, here is an example (from Vanilla Faction Expanded Mechanoid):
 
 ```xml
   <SitePartDef>
@@ -19,11 +19,11 @@ First create a new `SitePartDef`, here is an exemple (from Vanilla Faction Expan
 ```
 
 Then create a new `GenStepDef`.
-* ⚠️ You **need** to add `<linkWithSite>` with the defName of the SitePartDef you created before or it won't work (see exemple below).
+* ⚠️ You **need** to add `<linkWithSite>` with the defName of the SitePartDef you created before, or it won't work (see example below).
 * Use `KCSG.GenStep_CustomStructureGen` as the `<genStep>` Class.
-* There is no limits in the number of `structureLayoutDefs` `<structureLayoutDefs>` can accept.
+* There are no limits in the number of `structureLayoutDefs` `<structureLayoutDefs>` can accept.
 
-Exemple:
+Example:
 ```xml
   <GenStepDef>
     <defName>VFEV_AbandonedFactory</defName>
@@ -44,12 +44,56 @@ Exemple:
   </GenStepDef>
 ```
 
+There is a "Ruin" option available. It can be customized, and will ruin your structure randomly (at generation). This is usually better than making ruins yourself, because it means fewer structures to export, and more ruins variety. To enable the option, follow the example below (from Vanilla Faction Expanded Medieval):
+
+```xml
+<GenStepDef>
+  <defName>VFEM_CastleRuins</defName>
+  <linkWithSite>VFEM_CastleRuins</linkWithSite>
+  <order>450</order>
+  <genStep Class="KCSG.GenStep_CustomStructureGen">
+    <structureLayoutDefs>
+      <li>VFEM_Castle1</li>
+      <li>VFEM_Castle2</li>
+      <li>VFEM_Castle3</li>
+      <li>VFEM_Castle4</li>
+      <li>VFEM_Castle5</li>
+      <li>VFEM_Castle6</li>
+    </structureLayoutDefs>
+    <shouldRuin>true</shouldRuin>
+    <!-- Premade option, you can add or remove any of them, and also add custom ones -->
+    <ruinSymbolResolvers>
+      <li>kcsg_randomdamage</li>
+      <li>kcsg_randomfilth</li>
+      <li>kcsg_randomterrainremoval</li>
+      <li>kcsg_randomroofremoval</li>
+      <li>kcsg_randomitemremoval</li>
+      <li>kcsg_removeperishable</li>
+      <li>kcsg_destroyrefuelablelightsource</li>
+      <li>kcsg_scatterstuffaround</li>
+    </ruinSymbolResolvers>
+    <!-- Only if tou use kcsg_randomfilth -->
+    <filthTypes>
+      <li>Filth_Dirt</li>
+      <li>Filth_Trash</li>
+      <li>Filth_RubbleBuilding</li>
+    </filthTypes>
+    <!-- Only if tou use kcsg_scatterstuffaround-->
+    <scatterThings>
+      <li>Gold</li>
+      <li>Silver</li>
+    </scatterThings>
+    <scatterChance>0.02</scatterChance>
+  </genStep>
+</GenStepDef>
+```
+
 # Editing the `QuestScriptDef`
 
 Most of the quests use the `QuestNode_GetSitePartDefsByTagsAndFaction` node. If yours don't, add it in `QuestScriptDef/root[Class="QuestNode_Sequence"]/nodes`.
 You can now add the defName of the `SitePartDef` you created earlier to `<sitePartsTags>`.
 
-Exemple (abandonned factory quest from Vanilla Faction Expanded Mechanoid):
+Example (abandoned factory quest from Vanilla Faction Expanded Mechanoid):
 ```xml
 <li Class="QuestNode_GetSitePartDefsByTagsAndFaction">
   <storeAs>sitePartDefs</storeAs>
@@ -63,12 +107,12 @@ Exemple (abandonned factory quest from Vanilla Faction Expanded Mechanoid):
 
 # Utilities
 
-## Add ennemies to quest map
+## Add enemies to quest map
 
-The `SitePartDef` we created earlier won't spawn ennemies. That's why this framework also contain the premade `KCSG_EnnemiesPresence` `SitePartDef`.
-If you add it to the `QuestNode_GetSitePartDefsByTagsAndFaction` node, it will spawn ennemies on the quest map. It generate a combat group of pawns using  the current player wealth.
+The `SitePartDef` we created earlier won't spawn enemies. That's why this framework also contain the premade `KCSG_EnnemiesPresence` `SitePartDef`.
+If you add it to the `QuestNode_GetSitePartDefsByTagsAndFaction` node, it will spawn enemies on the quest map. It generates a combat group of pawns using the current player wealth.
 
-Exemple (abandonned factory quest from Vanilla Faction Expanded Mechanoid):
+Example (abandoned factory quest from Vanilla Faction Expanded Mechanoid):
 ```xml
 <li Class="QuestNode_GetSitePartDefsByTagsAndFaction">
   <storeAs>sitePartDefs</storeAs>
@@ -81,14 +125,14 @@ Exemple (abandonned factory quest from Vanilla Faction Expanded Mechanoid):
 </li>
 ```
 
-### Want to cusomize the ennemy group?
+### Want to customize the enemy group?
 
-Create a new `SitePartDef`, a new `GenStepDef` with `KCSG.GenStep_EnnemiesPresence` as a Class and add it to the node instead of `KCSG_EnnemiesPresence`.
+Create a new `SitePartDef`, a new `GenStepDef` with `KCSG.GenStep_EnnemiesPresence` as a class and add it to the node instead of `KCSG_EnnemiesPresence`.
 Options available:
-* `forcedfaction` to force ennemies to spawn part of this faction (map faction owner will also be changed to this faction).
-* `spawnOnEdge` if you want ennemies to come from the edge of the map.
+* `forcedfaction` to force enemies to spawn part of this faction (map faction owner will also be changed to this faction).
+* `spawnOnEdge` if you want enemies to come from the edge of the map.
 
-Exemple:
+Example:
 ```xml
   <SitePartDef>
     <defName>Custom_EnnemiesPresence</defName>
