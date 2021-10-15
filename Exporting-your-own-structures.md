@@ -83,3 +83,35 @@ And symbolDefs:
 ```
 
 ### Customizing symbols
+
+## CryptosleepCasket, CorpseCasket and any building that inherit from them
+
+If you're planning to use a building which can contain pawn, you will need to create a custom symbol. For example:
+```xml
+<KCSG.SymbolDef>
+  <defName>MyCasket_West</defName>
+  <thing>CryptosleepCasket</thing>
+  <rotation>West</rotation>
+  <containPawnKindAnyOf> <!-- All the possible pawnKindDefs -->
+    <li>pawn1</li>
+    <li>pawn2</li>
+  </containPawnKindAnyOf>
+  <containPawnKindForPlayerAnyOf> <!-- If the map faction is Player, those pawnkinds are used -->
+    <li>pawnforPlayer1</li>
+    <li>pawnforPlayer2</li>
+  </containPawnKindForPlayerAnyOf>
+  <chanceToContainPawn>0.1</chanceToContainPawn>
+  <spawnPartOfFaction>true</spawnPartOfFaction> <!-- If the map faction is Player, pawn is spawned part of it -->
+</KCSG.SymbolDef>
+```
+
+## Crate and any building that inherit from it
+```xml
+<KCSG.SymbolDef>
+  <defName>MyCrate_North</defName>
+  <thing>AncientHermeticCrate</thing>
+  <rotation>North</rotation>
+  <thingSetMakerDef>MapGen_AncientComplex_SecurityCrate</thingSetMakerDef> <!-- Can be any thingSetMakerDef -->
+  <crateStackMultiplier>5</crateStackMultiplier> <!-- default is 1, will not spawn stack bigger than the item maxStackSize -->
+</KCSG.SymbolDef>
+```
