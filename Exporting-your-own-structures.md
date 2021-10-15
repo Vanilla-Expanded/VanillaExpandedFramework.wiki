@@ -20,62 +20,43 @@ Can be used to export structure without size limitation. Allow to export non-squ
 
 No matter which tool you will be using, the export window will show up:
 
-![](https://i.imgur.com/1MKMKpg.png)
+![](https://i.imgur.com/yzknI0i.png)
 
-- You now need to choose a defName for this structure. Good practice is to add an identifier (for example, VFEM for Vanilla Faction Expanded Mechanoid) before your defName. It will prevent incompatibilities with other mods.
-- You can tag a structure to only be chosen when royalty is found. ⚠️ Don't use only royalty only structures, always add at least one non royalty alternative.
-- You can also add tags to a structure, this is only needed if you plan on using the structure with `SettlementDef`. All tags added will appears on the windows and can then be deleted.
-- Symbols defName and symbol prefix are required. Prefix is an identifier (for example VFEM for Vanilla Faction Expanded Mechanoid). This will prevent incompatibilities with other mods.
+- You now need to choose a defName for this structure (don't add the prefix here, there is another input field for it).
 
-Now that you are done, you can copy the structure layout, paste in your mod Defs folder, and do the same for the symbols.
+- You can set the exported structure as a stockpile, this is only useful if you plan on using the structure with [`SettlementDef`](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Custom-faction-bases#using-settlementlayoutdef-for-a-faction-base).
 
-:warning: It is possible that no new symbols are needed, that's because a lot of vanilla symbols are already exported in this framework.
+- By default, power conduit are spawned under all impassable buildings and doors (only for industrial+ factions). This can be disabled here.
 
-You should have something looking like this (examples are from Vanilla Faction Expanded: Mechanoid):
-> layouts `<li>` have been reduced for visibility
+- Filth isn't exported by default, it can be enabled here.
+
+- Structure defName prefix field is required. Prefix is an identifier (for example, VFEM for Vanilla Faction Expanded Mechanoid). This will also be used as symbol prefix, and should prevent incompatibilities with other mods.
+
+- You can also add tags to a structure, this is only needed if you plan on using the structure with [`SettlementDef`](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Custom-faction-bases#using-settlementlayoutdef-for-a-faction-base). Simply use the input field and then press "Add tag". All added tags will be displayed, with the option to remove them.
+
+- You can also add mods required (the package ID!) for a structure to be used in-game (note that if you use modded stuff to build stuffable buildings and the mod isn't loaded, the stuff will be replaced automatically). 
+
+Now that you are done, you can copy the structure layout, paste in a file inside your mod Defs folder, and do the same for the symbols.
+
+:warning: It is possible that no new symbols are needed, that's because all vanilla symbols are already exported automatically.
+
+You should have something looking like this (examples are from Vanilla Faction Expanded: Medieval):
+> `<li>` have been reduced for visibility
 
 ```xml
 <KCSG.StructureLayoutDef>
-  <defName>VFEM_BroadcastingStation1</defName>
+  <defName>VFEM_Castle1</defName>
   <layouts>
     <li>...</li>
     <li>...</li>
   </layouts>
   <roofGrid>
-    <li>.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.</li>
-    <li>.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.</li>
-    <li>.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.</li>
-    <li>.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.</li>
-    <li>.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.</li>
-    <li>.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.</li>
-    <li>.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.</li>
-    <li>.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.</li>
-    <li>.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.</li>
-    <li>.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.</li>
-    <li>.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.</li>
-    <li>.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.</li>
-    <li>.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.</li>
-    <li>.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,1,1,1,1,1,1,1,.,.,.,.,.,.,.,.</li>
-    <li>.,.,.,.,.,.,.,.,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,.,.,.,.,.,.,.,.</li>
-    <li>.,.,.,.,.,.,.,.,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,.,.,.,.,.,.,.,.</li>
-    <li>.,.,.,.,.,.,.,.,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,.,.,.,.,.,.,.,.</li>
-    <li>.,.,.,.,.,.,.,.,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,.,.,.,.,.,.,.,.</li>
-    <li>.,.,.,.,.,.,.,.,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,.,.,.,.,.,.,.,.</li>
-    <li>.,.,.,.,.,.,.,.,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,.,.,.,.,.,.,.,.</li>
-    <li>.,.,.,.,.,.,.,.,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,.,.,.,.,.,.,.,.</li>
-    <li>.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,1,1,1,1,1,1,1,.,.,.,.,.,.,.,.</li>
-    <li>.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.</li>
-    <li>.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.</li>
-    <li>.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.</li>
-    <li>.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.</li>
-    <li>.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.</li>
-    <li>.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.</li>
-    <li>.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.</li>
-    <li>.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.</li>
-    <li>.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.</li>
-    <li>.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.</li>
-    <li>.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.,.</li>
+    <li>.,.,.</li>
+    <li>.,.,.</li>
   </roofGrid>
+  <tags>
+    <li>MedievalKingdom</li>
+  </tags>
 </KCSG.StructureLayoutDef>
 ```
 
@@ -83,21 +64,20 @@ And symbolDefs:
 
 ```xml
   <KCSG.SymbolDef>
-    <defName>VFE_Turret_ChargeBlasterCannon</defName>
-    <thing>VFE_Turret_ChargeBlasterCannon</thing>
-    <symbol>VFE_Turret_ChargeBlasterCannon</symbol>
+    <defName>VFEM_CobblestoneWall_ChunkGranite</defName>
+    <thing>VFEM_CobblestoneWall</thing>
+    <stuff>ChunkGranite</stuff>
   </KCSG.SymbolDef>
 
   <KCSG.SymbolDef>
-    <defName>VFE_MechanoidEnginesSmall_South</defName>
-    <thing>VFE_MechanoidEnginesSmall</thing>
-    <rotation>South</rotation>
-    <symbol>VFE_MechanoidEnginesSmall_South</symbol>
+    <defName>VFEM_LowRockWall_ChunkGranite</defName>
+    <thing>VFEM_LowRockWall</thing>
+    <stuff>ChunkGranite</stuff>
   </KCSG.SymbolDef>
 
   <KCSG.SymbolDef>
-    <defName>VFE_AssemblyPod</defName>
-    <thing>VFE_AssemblyPod</thing>
-    <symbol>VFE_AssemblyPod</symbol>
+    <defName>VFEM_WineBarrel_North</defName>
+    <thing>VFEM_WineBarrel</thing>
+    <rotation>North</rotation>
   </KCSG.SymbolDef>
 ```
