@@ -24,7 +24,7 @@ No matter which tool you will be using, the export window will show up:
 
 - You now need to choose a defName for this structure (don't add the prefix here, there is another input field for it).
 
-- You can set the exported structure as a stockpile, this is only useful if you plan on using the structure with [`SettlementDef`](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Custom-faction-bases#using-settlementlayoutdef-for-a-faction-base).
+- You can set the exported structure as a stockpile, this is only useful if you plan on using the structure with [`SettlementDef`](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Custom-faction-bases#using-settlementlayoutdef).
 
 - By default, power conduit are spawned under all impassable buildings and doors (only for industrial+ factions). This can be disabled here.
 
@@ -32,7 +32,7 @@ No matter which tool you will be using, the export window will show up:
 
 - Structure defName prefix field is required. Prefix is an identifier (for example, VFEM for Vanilla Faction Expanded Mechanoid). This will also be used as symbol prefix, and should prevent incompatibilities with other mods.
 
-- You can also add tags to a structure, this is only needed if you plan on using the structure with [`SettlementDef`](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Custom-faction-bases#using-settlementlayoutdef-for-a-faction-base). Simply use the input field and then press "Add tag". All added tags will be displayed, with the option to remove them.
+- You can also add tags to a structure, this is only needed if you plan on using the structure with [`SettlementDef`](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Custom-faction-bases#using-settlementlayoutdef). Simply use the input field and then press "Add tag". All added tags will be displayed, with the option to remove them.
 
 - You can also add mods required (the package ID!) for a structure to be used in-game (note that if you use modded stuff to build stuffable buildings and the mod isn't loaded, the stuff will be replaced automatically). 
 
