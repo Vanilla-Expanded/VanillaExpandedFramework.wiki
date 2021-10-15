@@ -4,7 +4,7 @@ However, there may be cases where you want to a non-hidden faction to never spaw
 
 The `canSpawnSettlements` flag can be used to control this behaviour.
 
-# Create the `KCSG.FactionSettlement` modExtension
+# Create the `KCSG.CustomGenOption` modExtension
 
 This needs to be added to your `FactionDef`, so the game knows your faction is using the custom generation code. The extension can also be added to other `FactionDef`s using patches. 
 
@@ -14,8 +14,8 @@ This needs to be added to your `FactionDef`, so the game knows your faction is u
 
 ```xml
 <modExtensions>
-	<li Class="KCSG.FactionSettlement">
-		<canSpawnSettlements>false</canSpawnSettlements>
-	</li>
+  <li Class="KCSG.CustomGenOption">
+    <canSpawnSettlements>false</canSpawnSettlements>
+  </li>
 </modExtensions>
 ```
