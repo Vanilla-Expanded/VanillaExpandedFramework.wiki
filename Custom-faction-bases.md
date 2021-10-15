@@ -1,12 +1,15 @@
-⚠️ First you need to export your own structures ➡️ [Exporting your own structures](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Exporting-your-own-structures)
+First, you need to export your own structures ➡️ [Exporting your own structures](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Exporting-your-own-structures)
 
 # Create the `KCSG.FactionSettlement` modExtension
 
-This need to be added so the game know your faction is using the custom generation code. You need to add it to your `factionDef`. The extension can also be added to other `factionDef` using patches. First thing first, you need to determine if you want to use `StructureLayoutDef`, or `SettlementLayoutDef`.
+This need to be added for the game to know your faction is using the custom generation code. You need to add it to your `FactionDef`, directly or using patches. You now need to determine if you want to use `StructureLayoutDef`, or `SettlementLayoutDef`.
 
-## Directly use `StructureLayoutDef` for a faction base
+You use `StructureLayoutDef` when your layout(s) is(are) full settlement.
+You use `SettlementLayoutDef` when your layouts are rooms that need to be placed to form a settlement.
 
-The `<li>` must contain `<useStructureLayout>True</useStructureLayout>` if you want to use only `StructureLayoutDef`.
+## Using `StructureLayoutDef`
+
+The `<li>` must contain `<useStructureLayout>True</useStructureLayout>`.
 The `<li>` must also contain a list of `StructureLayoutDef`, the list tag is `chooseFromlayouts`. There is no limits in the amount of `StructureLayoutDef` you can use.
 
 Exemple of use (from VFE Vikings, located in the `factionDef` of the mod):
@@ -26,6 +29,6 @@ Exemple of use (from VFE Vikings, located in the `factionDef` of the mod):
 </modExtensions>
 ```
 
-## Using `SettlementLayoutDef` for a faction base
+## Using `SettlementLayoutDef`
 
-- `<useStructureLayout>False</useStructureLayout>` if you want to use `SettlementLayoutDef`.
+The `<li>` must contain `<useStructureLayout>True</useStructureLayout>`.
