@@ -26,6 +26,6 @@ Exemple of use (from VFE Vikings, located in the `factionDef` of the mod):
 </modExtensions>
 ```
 
-## Using `SettlementLayoutDef` for a faction base ⚠️⚠️ With the current version of the framework this option isn't yet supported.
+## Using `SettlementLayoutDef` for a faction base
 
 - `<useStructureLayout>False</useStructureLayout>` if you want to use `SettlementLayoutDef`.
