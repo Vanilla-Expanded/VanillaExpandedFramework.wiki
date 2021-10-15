@@ -1,16 +1,16 @@
-## Export tools
+# Export tools
 
 To create a structure layout, you just need to build the structure in-game, and then use the export tool provided. You need to enable dev-mode to see the tools below:
 - The "Export" tool
 - The "Export from area" tool
 
-### Export tool
+## Export tool
 
 Can be used for structures with a max size of 51*51. Will export everything located in the square.
 
 ![](https://i.imgur.com/Qi6h1g4.png)
 
-### Export from area tool
+## Export from area tool
 
 Can be used to export structure without size limitation. Allow to export non-square rooms.
 
@@ -82,7 +82,7 @@ And symbolDefs:
   </KCSG.SymbolDef>
 ```
 
-### Customizing symbols
+# Customizing symbols
 
 Create the symbol, then add it to the layout (search and replace make it easy!). 
 
