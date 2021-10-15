@@ -10,8 +10,6 @@ Can be used for structures with a max size of 51*51. Will export everything loca
 
 ![](https://i.imgur.com/Qi6h1g4.png)
 
-Now let's say you only wanted to export the room itself, and exclude the columns, in that case use the "Export from area" tool.
-
 ### Export from area tool
 
 Can be used to export structure without size limitation. Allow to export non-square rooms.
