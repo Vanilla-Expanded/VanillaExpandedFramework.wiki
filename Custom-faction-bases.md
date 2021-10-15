@@ -1,6 +1,6 @@
 First, you need to export your own structures ➡️ [Exporting your own structures](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Exporting-your-own-structures)
 
-# Create the `KCSG.FactionSettlement` modExtension
+# Create the `KCSG.CustomGenOption` modExtension
 
 This need to be added for the game to know your faction is using the custom generation code. You need to add it to your `FactionDef`, directly or using patches. You now need to determine if you want to use `StructureLayoutDef`, or `SettlementLayoutDef`.
 
@@ -9,25 +9,30 @@ You use `SettlementLayoutDef` when your layouts are rooms that need to be placed
 
 ## Using `StructureLayoutDef`
 
-The `<li>` must contain `<useStructureLayout>True</useStructureLayout>`.
-The `<li>` must also contain a list of `StructureLayoutDef`, the list tag is `chooseFromlayouts`. There is no limits in the amount of `StructureLayoutDef` you can use.
+### Mod Extension
 
-Exemple of use (from VFE Vikings, located in the `factionDef` of the mod):
+The `<li>` must contain `<useStructureLayout>True</useStructureLayout>`.
+
+The `<li>` must also contain a list of `StructureLayoutDef`, the list tag is `chooseFromlayouts`. There are no limits in the amount of `StructureLayoutDef` you can use. Layouts mods restriction will be applied at generation, if any.
+
+Example of use (from Vanilla Faction Expanded Medieval):
 ```xml
 <modExtensions>
-  <li Class="KCSG.FactionSettlement">
+  <li Class="KCSG.CustomGenOption">
     <useStructureLayout>True</useStructureLayout>
     <chooseFromlayouts>
-      <li>VFEV_VikingVillage1</li>
-      <li>VFEV_VikingVillage2</li>
-      <li>VFEV_VikingVillage3</li>
-      <li>VFEV_VikingVillage4</li>
-      <li>VFEV_VikingVillage5</li>
-      <li>VFEV_VikingVillage6</li>
+      <li>VFEM_Castle1</li>
+      <li>VFEM_Castle2</li>
+      <li>VFEM_Castle3</li>
+      <li>VFEM_Castle4</li>
+      <li>VFEM_Castle5</li>
+      <li>VFEM_Castle6</li>
     </chooseFromlayouts>
   </li>
 </modExtensions>
 ```
+
+### Options
 
 ## Using `SettlementLayoutDef`
 
