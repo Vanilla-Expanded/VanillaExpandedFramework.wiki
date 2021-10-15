@@ -81,3 +81,5 @@ And symbolDefs:
     <rotation>North</rotation>
   </KCSG.SymbolDef>
 ```
+
+### Customizing symbols
