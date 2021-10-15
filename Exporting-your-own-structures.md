@@ -16,7 +16,7 @@ Can be used to export structure without size limitation. Allow to export non-squ
 
 ![](https://i.imgur.com/oT0kCYx.png)
 
-## The export window
+# The export window
 
 No matter which tool you will be using, the export window will show up:
 
