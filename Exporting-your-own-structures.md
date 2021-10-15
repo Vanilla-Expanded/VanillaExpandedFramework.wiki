@@ -1,8 +1,8 @@
 ## Export tools
 
-To create a structure layout, you just need to build the structure in-game, and then use the export tool provided:
-- The "Export" tool (quicker to use)
-- The "Export from area" tool (no limits!)
+To create a structure layout, you just need to build the structure in-game, and then use the export tool provided. You need to enable dev-mode to see the tools below:
+- The "Export" tool
+- The "Export from area" tool
 
 ### Export tool
 
@@ -20,21 +20,21 @@ Can be used to export structure without size limitation. Allow to export non-squ
 
 ## The export window
 
-No matter wich tool you will be using, the export window will show up:
+No matter which tool you will be using, the export window will show up:
 
 ![](https://i.imgur.com/1MKMKpg.png)
 
-- You now need to choose a defName for this structure. Good practice is to add an identifier (for exemple VFEM for Vanilla Faction Expanded Mechanoid) before your defName. It will prevents incompatibilities with other mods.
-- You can tag a structure to only be choosed when royalty is found. ⚠️ Don't use only royalty only structures, always add at least one non royalty alternative.
+- You now need to choose a defName for this structure. Good practice is to add an identifier (for example, VFEM for Vanilla Faction Expanded Mechanoid) before your defName. It will prevent incompatibilities with other mods.
+- You can tag a structure to only be chosen when royalty is found. ⚠️ Don't use only royalty only structures, always add at least one non royalty alternative.
 - You can also add tags to a structure, this is only needed if you plan on using the structure with `SettlementDef`. All tags added will appears on the windows and can then be deleted.
-- Symbols defName and symbol prefix are required. Prefix is an identifier (for exemple VFEM for Vanilla Faction Expanded Mechanoid). This will prevent incompatibilities with other mods.
+- Symbols defName and symbol prefix are required. Prefix is an identifier (for example VFEM for Vanilla Faction Expanded Mechanoid). This will prevent incompatibilities with other mods.
 
 Now that you are done, you can copy the structure layout, paste in your mod Defs folder, and do the same for the symbols.
 
 :warning: It is possible that no new symbols are needed, that's because a lot of vanilla symbols are already exported in this framework.
 
-You should have something looking like this (exemples are from Vanilla Faction Expanded: Mechanoid):
-> layouts `<li>` have been reduced for lisibilty
+You should have something looking like this (examples are from Vanilla Faction Expanded: Mechanoid):
+> layouts `<li>` have been reduced for visibility
 
 ```xml
 <KCSG.StructureLayoutDef>
