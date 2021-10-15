@@ -61,7 +61,7 @@ There is a "Ruin" option available. It can be customized, and will ruin your str
       <li>VFEM_Castle6</li>
     </structureLayoutDefs>
     <shouldRuin>true</shouldRuin>
-    <!-- Premade option, you can add or remove any of them, and also add custom ones -->
+    <!-- Premade options, you can add or remove any of them, and also add custom ones -->
     <ruinSymbolResolvers>
       <li>kcsg_randomdamage</li>
       <li>kcsg_randomfilth</li>
