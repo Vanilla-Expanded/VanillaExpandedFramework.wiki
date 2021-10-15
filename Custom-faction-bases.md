@@ -34,6 +34,35 @@ Example of use (from Vanilla Faction Expanded Medieval):
 
 ### Options
 
+* Add `<tryFindFreeArea>True</tryFindFreeArea>` if you want the structure to not be generated in the center, but in a free of mountain space (will default to center if no such space exist).
+* Ruin option:
+```xml
+    <shouldRuin>true</shouldRuin>
+    <!-- Premade options, you can add or remove any of them, and also add custom ones -->
+    <ruinSymbolResolvers>
+      <li>kcsg_randomdamage</li>
+      <li>kcsg_randomfilth</li>
+      <li>kcsg_randomterrainremoval</li>
+      <li>kcsg_randomroofremoval</li>
+      <li>kcsg_randomitemremoval</li>
+      <li>kcsg_removeperishable</li>
+      <li>kcsg_destroyrefuelablelightsource</li>
+      <li>kcsg_scatterstuffaround</li>
+    </ruinSymbolResolvers>
+    <!-- Only if tou use kcsg_randomfilth -->
+    <filthTypes>
+      <li>Filth_Dirt</li>
+      <li>Filth_Trash</li>
+      <li>Filth_RubbleBuilding</li>
+    </filthTypes>
+    <!-- Only if tou use kcsg_scatterstuffaround-->
+    <scatterThings>
+      <li>Gold</li>
+      <li>Silver</li>
+    </scatterThings>
+    <scatterChance>0.02</scatterChance>
+```
+
 ## Using `SettlementLayoutDef`
 
 The `<li>` must contain `<useStructureLayout>True</useStructureLayout>`.
