@@ -84,6 +84,8 @@ And symbolDefs:
 
 ### Customizing symbols
 
+Create the symbol, then add it to the layout (search and replace make it easy!). 
+
 ## CryptosleepCasket, CorpseCasket and any building that inherit from them
 
 If you're planning to use a building which can contain pawn, you will need to create a custom symbol. For example:
