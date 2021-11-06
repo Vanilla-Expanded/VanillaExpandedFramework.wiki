@@ -131,6 +131,8 @@ Create a new `SitePartDef`, a new `GenStepDef` with `KCSG.GenStep_EnnemiesPresen
 Options available:
 * `forcedfaction` to force enemies to spawn part of this faction (map faction owner will also be changed to this faction).
 * `spawnOnEdge` if you want enemies to come from the edge of the map.
+* `defaultPointsRange` if you want to specify the number of point used for hostile pawns (1150,1600 is settlement default).
+* `pointMultiplier` to multiply point used for pawns.
 
 Example:
 ```xml
@@ -155,6 +157,8 @@ Example:
     <genStep Class="KCSG.GenStep_EnnemiesPresence">
       <forcedfaction>_FactionDefNameHere_</forcedfaction>
       <spawnOnEdge>true</spawnOnEdge>
+      <defaultPointsRange>1150,1600</defaultPointsRange> <!-- Settlement alike -->
+      <pointMultiplier>1.2</pointMultiplier>
     </genStep>
   </GenStepDef>
 ```
