@@ -153,7 +153,7 @@ Example:
   <GenStepDef>
     <defName>Custom_EnnemiesPresence</defName>
     <linkWithSite>Custom_EnnemiesPresence</linkWithSite>
-    <order>460</order>
+    <order>900</order>
     <genStep Class="KCSG.GenStep_EnnemiesPresence">
       <forcedfaction>_FactionDefNameHere_</forcedfaction>
       <spawnOnEdge>true</spawnOnEdge>
