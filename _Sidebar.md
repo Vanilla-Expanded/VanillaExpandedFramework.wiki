@@ -75,6 +75,7 @@
   * [Mind Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Mind-Effecter)
   * [Nearby Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Nearby-Effecter)
   * [Passive Regenerator](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Passive-Regenerator)
+  * [Pawn Overlay](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Pawn-Overlay)
   * [Refueling](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Refueling)
   * [Regeneration](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Regeneration)
   * [State After Health Loss](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/State-After-Health-Loss)
