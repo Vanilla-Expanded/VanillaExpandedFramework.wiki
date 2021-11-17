@@ -10,64 +10,64 @@ It is a comp class, so you just add it in XML in the `<comps>` tag. For example,
 <li Class="Bloons.CompProperties_PawnOverlay">
       <graphicElements>
              <!--========== Layer One Graphics ==========-->
-                   <li>
-                                <texPath>Things/Special/Svarog/Layer1/East/East</texPath>
-                                <graphicClass>Graphic_Multi</graphicClass>
-                                <shaderType>TransparentPlant</shaderType>
-                                <drawOffset>(0.00, 0.00, 0.00)</drawOffset>
-                                <drawSize>3.00</drawSize>
-                            </li>
-                            <li>
-                                <texPath>Things/Special/Svarog/Layer1/West/West</texPath>
-                                <graphicClass>Graphic_Multi</graphicClass>
-                                <shaderType>TransparentPlant</shaderType>
-                                <drawOffset>(0.00, 0.00, 0.00)</drawOffset>
-                                <drawSize>3.00</drawSize>
-                            </li>
-                            <li>
-                                <texPath>Things/Special/Svarog/Layer1/South/South</texPath>
-                                <graphicClass>Graphic_Multi</graphicClass>
-                                <shaderType>TransparentPlant</shaderType>
-                                <drawOffset>(0.00, 0.00, 0.00)</drawOffset>
-                                <drawSize>3.00</drawSize>
-                            </li>
-                            <li>
-                                <texPath>Things/Special/Svarog/Layer1/North/North</texPath>
-                                <graphicClass>Graphic_Multi</graphicClass>
-                                <shaderType>TransparentPlant</shaderType>
-                                <drawOffset>(0.00, 0.00, 0.00)</drawOffset>
-                                <drawSize>3.00</drawSize>
-                            </li>
-                            <!--========== Layer Two Graphics ==========-->
-                            <li>
-                                <texPath>Things/Special/Svarog/Layer2/East/East</texPath>
-                                <graphicClass>Graphic_Multi</graphicClass>
-                                <shaderType>TransparentPlant</shaderType>
-                                <drawOffset>(0.00, 0.00, 0.00)</drawOffset>
-                                <drawSize>3.00</drawSize>
-                            </li>
-                            <li>
-                                <texPath>Things/Special/Svarog/Layer2/West/West</texPath>
-                                <graphicClass>Graphic_Multi</graphicClass>
-                                <shaderType>TransparentPlant</shaderType>
-                                <drawOffset>(0.00, 0.00, 0.00)</drawOffset>
-                                <drawSize>3.00</drawSize>
-                            </li>
-                            <li>
-                                <texPath>Things/Special/Svarog/Layer2/South/South</texPath>
-                                <graphicClass>Graphic_Multi</graphicClass>
-                                <shaderType>TransparentPlant</shaderType>
-                                <drawOffset>(0.00, 0.00, 0.00)</drawOffset>
-                                <drawSize>3.00</drawSize>
-                            </li>
-                            <li>
-                                <texPath>Things/Special/Svarog/Layer2/North/North</texPath>
-                                <graphicClass>Graphic_Multi</graphicClass>
-                                <shaderType>TransparentPlant</shaderType>
-                                <drawOffset>(0.00, 0.00, 0.00)</drawOffset>
-                                <drawSize>3.00</drawSize>
-                            </li>
-                        </graphicElements>
-                    </li>
-                </comps>
+             <li>
+                 <texPath>Things/Special/Svarog/Layer1/East/East</texPath>
+                 <graphicClass>Graphic_Multi</graphicClass>
+                 <shaderType>TransparentPlant</shaderType>
+                 <drawOffset>(0.00, 0.00, 0.00)</drawOffset>
+                 <drawSize>3.00</drawSize>
+             </li>
+             <li>
+                 <texPath>Things/Special/Svarog/Layer1/West/West</texPath>
+                 <graphicClass>Graphic_Multi</graphicClass>
+                 <shaderType>TransparentPlant</shaderType>
+                 <drawOffset>(0.00, 0.00, 0.00)</drawOffset>
+                 <drawSize>3.00</drawSize>
+             </li>
+             <li>
+                 <texPath>Things/Special/Svarog/Layer1/South/South</texPath>
+                 <graphicClass>Graphic_Multi</graphicClass>
+                 <shaderType>TransparentPlant</shaderType>
+                 <drawOffset>(0.00, 0.00, 0.00)</drawOffset>
+                 <drawSize>3.00</drawSize>
+             </li>
+             <li>
+                 <texPath>Things/Special/Svarog/Layer1/North/North</texPath>
+                 <graphicClass>Graphic_Multi</graphicClass>
+                 <shaderType>TransparentPlant</shaderType>
+                 <drawOffset>(0.00, 0.00, 0.00)</drawOffset>
+                 <drawSize>3.00</drawSize>
+             </li>
+             <!--========== Layer Two Graphics ==========-->
+             <li>
+                 <texPath>Things/Special/Svarog/Layer2/East/East</texPath>
+                 <graphicClass>Graphic_Multi</graphicClass>
+                 <shaderType>TransparentPlant</shaderType>
+                 <drawOffset>(0.00, 0.00, 0.00)</drawOffset>
+                 <drawSize>3.00</drawSize>
+             </li>
+             <li>
+                 <texPath>Things/Special/Svarog/Layer2/West/West</texPath>
+                 <graphicClass>Graphic_Multi</graphicClass>
+                 <shaderType>TransparentPlant</shaderType>
+                 <drawOffset>(0.00, 0.00, 0.00)</drawOffset>
+                 <drawSize>3.00</drawSize>
+             </li>
+             <li>
+                 <texPath>Things/Special/Svarog/Layer2/South/South</texPath>
+                 <graphicClass>Graphic_Multi</graphicClass>
+                 <shaderType>TransparentPlant</shaderType>
+                 <drawOffset>(0.00, 0.00, 0.00)</drawOffset>
+                 <drawSize>3.00</drawSize>
+             </li>
+             <li>
+                 <texPath>Things/Special/Svarog/Layer2/North/North</texPath>
+                 <graphicClass>Graphic_Multi</graphicClass>
+                 <shaderType>TransparentPlant</shaderType>
+                 <drawOffset>(0.00, 0.00, 0.00)</drawOffset>
+                 <drawSize>3.00</drawSize>
+             </li>
+         </graphicElements>
+     </li>
+</comps>
 ```
