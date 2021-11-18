@@ -153,12 +153,12 @@ Example:
   <GenStepDef>
     <defName>Custom_EnnemiesPresence</defName>
     <linkWithSite>Custom_EnnemiesPresence</linkWithSite>
-    <order>900</order>
+    <order>400</order>
     <genStep Class="KCSG.GenStep_EnnemiesPresence">
       <forcedfaction>_FactionDefNameHere_</forcedfaction>
       <spawnOnEdge>true</spawnOnEdge>
-      <defaultPointsRange>1150,1600</defaultPointsRange> <!-- Settlement alike -->
-      <pointMultiplier>1.2</pointMultiplier>
+      <defaultPointsRange>300~500</defaultPointsRange> <!-- Settlement alike -->
+      <pointMultiplier>1.0</pointMultiplier>
     </genStep>
   </GenStepDef>
 ```
