@@ -7,7 +7,7 @@ CompPawnOverlay is a comp class that allows you to add graphical overlays to any
 It is a comp class, so you just add it in XML in the `<comps>` tag. For example, this code adds the graphical overlays to the Svarog in Bastyon
 
 ```
-<li Class="Bloons.CompProperties_PawnOverlay">
+<li Class="AnimalBehaviours.CompProperties_PawnOverlay">
       <graphicElements>
              <!--========== Layer One Graphics ==========-->
              <li>
