@@ -2,18 +2,20 @@ The `FactionDefExtension` of Vanilla Expanded Framework provides additional conf
 
 ```csharp
 public class FactionDefExtension : DefModExtension
-    {
-        public bool hasCities = true;
-        public string settlementGenerationSymbol;
-        public string packAnimalTexNameSuffix;
-        public PawnKindDef strangerInBlackReplacement;
-        private string siegeParameterSet;
-        public SiegeParameterSetDef siegeParameterSetDef;
-        public List<StartingGoodwillByFaction> startingGoodwillByFactionDefs = new List<StartingGoodwillByFaction>();
+{
+  public bool hasCities = true;
+  public string settlementGenerationSymbol;
+  public string packAnimalTexNameSuffix;
+  public PawnKindDef strangerInBlackReplacement;
+  private string siegeParameterSet;
+  public SiegeParameterSetDef siegeParameterSetDef;
+  public List<StartingGoodwillByFaction> startingGoodwillByFactionDefs = new List<StartingGoodwillByFaction>();
 
-        public List<BiomeDef> allowedBiomes = new List<BiomeDef>();
-        public List<BiomeDef> disallowedBiomes = new List<BiomeDef>();
-    }
+  public List<BiomeDef> allowedBiomes = new List<BiomeDef>();
+  public List<BiomeDef> disallowedBiomes = new List<BiomeDef>();
+
+  public List<RaidStrategyDef> allowedStrategies = new List<RaidStrategyDef>();
+}
 ```
 
 # How do I use this code?
@@ -167,5 +169,22 @@ In the [Vanilla Factions Expanded: Vikings mod](https://github.com/AndroidQuazar
 			</allowedBiomes>	
 		</li>
 	</modExtensions>
+</FactionDef>
+```
+
+# Setting authorized raid strategy factions
+
+In the Vanilla Factions Expanded: Insectoid mod, the following configuration makes Insectoid only use the custom raid strategy (and skip the vanilla ImmediateAttack, ImmediateAttackSapper…):
+
+```xml
+<FactionDef ParentName="FactionBase">
+  <!-- Remaining XML nodes and tags omitted for clarity -->
+  <modExtensions>
+    <li Class="VFECore.FactionDefExtension">
+      <allowedStrategies>
+        <li>VFEI_ImmediateAttackInsect</li>
+      </allowedStrategies>
+    </li>
+  </modExtensions>
 </FactionDef>
 ```
