@@ -172,7 +172,7 @@ In the [Vanilla Factions Expanded: Vikings mod](https://github.com/AndroidQuazar
 </FactionDef>
 ```
 
-# Setting authorized raid strategy factions
+# Setting authorized raid strategy of factions
 
 In the Vanilla Factions Expanded: Insectoid mod, the following configuration makes Insectoid only use the custom raid strategy (and skip the vanilla ImmediateAttack, ImmediateAttackSapper…):
 
