@@ -23,3 +23,18 @@ This is how to define them (example from Vanilla Expanded - Royalty Patches), th
 - enabled: Default value of the patch
 - label: Text that will be used in the VFE settings
 - operations: same as the vanilla sequence operations tag [Rimworld wiki](https://rimworldwiki.com/wiki/Modding_Tutorials/PatchOperations#PatchOperationSequence)
+
+If you don't want to have the framework as a dependency, and only enable those patches when it is found, you need to use LoadFolders. For example, in a file named LoadFolders.xml, at the root of your mod:
+```xml
+<?xml version="1.0" encoding="utf-8" ?>
+<loadFolders>
+  <v1.3>	
+    <!-- Vanilla -->
+    <li>/</li>
+    <li>1.3</li>	
+    <!-- Mod Vanilla Expanded Framework-->
+    <li IfModActive="OskarPotocki.VanillaFactionsExpanded.Core">Mods/1.3/Vanilla Expanded Framework</li>
+  </v1.3>
+</loadFolders>
+```
+Then, at the root of your mod, in Mods/1.3/Vanilla Expanded Framework, you can the usual `Patches` folder with all your patches inside.
