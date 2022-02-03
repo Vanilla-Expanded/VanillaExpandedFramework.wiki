@@ -55,6 +55,7 @@
   * [Dig Periodically](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Dig-Periodically)
   * [Dig When Hungry](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Dig-When-Hungry)
   * [Disease Immunity](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Disease-Immunity)
+  * [Doesn't flee](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Doesnt-flee)
   * [Draftability](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Draftability)
   * [Drop on Death](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Drop-on-Death)
   * [Eat Weird Food](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Eat-Weird-Food)
