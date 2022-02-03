@@ -17,6 +17,7 @@ The AnimalBehaviours module of the framework has A LOT of comp classes that can 
 * [Dig Periodically](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Dig-Periodically): Allows an animal to dig in the ground for a given resource
 * [Dig When Hungry](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Dig-When-Hungry): Allows an animal to dig in the ground for a given resource, but only when hungry
 * [Disease Immunity](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Disease-Immunity): Makes an animal recover from specified diseases
+* [Diseases After Period](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Diseases-After-Period): After a set amount, the animal will begin to acquire hediffs
 * [Doesn't flee](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Doesnt-flee): Makes an animal not flee from combat when fired upon
 * [Draftability](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Draftability): Makes an animal draftable like any other colonist. They can be forced to move and attack
 * [Drop on Death](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Drop-on-Death): Makes an animal drop resources immediately when killed
