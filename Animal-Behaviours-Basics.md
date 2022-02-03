@@ -7,6 +7,7 @@ The Animal Behaviours part of the Vanilla Expanded Framework includes a lot of c
 * [Animal Behaviours Damage Workers](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Behaviours-Damage-Workers), classes that activate when dealing damage
 * [Animal Behaviours Def Extensions](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Behaviours-Def-Extensions), def extensions to provide additional XML data to animals
 * [Animal Behaviours Extra Defs](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Behaviours-Extra-Defs), new defs to provide additional XML animal lists for various functionality
+* [Animal Behaviours Misc](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Behaviours-Misc), other miscellaneous things
 
 # How do I use this code?
 
