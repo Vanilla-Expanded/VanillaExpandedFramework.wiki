@@ -1,0 +1,1 @@
+* IngredientValueGetter_Mass: This is just a value getter for recipes that calculates the amount of ingredients needed based on their total mass
