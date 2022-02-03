@@ -13,6 +13,7 @@ The AnimalBehaviours module of the framework has A LOT of comp classes that can 
 * [Corpse Decayer](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Corpse-Decayer): Makes an animal detect nearby corpses and increase its hunger meter by decaying them, rotting them in the process
 * [Destroy This Item](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Destroy-This-Item): Can be used to allow the player to get rid of unwanted animal products that aren't otherwise easy to get rid of
 * [Die After Period](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Die-After-Period): Kills an animal after a configurable time
+* [Die And Change Into Another Def](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Die-And-Change-Into-Another-Def): A gizmo that the player can use if the creature is tamed that destroys the animal and spawns a different thing in the same position
 * [Dig Periodically](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Dig-Periodically): Allows an animal to dig in the ground for a given resource
 * [Dig When Hungry](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Dig-When-Hungry): Allows an animal to dig in the ground for a given resource, but only when hungry
 * [Disease Immunity](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Disease-Immunity): Makes an animal recover from specified diseases
