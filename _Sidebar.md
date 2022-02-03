@@ -51,6 +51,7 @@
   * [Corpse Decayer](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Corpse-Decayer)
   * [Destroy This Item](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Destroy-This-Item)
   * [Die After Period](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Die-After-Period)
+  * [Die And Change Into Another Def](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Die-And-Change-Into-Another-Def)
   * [Dig Periodically](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Dig-Periodically)
   * [Dig When Hungry](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Dig-When-Hungry)
   * [Disease Immunity](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Disease-Immunity)
