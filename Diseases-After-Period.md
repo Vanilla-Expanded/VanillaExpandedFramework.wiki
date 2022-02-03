@@ -6,7 +6,10 @@ CompDiseasesAfterPeriod makes an animal start getting hediffs after a period of 
 
         public List<HediffDef> hediffsToApply = null;
         
-        //This boolean does the following: first hediffsToApply will be applied after the timeToApplyInTicks passes. After that, next re-applying      of the disease won't happen at timeToApplyInTicks * 2, but at timeToApplyInTicks + (timeToApplyInTicks*(1- percentageOfMaxToReapply )), so, the next applying will be at 20% the amount of time the first took. Why? To avoid players healing these diseases!
+        //This boolean does the following: first hediffsToApply will be applied after the timeToApplyInTicks 
+        passes. After that, next re-applying of the disease won't happen at timeToApplyInTicks * 2, but at 
+        timeToApplyInTicks + (timeToApplyInTicks*(1- percentageOfMaxToReapply)), so, the next applying will be 
+        at 20% the amount of time the first took. Why? To avoid players healing these diseases!
 
         public float percentageOfMaxToReapply = 0.8f;
 
