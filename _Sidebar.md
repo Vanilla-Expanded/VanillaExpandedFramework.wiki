@@ -120,5 +120,6 @@
 
 # Plants
 
+* [Plants Basics](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Plants)
 * [Plants Def Extensions](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Plants-Def-Extensions)
 
