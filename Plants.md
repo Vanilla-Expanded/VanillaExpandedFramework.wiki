@@ -1,4 +1,4 @@
-![](https://imgur.com/SfHQrv5)
+![](https://i.imgur.com/SfHQrv5.png)
 
 The plants module includes code shared by the Vanilla Plants Expanded series of mods:
 
