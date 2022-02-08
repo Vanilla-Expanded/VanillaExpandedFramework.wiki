@@ -20,7 +20,11 @@ Image is recommended to be 300 x 300 px and have a transparent background.
 
 # How do I use this code?
 
-Def Extensions are added to the ThingDef of the animal you want to add them to. For example, the Lernaean Hydra in Magical menagerie uses this to display details about its roles and ranged abilities. All entries point to translateable strings in Languages/English/Keyed/Misc_Gameplay.xml
+Def Extensions are added to the ThingDef of the animal you want to add them to.
+
+If you aren't sure if the def ALREADY has an extension (for example, if you think another mod will add their own), always use XPATH (xml patching) to add an extension, as there is already a PatchOperationAddModExtension to ensure they don't collide.
+
+For example, the Lernaean Hydra in Magical menagerie uses this to display details about its roles and ranged abilities. All entries point to translateable strings in Languages/English/Keyed/Misc_Gameplay.xml
 
 ```
 <modExtensions>
