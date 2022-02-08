@@ -117,3 +117,8 @@
 * [Furniture Basics](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Furniture-Basics)
 * [Furniture Comp Classes](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Furniture-Comp-Classes)
 * [Furniture Thought Classes](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Furniture-Thought-Classes)
+
+# Plants
+
+* [Plants Def Extensions](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Plants-Def-Extensions)
+
