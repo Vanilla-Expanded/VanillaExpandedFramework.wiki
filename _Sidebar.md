@@ -2,14 +2,14 @@
 
 # VFE Core
 * [VFE Core Basics](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/VFE-Core-Basics)
-## Comps
-* [CompApparelHediffs](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompApparelHediffs)
 * [QuestNode_GetFaction](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/QuestNode_GetFaction)
 * [Expandable projectiles](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Expandable-projectiles)
 * [Faction Def Extension](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Faction-Def-Extension)
 * [Toggable patches](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Toggable-patches)
 * [Recipes Inheritance](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Recipes-Inheritance)
 * [Stuff commonality extension](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Stuff-commonality-extension)
+### Comps
+* [CompApparelHediffs](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompApparelHediffs)
 
 # Item Processor
 
