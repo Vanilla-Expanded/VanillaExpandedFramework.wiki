@@ -10,6 +10,7 @@
 * [Stuff commonality extension](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Stuff-commonality-extension)
 * [Adding new backstories](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Adding-new-backstories-into-the-game)
 * [Spawning things on new generated maps](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Spawning-things-on-new-generated-maps)
+* [Weather overlays](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Weather-overlays)
 
 # Comps
 * [CompApparelHediffs](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompApparelHediffs)
