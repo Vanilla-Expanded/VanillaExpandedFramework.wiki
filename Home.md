@@ -15,6 +15,7 @@ Right now, the Vanilla Expanded Framework has all these sub-libraries, which wil
 - [Furniture](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Furniture-Basics): defines code shared by the Vanilla Furniture Expanded series of mods
 - [Plants](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Plants): defines code shared by the Vanilla Plants Expanded series of mods
 - [Custom Structure Generation](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Exporting-your-own-structures): defines code used to generate custom structure into the world, from faction bases to worldobject
+- [Adding new backstories into the game](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Adding-new-backstories-into-the-game)
 
 # How do I use the framework itself?
 
