@@ -19,7 +19,7 @@
 * [ItemAcceptedDef](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/ItemAcceptedDef)
 * [CombinationDef](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CombinationDef)
 
-# Custom Structure Generation - KCSG
+# Custom Structure Generation
 
 * [Exporting structures](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Exporting-your-own-structures)
 * [Custom faction bases](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Custom-faction-bases)
