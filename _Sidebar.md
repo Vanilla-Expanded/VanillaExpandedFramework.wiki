@@ -2,7 +2,7 @@
 
 # VFE Core
 * [VFE Core Basics](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/VFE-Core-Basics)
-** Comps
+## Comps
 * [CompApparelHediffs](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompApparelHediffs)
 * [QuestNode_GetFaction](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/QuestNode_GetFaction)
 * [Expandable projectiles](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Expandable-projectiles)
