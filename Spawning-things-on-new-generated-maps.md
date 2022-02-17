@@ -2,7 +2,7 @@ With VEF you can make a code that will spawn things into maps after first time g
 ```
 <VFECore.ObjectSpawnsDef>
 	<defName>RG-W_ObjectSpawn_AncientConcreteBarrier</defName> <!-- a defName of this specific def -->
-	<thingDef>AncientConcreteBarrier</thingDef> <!-- a defName of thing to spawn it -->
+	<thingDef>AncientConcreteBarrier</thingDef> <!-- a defName of ThingDef to spawn it -->
 	<allowOnWater>false</allowOnWater> <!-- a boolean value to prevent spawning on water --->
 	<numberToSpawn>10~18</numberToSpawn> <!-- count to to spawn the thing. The range determines number to be picked randomly, ie 10, 11, 12 ... 18 -->
 	<disallowedTerrainTags> <!-- a list of disallowed terrain tags in order to prevent things from spawning on terrains with following tags. For example, water tiles with <li>Water</li> tag -->
