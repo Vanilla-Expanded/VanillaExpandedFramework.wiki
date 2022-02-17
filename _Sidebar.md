@@ -11,6 +11,7 @@
 ### Comps
 * [CompApparelHediffs](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompApparelHediffs)
 * [CompShieldBubble](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompShieldBubble)
+* [Adding new backstories](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Adding-new-backstories-into-the-game)
 
 # Item Processor
 
