@@ -8,10 +8,11 @@
 * [Toggable patches](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Toggable-patches)
 * [Recipes Inheritance](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Recipes-Inheritance)
 * [Stuff commonality extension](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Stuff-commonality-extension)
-### Comps
+* [Adding new backstories](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Adding-new-backstories-into-the-game)
+
+# Comps
 * [CompApparelHediffs](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompApparelHediffs)
 * [CompShieldBubble](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompShieldBubble)
-* [Adding new backstories](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Adding-new-backstories-into-the-game)
 
 # Item Processor
 
