@@ -10,6 +10,7 @@
 * [Stuff commonality extension](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Stuff-commonality-extension)
 ### Comps
 * [CompApparelHediffs](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompApparelHediffs)
+* [CompShieldBubble](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompShieldBubble)
 
 # Item Processor
 
