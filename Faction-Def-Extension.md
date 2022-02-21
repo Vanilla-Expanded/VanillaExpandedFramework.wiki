@@ -65,7 +65,7 @@ In the [Mousekin Race mod](https://github.com/sumghai/MousekinRace), the followi
 * Neutral or mildly friendly to Mousekin settler and refugee starting players
 * Hostile or neutral to other Mousekin Kingdoms (representing possible alliances or rivalries with other Kingdoms)
 * Hostile to Independent/Rebel Mousekins
-* Friendly to Mousekin Gypsies
+* Friendly to Mousekin Nomads
 
 ```xml
 <FactionDef>
@@ -78,7 +78,7 @@ In the [Mousekin Race mod](https://github.com/sumghai/MousekinRace), the followi
 				<Mousekin_PlayerFaction_Refugees>10~20</Mousekin_PlayerFaction_Refugees>
 				<Mousekin_FactionKingdom>-20~20</Mousekin_FactionKingdom>
 				<Mousekin_FactionIndyTown>-100~-80</Mousekin_FactionIndyTown>
-				<Mousekin_FactionGypsy>30~40</Mousekin_FactionGypsy>
+				<Mousekin_FactionNomad>30~40</Mousekin_FactionNomad>
 			</startingGoodwillByFactionDefs>
 		</li>
 	</modExtensions>
