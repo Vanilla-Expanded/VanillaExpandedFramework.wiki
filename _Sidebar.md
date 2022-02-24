@@ -18,6 +18,7 @@
 
 # DefModExtensions
 * [ThoughtExtensions](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/ThoughtExtensions)
+* [ExcludeFromQuestsExtension](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/ExcludeFromQuestsExtension)
 
 # Item Processor
 * [Item Processor Basics](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Item-Processor-Basics)
