@@ -16,15 +16,16 @@
 * [CompApparelHediffs](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompApparelHediffs)
 * [CompShieldBubble](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompShieldBubble)
 
-# Item Processor
+# DefModExtensions
+* [ThoughtExtensions](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/ThoughtExtensions)
 
+# Item Processor
 * [Item Processor Basics](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Item-Processor-Basics)
 * [The CompProperties_ ItemProcessor class](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_ItemProcessor-class)
 * [ItemAcceptedDef](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/ItemAcceptedDef)
 * [CombinationDef](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CombinationDef)
 
 # Custom Structure Generation
-
 * [Exporting structures](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Exporting-your-own-structures)
 * [Custom faction bases](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Custom-faction-bases)
 * [Custom structure in quests](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Use-custom-structure-in-quests)
@@ -33,7 +34,6 @@
 * [Prevent settlement spawning for nomadic factions](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Prevent-settlement-spawning-for-nomadic-factions)
 
 # Multi Verb Combat Framework - MVCF
-
 * [Multi Verb Combat Framework](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Multi-Verb-Combat-Framework)
 * [AdditionalVerbProps](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/AdditionalVerbProps)
 * [More Details](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/More-Details)
@@ -41,7 +41,6 @@
 * [Examples](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Examples)
 
 # Animal Behaviours
-
 * [Animal Behaviours Basics](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Behaviours-Basics)
 * [Animal Behaviours Comp Classes](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Behaviours-Comp-Classes)
   * [Acid Attacks and Acid Immunity](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Acid-Attacks-and-Acid-Immunity)
@@ -105,13 +104,11 @@
 * [Animal Behaviours Misc](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Behaviours-Misc)
 
 # Apparel
-
 * [Apparel Comp Classes](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Apparel)
   * [Camouflage](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Camouflage)
   * [Switch Apparel](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Switch-Apparel)
 
 # Cuisine
-
 * [Cuisine Basics](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Cuisine-Basics)
 * [Cuisine Comp Classes](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Cuisine-Comp-Classes)
 * [Hediff causing Thought](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Hediff-causing-Thought)
@@ -119,13 +116,11 @@
 * [Cuisine Graphic Classes](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Cuisine-Graphic-Classes)
 
 # Furniture
-
 * [Furniture Basics](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Furniture-Basics)
 * [Furniture Comp Classes](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Furniture-Comp-Classes)
 * [Furniture Thought Classes](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Furniture-Thought-Classes)
 
 # Plants
-
 * [Plants Basics](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Plants)
 * [Plants Def Extensions](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Plants-Def-Extensions)
 
