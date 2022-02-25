@@ -15,6 +15,7 @@
 * [CompApparelHediffs](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompApparelHediffs)
 * [CompShieldBubble](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompShieldBubble)
 * [CompHediffGiver](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompHediffGiver)
+* [CompLeavesSpawner & CompAutumnLeavesSpawner](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompLeavesSpawner-&-CompAutumnLeavesSpawner)
 
 # DefModExtensions
 * [ThoughtExtensions](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/ThoughtExtensions)
