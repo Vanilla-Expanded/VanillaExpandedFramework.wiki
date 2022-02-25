@@ -22,6 +22,7 @@
 * [ExcludeFromQuestsExtension](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/ExcludeFromQuestsExtension)
 * [WeatherLetterExtensions](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/WeatherLetterExtensions)
 * [WeatherOverlayExtension](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Weather-overlays)
+* [WeatherEffectsExtension](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/WeatherEffectsExtension)
 
 # Item Processor
 * [Item Processor Basics](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Item-Processor-Basics)
