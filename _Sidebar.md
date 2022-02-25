@@ -15,6 +15,7 @@
 # Comps
 * [CompApparelHediffs](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompApparelHediffs)
 * [CompShieldBubble](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompShieldBubble)
+* [CompHediffGiver](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompHediffGiver)
 
 # DefModExtensions
 * [ThoughtExtensions](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/ThoughtExtensions)
