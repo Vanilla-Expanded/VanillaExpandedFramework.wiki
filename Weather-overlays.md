@@ -5,8 +5,8 @@ With VEF you can make new weathers with new custom weather overlays. For example
   <label>monsoon</label>
   ...
   <overlayClasses>
-    <li>ReGrowthCore.WeatherOverlay_Custom</li> <!-- overlay class, responsible for drawing overlay. Takes values from VFECore.WeatherOverlayExtension mod extension -->
-    <!--<li>ReGrowthCore.WeatherOverlay_CustomTwo</li> --> <!-- optional overlay, used only if you want more than one overlay. Takes values from VFECore.WeatherOverlayExtensionTwo mod extension -->
+    <li>VFECore.WeatherOverlay_Custom</li> <!-- overlay class, responsible for drawing overlay. Takes values from VFECore.WeatherOverlayExtension mod extension -->
+    <!--<li>VFECore.WeatherOverlay_CustomTwo</li> --> <!-- optional overlay, used only if you want more than one overlay. Takes values from VFECore.WeatherOverlayExtensionTwo mod extension -->
   </overlayClasses>
   ...
   <modExtensions>
