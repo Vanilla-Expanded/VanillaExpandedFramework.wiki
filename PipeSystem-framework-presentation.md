@@ -1,4 +1,3 @@
 The goal of this framework is to allow modders to easily create a new pipe system, without any C# coding required. They act similarly to power net: there are producers/users/storages. The framework come with a number of pre-coded utilities. You can easily create building that store, produce, use and convert generated resource to items.
 
-# Features:
-- A new def (ResourceDef) this is used to define options such as resource name, unit, colour used for the storage fillable bar. Some options for overlay: choosing the overlay atlas, or using the default one, recoloured with a colour of your choice. It is also possible to 
+This guide will learn you how to make a pipe network that produce a basic resource, chemfuel.
