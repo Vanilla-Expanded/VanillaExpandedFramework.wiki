@@ -13,6 +13,7 @@ Here is the simplest example (from Vanilla Furniture Expanded Production):
 </modExtensions>
 ```
 It will make your bench inherit from all the recipes of the machining table.
+
 Other xml tags you can use:
 - allowedProductFilter, allow only the recipes that produce a thing matching this filter
 - allowedRecipes, to only allow specific recipes
@@ -35,3 +36,15 @@ Here is a more advanced example:
 </modExtensions>
 ```
 It inherits all recipes of the fabrication bench that produce a thing of the manufactured category.
+
+# XML patch needed
+
+You also need to add your work table to the list of the workgiver. Let's take the first example of this page. We now need to add our worktable to the Machining workgiver :
+```xml
+<Operation Class="PatchOperationAdd">
+  <xpath>/Defs/WorkGiverDef[defName="DoBillsMachiningTable"]/fixedBillGiverDefs</xpath>
+  <value>
+    <li>**OUR worktable name here**</li>
+  </value>
+</Operation>
+```
