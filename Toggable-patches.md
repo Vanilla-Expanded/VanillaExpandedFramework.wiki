@@ -37,4 +37,4 @@ If you don't want to have the framework as a dependency, and only enable those p
   </v1.3>
 </loadFolders>
 ```
-Then, at the root of your mod, in Mods/1.3/Vanilla Expanded Framework, you can the usual `Patches` folder with all your patches inside.
+Then, at the root of your mod, you can the usual `Patches` folder with all your patches inside.
