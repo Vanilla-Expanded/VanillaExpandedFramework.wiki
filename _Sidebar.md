@@ -22,6 +22,7 @@
 * [WeatherLetterExtensions](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/WeatherLetterExtensions)
 * [WeatherOverlayExtension](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Weather-overlays)
 * [WeatherEffectsExtension](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/WeatherEffectsExtension)
+* [ThingDefExtension](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/ThingDefExtension)
 * [Stuff commonality extension](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Stuff-commonality-extension)
 
 # Item Processor
