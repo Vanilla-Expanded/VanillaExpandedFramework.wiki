@@ -7,7 +7,6 @@
 * [Faction Def Extension](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Faction-Def-Extension)
 * [Toggable patches](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Toggable-patches)
 * [Recipes Inheritance](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Recipes-Inheritance)
-* [Stuff commonality extension](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Stuff-commonality-extension)
 * [Adding new backstories](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Adding-new-backstories-into-the-game)
 * [Spawning things on new generated maps](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Spawning-things-on-new-generated-maps)
 
@@ -23,6 +22,7 @@
 * [WeatherLetterExtensions](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/WeatherLetterExtensions)
 * [WeatherOverlayExtension](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Weather-overlays)
 * [WeatherEffectsExtension](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/WeatherEffectsExtension)
+* [Stuff commonality extension](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Stuff-commonality-extension)
 
 # Item Processor
 * [Item Processor Basics](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Item-Processor-Basics)
