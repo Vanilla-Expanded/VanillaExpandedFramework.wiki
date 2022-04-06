@@ -39,9 +39,6 @@
 * [Custom structure with worldObjects](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Use-custom-structure-with-worldObjects)
 * [Prevent settlement spawning for nomadic factions](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Prevent-settlement-spawning-for-nomadic-factions)
 
-# Pipe System Framework
-* [PipeSystem presentation](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/PipeSystem-presentation)
-
 # Multi Verb Combat Framework - MVCF
 * [Multi Verb Combat Framework](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Multi-Verb-Combat-Framework)
 * [AdditionalVerbProps](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/AdditionalVerbProps)
