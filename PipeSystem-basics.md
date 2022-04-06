@@ -11,20 +11,21 @@ This def allows anyone to create a new network type.
 <PipeSystem.PipeNetDef>
   <defName>TestNet</defName>
   <resource>
-    <name>Chemfuel</name> <!-- This is the name used in all the comps inspect panels -->
-    <unit>l</unit> <!-- -->
-    <color>(0.68, 0.43, 0.19)</color>
-    <offTexPath>Things/Item/Resource/Chemfuel</offTexPath>
+    <name>Thing</name> <!-- This is the name used in all the comps inspect panels -->
+    <unit>l</unit> <!-- This is the unit, also used in all comps inspect panels -->
+    <color>(0.68, 0.43, 0.19)</color> <!-- This is the resource color, it will be used by all storages of this net -->
+    <offTexPath>UI/ThingOff</offTexPath> <!-- This is the texture that will be used to indicate a building is missing resource -->
   </resource>
-  <pipeDefs>
+  <pipeDefs> <!-- All the pipe defs that can be part of this net -->
     <li>VCHE_ChemfuelPipe</li>
   </pipeDefs>
-  <designator>
-    <deconstructIconPath>UI/Gizmos/ChemfuelPipes_Deconstruct</deconstructIconPath>
-    <designationCategoryDef>VCHE_PipeNetworks</designationCategoryDef>
+  <designator> <!-- Automatically create a designator that will only deconstructs building contained in pipeDefs -->
+    <deconstructIconPath>UI/Gizmos/ChemfuelPipes_Deconstruct</deconstructIconPath> <!-- Texture-->
+    <designationCategoryDef>VCHE_PipeNetworks</designationCategoryDef> <!-- Designation category -->
   </designator>
   <overlayOptions>
-    <overlayColor>(0.68, 0.43, 0.19)</overlayColor>
+    <!-- <transmitterAtlas></transmitterAtlas> Only if you don't want to use the premade atlas -->
+    <overlayColor>(0.68, 0.43, 0.19)</overlayColor> <!-- -->
   </overlayOptions>
   <linkToRefuelables>
     <li>
