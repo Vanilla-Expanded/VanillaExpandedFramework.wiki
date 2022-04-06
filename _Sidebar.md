@@ -31,7 +31,7 @@
 * [ItemAcceptedDef](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/ItemAcceptedDef)
 * [CombinationDef](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CombinationDef)
 
-# Custom Structure Generation - KCSG
+# Custom Structure Generation
 * [Exporting structures](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Exporting-your-own-structures)
 * [Custom faction bases](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Custom-faction-bases)
 * [Custom structure in quests](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Use-custom-structure-in-quests)
@@ -39,7 +39,7 @@
 * [Custom structure with worldObjects](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Use-custom-structure-with-worldObjects)
 * [Prevent settlement spawning for nomadic factions](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Prevent-settlement-spawning-for-nomadic-factions)
 
-# Pipe System Framework - PipeSystem
+# Pipe System Framework
 * [What to expect]
 
 # Multi Verb Combat Framework - MVCF
