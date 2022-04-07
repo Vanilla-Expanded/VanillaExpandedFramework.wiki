@@ -32,7 +32,7 @@
 * [CombinationDef](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CombinationDef)
 
 # PipeSystem
-* [PipeSystem basics]()
+* [PipeSystem basics](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/PipeSystem-basics)
   * [CompProperties_Resource](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_Resource)
 
 # Custom Structure Generation
