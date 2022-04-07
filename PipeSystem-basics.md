@@ -30,7 +30,7 @@ This def allows anyone to create a new network type.
   <pipeDefs>
     <li>VCHE_ChemfuelPipe</li>
   </pipeDefs>
-  <!-- Automatically create a designator that will only deconstructs building contained in pipeDefs -->
+  <!-- Automatically create a designator that will only deconstructs net pipe(s) -->
   <designator>
     <!-- Texture-->
     <deconstructIconPath>UI/Gizmos/ChemfuelPipes_Deconstruct</deconstructIconPath>
@@ -39,7 +39,7 @@ This def allows anyone to create a new network type.
   </designator>
   <!-- The overlay show up when you select any building that connect to the net -->
   <overlayOptions>
-    <!-- <transmitterAtlas></transmitterAtlas> Only if you don't want to use the premade atlas -->
+    <!-- <transmitterAtlas></transmitterAtlas> If you don't want to use the premade atlas -->
     <!-- The color of the overlay -->
     <overlayColor>(0.68, 0.43, 0.19)</overlayColor>
   </overlayOptions>
