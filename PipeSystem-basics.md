@@ -19,7 +19,7 @@ This def allows anyone to create a new network type.
     <color>(0.68, 0.43, 0.19)</color>
     <!-- If this is true, all things connected to net will have this line:
              {name} stored in network: {storedAmount} {unit} 
-         Else: {name} excess (stored) in network: {production} {unit}/d ({storedAmount} {unit}) 
+         Else: {name} excess (stored) in network: {production} {unit}/d ({storedAmount} {unit})
          The latter should only be used if you plan to use CompResourceTrader.
     -->
     <onlyShowStored>True</onlyShowStored>
