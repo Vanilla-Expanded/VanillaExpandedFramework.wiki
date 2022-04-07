@@ -12,7 +12,7 @@ Below, an example of the comp, the building do not need to tick.
 
 ### Advanced usage
 
-If your building have this comp, and you want to access the PipeNet. Get the GetComp<>() method. Then you have access to:
+If your building have this comp, and you want to access the PipeNet. Use the `GetComp<CompResource>()` method. Then you have access to:
 ```c#
 public virtual PipeNet PipeNet { get; set; }
 public virtual bool TransmitResourceNow => true;
