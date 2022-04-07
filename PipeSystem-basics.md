@@ -28,14 +28,14 @@ This def allows anyone to create a new network type.
   </resource>
   <!-- All the pipe defs that can be part of this net -->
   <pipeDefs>
-    <li>VCHE_ChemfuelPipe</li>
+    <li>MyPipe</li>
   </pipeDefs>
   <!-- Automatically create a designator that will only deconstructs net pipe(s) -->
   <designator>
     <!-- Texture-->
     <deconstructIconPath>UI/Gizmos/ChemfuelPipes_Deconstruct</deconstructIconPath>
     <!-- Designation category -->
-    <designationCategoryDef>VCHE_PipeNetworks</designationCategoryDef>
+    <designationCategoryDef>Pipes</designationCategoryDef>
   </designator>
   <!-- The overlay show up when you select any building that connect to the net -->
   <overlayOptions>
@@ -54,4 +54,70 @@ This def allows anyone to create a new network type.
     </li>
   </linkToRefuelables>
 </PipeSystem.PipeNetDef>
+```
+
+### Creating pipes
+
+Below is an example of a pipe definition. Every lines that have the ⚠️ symbol is mandatory.
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<ThingDef ParentName="BuildingBase">
+  <defName>MyPipe</defName>
+  <label>my pipe</label>
+  <description>Pipes are nice.</description>
+  <thingClass>PipeSystem.Building_Pipe</thingClass> ⚠️
+  <category>Building</category>
+  <graphicData>
+    <texPath>Things/Building/Linked/MyPipe_Atlas</texPath>
+    <graphicClass>Graphic_Single</graphicClass>
+    <linkType>Basic</linkType>
+    <!-- Any of the custom link flag. Only used so blueprint connect to buildings -->
+    <linkFlags> ⚠️
+      <li>Custom7</li>
+    </linkFlags>
+    <damageData>
+      <rect>(0,0.35,1,0.3)</rect>
+    </damageData>
+  </graphicData>
+  <uiIconPath>Things/Building/Linked/MyPipe_MenuIcon</uiIconPath>
+  <uiIconScale>0.7</uiIconScale>
+  <building>
+    <ai_chillDestination>false</ai_chillDestination>
+    <isInert>true</isInert>
+    <isEdifice>false</isEdifice>
+    <blueprintGraphicData>
+      <texPath>Things/Building/Linked/MyPipe_Blueprint_Atlas</texPath>
+    </blueprintGraphicData>
+  </building>
+  <drawerType>MapMeshOnly</drawerType>
+  <altitudeLayer>Conduits</altitudeLayer> ⚠️
+  <passability>Standable</passability>
+  <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+  <statBases>
+    <MaxHitPoints>40</MaxHitPoints>
+    <WorkToBuild>35</WorkToBuild>
+    <Flammability>1.0</Flammability>
+  </statBases>
+  <placingDraggableDimensions>1</placingDraggableDimensions> ⚠️
+  <costList>
+    <Steel>2</Steel>
+  </costList>
+  <comps>
+    <li Class="PipeSystem.CompProperties_Resource"> ⚠️
+      <pipeNet>TestNet</pipeNet>
+    </li>
+  </comps>
+  <placeWorkers>
+    <li>PipeSystem.PlaceWorker_Pipe</li> ⚠️
+  </placeWorkers>
+  <rotatable>false</rotatable> ⚠️
+  <selectable>true</selectable>
+  <neverMultiSelect>true</neverMultiSelect>
+  <soundImpactDefault>BulletImpact_Metal</soundImpactDefault>
+  <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+  <designationCategory>VCHE_PipeNetworks</designationCategory>
+  <constructEffect>ConstructMetal</constructEffect>
+  <clearBuildingArea>false</clearBuildingArea>
+</ThingDef>
 ```
