@@ -9,10 +9,10 @@ This guide will learn you how to make a pipe network.
 This def allows anyone to create a new network type. 
 ```xml
 <PipeSystem.PipeNetDef>
-  <defName>TestNet</defName>
+  <defName>VCHE_ChemfuelNet</defName>
   <resource>
     <!-- This is the name used in all the comps inspect panels -->
-    <name>Thing</name>
+    <name>Chemfuel</name>
     <!-- This is the unit, also used in all comps inspect panels -->
     <unit>l</unit>
     <!-- This is the resource color, it will be used by all storages of this net -->
@@ -24,18 +24,18 @@ This def allows anyone to create a new network type.
     -->
     <onlyShowStored>True</onlyShowStored>
     <!-- This is the texture that will be used to indicate a building is missing resource -->
-    <offTexPath>UI/ThingOff</offTexPath>
+    <offTexPath>Things/Item/Resource/Chemfuel</offTexPath>
   </resource>
   <!-- All the pipe defs that can be part of this net -->
   <pipeDefs>
-    <li>MyPipe</li>
+    <li>VCHE_ChemfuelPipe</li>
   </pipeDefs>
   <!-- Automatically create a designator that will only deconstructs net pipe(s) -->
   <designator>
     <!-- Texture-->
     <deconstructIconPath>UI/Gizmos/ChemfuelPipes_Deconstruct</deconstructIconPath>
     <!-- Designation category -->
-    <designationCategoryDef>Pipes</designationCategoryDef>
+    <designationCategoryDef>VCHE_PipeNetworks</designationCategoryDef>
   </designator>
   <!-- The overlay show up when you select any building that connect to the net -->
   <overlayOptions>
@@ -63,13 +63,13 @@ Below is an example of a pipe definition. Every lines that have the ⚠️ symbo
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <ThingDef ParentName="BuildingBase">
-  <defName>MyPipe</defName>
-  <label>my pipe</label>
-  <description>Pipes are nice.</description>
+  <defName>VCHE_ChemfuelPipe</defName>
+  <label>chemfuel pipe</label>
+  <description>...</description>
   <thingClass>PipeSystem.Building_Pipe</thingClass> ⚠️
   <category>Building</category>
   <graphicData>
-    <texPath>Things/Building/Linked/MyPipe_Atlas</texPath>
+    <texPath>Things/Building/Linked/ChemfuelPipes_Atlas</texPath>
     <graphicClass>Graphic_Single</graphicClass>
     <linkType>Basic</linkType>
     <!-- Any of the custom link flag. Only used so blueprint connect to buildings -->
@@ -80,14 +80,14 @@ Below is an example of a pipe definition. Every lines that have the ⚠️ symbo
       <rect>(0,0.35,1,0.3)</rect>
     </damageData>
   </graphicData>
-  <uiIconPath>Things/Building/Linked/MyPipe_MenuIcon</uiIconPath>
+  <uiIconPath>Things/Building/Linked/ChemfuelPipes_MenuIcon</uiIconPath>
   <uiIconScale>0.7</uiIconScale>
   <building>
     <ai_chillDestination>false</ai_chillDestination>
     <isInert>true</isInert>
     <isEdifice>false</isEdifice>
     <blueprintGraphicData>
-      <texPath>Things/Building/Linked/MyPipe_Blueprint_Atlas</texPath>
+      <texPath>Things/Building/Linked/ChemfuelPipes_Blueprint_Atlas</texPath>
     </blueprintGraphicData>
   </building>
   <drawerType>MapMeshOnly</drawerType>
@@ -105,7 +105,7 @@ Below is an example of a pipe definition. Every lines that have the ⚠️ symbo
   </costList>
   <comps>
     <li Class="PipeSystem.CompProperties_Resource"> ⚠️
-      <pipeNet>TestNet</pipeNet>
+      <pipeNet>VCHE_ChemfuelNet</pipeNet>
     </li>
   </comps>
   <placeWorkers>
@@ -116,7 +116,7 @@ Below is an example of a pipe definition. Every lines that have the ⚠️ symbo
   <neverMultiSelect>true</neverMultiSelect>
   <soundImpactDefault>BulletImpact_Metal</soundImpactDefault>
   <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
-  <designationCategory>Pipes</designationCategory>
+  <designationCategory>VCHE_PipeNetworks</designationCategory>
   <constructEffect>ConstructMetal</constructEffect>
   <clearBuildingArea>false</clearBuildingArea>
 </ThingDef>
