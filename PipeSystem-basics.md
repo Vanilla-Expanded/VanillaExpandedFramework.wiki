@@ -131,3 +131,5 @@ Now you are ready to add all the others buildings your net might need:
 * [ConvertResourceToThing](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_ConvertResourceToThing)
 * [ConvertThingToResource](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_ConvertThingToResource)
 * [PipeValve](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/PipeValve)
+
+Put your request here: https://github.com/AndroidQuazar/VanillaExpandedFramework/issues/39
