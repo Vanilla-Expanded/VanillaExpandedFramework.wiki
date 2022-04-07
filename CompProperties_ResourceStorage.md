@@ -44,7 +44,7 @@ You will also need to add to your def (if `drawStorageBar` is True):
 ### Linked comp
 
 If you want the storage to explode when damaged, and the explosion size scaling with how full the storage is, you can use the `CompProperties_ExplosiveContent` comp.
-```
+```xml
 <li Class="PipeSystem.CompProperties_ExplosiveContent">
   <!-- 0 when empty, 12 when full -->
   <explosiveMaxRadius>12</explosiveMaxRadius>
