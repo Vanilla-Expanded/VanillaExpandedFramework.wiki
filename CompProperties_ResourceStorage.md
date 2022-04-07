@@ -4,7 +4,6 @@ This comp can be added to any building. It allows said building to connect to ot
 
 Below, an example of the comp, the building do not need to tick (🟢 mean it default to true).
 ```xml
-<?xml version="1.0" encoding="UTF-8"?>
 <li Class="PipeSystem.CompProperties_ResourceStorage">
   <!-- Accept a PipeNetDef -->
   <pipeNet>VCHE_ChemfuelNet</pipeNet>
