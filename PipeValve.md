@@ -1,0 +1,19 @@
+This comp can be added to any building. It is used to create a valve (similar to switches).
+
+### Basic
+
+Below, an example of the comp, the building need to tick.
+```xml
+<li Class="PipeSystem.CompProperties_Resource">
+  <compClass>PipeSystem.CompPipeValve</compClass>
+  <pipeNet>VCHE_ChemfuelNet</pipeNet>
+</li>
+<li Class="CompProperties_Flickable">
+  <commandTexture>Things/Item/Resource/Chemfuel</commandTexture>
+  <commandLabelKey>PipeSystem_TO</commandLabelKey>
+  <commandDescKey>PipeSystem_TO</commandDescKey>
+</li>
+```
+
+You will also need to add to your def:
+- `<tickerType>Normal</tickerType>`
