@@ -38,6 +38,9 @@ Below, an example of the comp, the building do not need to tick (🟢 mean it de
 </li>
 ```
 
+You will also need to add to your def (if `drawStorageBar` is True):
+- `<drawerType>MapMeshAndRealTime</drawerType>`
+
 ### Advanced usage
 
 If your building have this comp. Use the `GetComp<CompResourceStorage>()` method. Then you have access to:
