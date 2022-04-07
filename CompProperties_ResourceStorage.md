@@ -41,6 +41,23 @@ Below, an example of the comp, the building do not need to tick (🟢 mean it de
 You will also need to add to your def (if `drawStorageBar` is True):
 - `<drawerType>MapMeshAndRealTime</drawerType>`
 
+### Linked comp
+
+If you want the storage to explode when damaged, and the explosion size scaling with how full the storage is, you can use the `CompProperties_ExplosiveContent` comp.
+```
+<li Class="PipeSystem.CompProperties_ExplosiveContent">
+  <!-- 0 when empty, 12 when full -->
+  <explosiveMaxRadius>12</explosiveMaxRadius>
+  <!-- Vanilla options below -->
+  <explosiveDamageType>Flame</explosiveDamageType>
+  <destroyThingOnExplosionSize>2</destroyThingOnExplosionSize>
+  <startWickHitPointsPercent>0.333</startWickHitPointsPercent>
+  <preExplosionSpawnThingDef>Filth_Fuel</preExplosionSpawnThingDef>
+  <preExplosionSpawnChance>1</preExplosionSpawnChance>
+  <wickTicks>70~150</wickTicks>
+</li>
+```
+
 ### Advanced usage
 
 If your building have this comp. Use the `GetComp<CompResourceStorage>()` method. Then you have access to everything inherited from [CompProperties_Resource](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_Resource);
