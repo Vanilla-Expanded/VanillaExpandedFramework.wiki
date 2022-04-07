@@ -61,7 +61,6 @@ This def allows anyone to create a new network type.
 Below is an example of a pipe definition. Every lines that have the ⚠️ symbol is mandatory.
 
 ```xml
-<?xml version="1.0" encoding="UTF-8"?>
 <ThingDef ParentName="BuildingBase">
   <defName>VCHE_ChemfuelPipe</defName>
   <label>chemfuel pipe</label>
