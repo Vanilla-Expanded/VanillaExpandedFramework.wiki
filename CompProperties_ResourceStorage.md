@@ -44,10 +44,5 @@ You will also need to add to your def (if `drawStorageBar` is True):
 ### Advanced usage
 
 If your building have this comp. Use the `GetComp<CompResourceStorage>()` method. Then you have access to:
-```c#
-// Inherited from CompResource
-public virtual PipeNet PipeNet { get; set; }
-public virtual bool TransmitResourceNow => true;
-public Resource Resource => Props.pipeNet.resource;
-public PipeNetManager PipeNetManager { get; private set; }
+Everything inherited from [CompProperties_Resource](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_Resource);
 ```
