@@ -116,8 +116,12 @@ Below is an example of a pipe definition. Every lines that have the ⚠️ symbo
   <neverMultiSelect>true</neverMultiSelect>
   <soundImpactDefault>BulletImpact_Metal</soundImpactDefault>
   <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
-  <designationCategory>VCHE_PipeNetworks</designationCategory>
+  <designationCategory>Pipes</designationCategory>
   <constructEffect>ConstructMetal</constructEffect>
   <clearBuildingArea>false</clearBuildingArea>
 </ThingDef>
 ```
+
+### Other buildings
+
+Now you are ready to add all the others buildings your net might need:
