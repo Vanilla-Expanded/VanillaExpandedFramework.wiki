@@ -43,6 +43,5 @@ You will also need to add to your def (if `drawStorageBar` is True):
 
 ### Advanced usage
 
-If your building have this comp. Use the `GetComp<CompResourceStorage>()` method. Then you have access to:
-Everything inherited from [CompProperties_Resource](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_Resource);
+If your building have this comp. Use the `GetComp<CompResourceStorage>()` method. Then you have access to everything inherited from [CompProperties_Resource](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_Resource);
 ```
