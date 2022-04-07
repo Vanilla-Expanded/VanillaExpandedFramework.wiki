@@ -48,13 +48,6 @@ You will also need to add to your def:
 
 If your building have this comp. Use the `GetComp<CompResourceProcessor>()` method. Then you have access to:
 ```c#
-// Inherited from CompResource
-public virtual PipeNet PipeNet
-public virtual bool TransmitResourceNow
-public Resource Resource
-public PipeNetManager PipeNetManager
-
-// Variables
 public float Storage
 public bool Working
 public Result ChoosedResult
@@ -64,3 +57,4 @@ public Result ChoosedResult
 /// </summary>
 public float PushTo(float amount)
 ```
+And everything inherited from [CompProperties_Resource](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_Resource);
