@@ -18,8 +18,6 @@ You will also need to add to your def:
 
 If you want to use it for a work table, the thingClass need to be either `Building_ResourceWorkTable` or `Building_ResourceWorkTable_HeatPush`. This will make sure the table cannot be used, or is slower (depending on `unpoweredWorkTableWorkSpeedFactor`).
 
-If you want a building to produce heat, and stop when there is no more resource, it's thingClass should be `Building_ResourceHeater`.
-
 ### Advanced usage
 
 If your building have this comp. Use the `GetComp<CompConvertToResource>()` method. Then you have access to:
