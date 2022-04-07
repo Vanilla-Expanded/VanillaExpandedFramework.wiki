@@ -126,3 +126,4 @@ Below is an example of a pipe definition. Every lines that have the ⚠️ symbo
 Now you are ready to add all the others buildings your net might need:
 * [CompProperties_Resource](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_Resource)
 * [CompProperties_ResourceStorage](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_ResourceStorage)
+* [CompProperties_ResourceProcessor](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_ResourceProcessor)
