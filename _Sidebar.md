@@ -31,6 +31,10 @@
 * [ItemAcceptedDef](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/ItemAcceptedDef)
 * [CombinationDef](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CombinationDef)
 
+# PipeSystem
+* [PipeSystem basics]()
+  * [CompProperties_Resource](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_Resource)
+
 # Custom Structure Generation
 * [Exporting structures](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Exporting-your-own-structures)
 * [Custom faction bases](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Custom-faction-bases)
