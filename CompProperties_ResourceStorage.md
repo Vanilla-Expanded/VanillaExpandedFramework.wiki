@@ -7,7 +7,7 @@ Below, an example of the comp, the building do not need to tick (🟢 mean it de
 <?xml version="1.0" encoding="UTF-8"?>
 <li Class="PipeSystem.CompProperties_ResourceStorage">
   <!-- Accept a PipeNetDef -->
-  <pipeNet>TestNet</pipeNet>
+  <pipeNet>VCHE_ChemfuelNet</pipeNet>
   <!-- Amount that can be stored -->
   <storageCapacity>1500</storageCapacity>
   <!-- False if you don't want the storage bar to show -->
