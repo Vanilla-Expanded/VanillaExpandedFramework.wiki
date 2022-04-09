@@ -70,7 +70,7 @@ Below is an example of a pipe definition. Every lines that have the ⚠️ symbo
   <graphicData>
     <texPath>Things/Building/Linked/ChemfuelPipes_Atlas</texPath>
     <graphicClass>Graphic_Single</graphicClass>
-    <linkType>Basic</linkType>
+    <linkType>Basic</linkType> ⚠️
     <!-- Any of the custom link flag. Only used so blueprint connect to buildings -->
     <linkFlags> ⚠️
       <li>Custom7</li>
