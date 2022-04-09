@@ -17,3 +17,5 @@ Below, an example of the comp, the building need to tick.
 
 You will also need to add to your def:
 - `<tickerType>Normal</tickerType>`
+
+If you want the switch/valve to have an on and off graphic, use the `PipeSystem.Building_PipeValve` thingClass. The off state texture must have the same name, with "_Off" added at the end ("Switch" and "Switch_Off").
