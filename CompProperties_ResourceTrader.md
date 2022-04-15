@@ -4,7 +4,7 @@ Allow building to push and pull from net. Those **do not** stop if storage is fu
 
 Below, an example of the comp, the building need to tick if you use the ambient sound.
 ```xml
-<li Class="PipeSystem.CompProperties_ConvertThingToResource">
+<li Class="PipeSystem.CompProperties_ResourceTrader">
   <pipeNet>VCHE_ChemfuelNet</pipeNet>
   <!-- Amount used per tick, it it's negative, it's producing -->
   <consumptionPerTick>Chemfuel</consumptionPerTick>
@@ -20,7 +20,7 @@ If you want to use it for a work table, the thingClass need to be either `Buildi
 
 ### Advanced usage
 
-If your building have this comp. Use the `GetComp<CompConvertToResource>()` method. Then you have access to:
+If your building have this comp. Use the `GetComp<CompProperties_ResourceTrader>()` method. Then you have access to:
 ```c#
 public string OnSignal
 public string OffSignal
