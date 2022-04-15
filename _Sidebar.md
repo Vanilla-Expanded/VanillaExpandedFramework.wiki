@@ -38,6 +38,7 @@
   * [ResourceProcessor](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_ResourceProcessor)
   * [ConvertResourceToThing](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_ConvertResourceToThing)
   * [ConvertThingToResource](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_ConvertThingToResource)
+  * [CompProperties_RefillWithPipes](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_RefillWithPipes)
   * [ResourceTrader](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_ResourceTrader)
   * [PipeValve](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/PipeValve)
 
