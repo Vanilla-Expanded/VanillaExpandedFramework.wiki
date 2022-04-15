@@ -13,7 +13,7 @@ Below, an example of the comp, the building need to tick if you use the ambient 
 </li>
 ```
 
-You will also need to add to your def:
+If you are using `soundAmbientReceivingResource`, you will also need to add to your def:
 - `<tickerType>Normal</tickerType>`
 
 If you want to use it for a work table, the thingClass need to be either `Building_ResourceWorkTable` or `Building_ResourceWorkTable_HeatPush`. This will make sure the table cannot be used, or is slower (depending on `unpoweredWorkTableWorkSpeedFactor`).
