@@ -11,6 +11,10 @@ With VEF you can now add new backstories in the game via XML. Example of usage:
     <li>Outlander</li>
     <li>ImperialCommon</li>
   </spawnCategories>
+  <maleCommonality>40</maleCommonality> <!-- an optional field, responsible for gender restriction. 40% chance for male means 60% chance for females in this case. -->
+  <chronologicalAgeRestriction>18~60</chronologicalAgeRestriction> <!-- an optional field, this one is responsible for chronological age restriction. 
+																	The 18~60 value will restrict the backstory to pawns with 18 - 60 chronological years. -->
+  <biologicalAgeRestriction>18~60</biologicalAgeRestriction> <!-- an optional field, the same logic as above but with biological age. -->																	
   <skillGains>            <!-- A list of skill gains. Determines skill gains that the backstory provides to the pawn with it. -->
     <Social>1</Social>
     <Crafting>2</Crafting>
@@ -55,6 +59,5 @@ With VEF you can now add new backstories in the game via XML. Example of usage:
     </li>
   </forcedTraits>
   <shuffleable>true</shuffleable> <!-- Determines if the backstories will be choosen randomly in the backstory pool. Otherwise it's meant to be used for specific pawns and be loaded in a specific C# code -->
-  <saveKeyIdentifier>UT_AC103</saveKeyIdentifier> <!-- it's needed so the game will remember it. Make sure that the value will be unique. -->
 </VFECore.BackstoryDef>
 ```
