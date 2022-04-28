@@ -24,6 +24,7 @@
 * [WeatherEffectsExtension](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/WeatherEffectsExtension)
 * [ThingDefExtension](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/ThingDefExtension)
 * [Stuff commonality extension](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Stuff-commonality-extension)
+* [Biome extension](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Biome-extension)
 
 # Item Processor
 * [Item Processor Basics](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Item-Processor-Basics)
