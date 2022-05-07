@@ -114,7 +114,8 @@ If you're planning to use a building which can contain pawn, you will need to cr
   <thing>AncientHermeticCrate</thing>
   <rotation>North</rotation>
   <thingSetMakerDef>MapGen_AncientComplex_SecurityCrate</thingSetMakerDef> <!-- Can be any thingSetMakerDef -->
-  <crateStackMultiplier>5</crateStackMultiplier> <!-- default is 1, will not spawn stack bigger than the item maxStackSize -->
+  <!-- default is 1, will not spawn stack bigger than the item maxStackSize -->
+  <crateStackMultiplier>5</crateStackMultiplier>
 </KCSG.SymbolDef>
 ```
 
