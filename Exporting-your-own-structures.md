@@ -117,3 +117,19 @@ If you're planning to use a building which can contain pawn, you will need to cr
   <crateStackMultiplier>5</crateStackMultiplier> <!-- default is 1, will not spawn stack bigger than the item maxStackSize -->
 </KCSG.SymbolDef>
 ```
+
+## Pawn symbol
+```xml
+<KCSG.SymbolDef>
+  <defName>PawnSymbol</defName>
+  <pawnKindDef>Drifter</pawnKindDef>
+  <isSlave>false</isSlave> <!-- Default:false -->
+  <spawnPartOfFaction>false</spawnPartOfFaction> <!-- To spawn part of map faction Default:true -->
+  <faction>OutlanderRough</faction> <!-- Null for wild pawn -->
+  <numberToSpawn>1</numberToSpawn>
+  <spawnDead>false</spawnDead> <!-- Default:false -->
+  <spawnRotten>false</spawnRotten> <!-- Default:false -->
+  <spawnFilthAround>false</spawnFilthAround> <!-- Default:false -->
+  <defendSpawnPoint>true</defendSpawnPoint> <!-- Default:false -->
+</KCSG.SymbolDef>
+```
