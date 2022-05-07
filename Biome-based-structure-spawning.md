@@ -1,6 +1,6 @@
 Add the `KCSG.BiomeStructGenExtension` mod extension to your BiomeDef. You can have multiple of those on your def. Example of use below:
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <modExtensions>
   <li Class="KCSG.BiomeStructGenExtension">
