@@ -29,6 +29,7 @@ Add the `KCSG.BiomeStructGenExtension` mod extension to your BiomeDef. You can h
       <mountainous>3</mountainous>
     </scalingOptions>
     <postGenerateOre>true</postGenerateOre> <!-- Regnerate ore after spawn -->
+    <canSpawnOnLightTerrain>false</canSpawnOnLightTerrain> <!-- Spawn on water... -->
   </li>
 </modExtensions>
 ```
