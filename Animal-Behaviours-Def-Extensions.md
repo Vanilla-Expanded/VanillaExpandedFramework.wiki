@@ -1,4 +1,6 @@
-The AnimalBehaviours module of Vanilla Expanded Framework adds a single Def Extension, AnimalStatExtension. This def extension allows you to add new entries to the animal stats that appear in the animal info panel (the one that gives you the amounts of meat they produce, their lifespan, etc).
+The AnimalBehaviours module of Vanilla Expanded Framework adds two Def Extensions:
+
+**AnimalStatExtension**: This def extension allows you to add new entries to the animal stats that appear in the animal info panel (the one that gives you the amounts of meat they produce, their lifespan, etc).
 
 ```
 public class AnimalStatExtension : DefModExtension
@@ -15,8 +17,14 @@ It also allows you to put an image of an animal in its info card
         public bool showImageInInfoCard = false;
         public string ImageToShowInInfoCard = "UI/EmptyImage";
 ```
-
 Image is recommended to be 300 x 300 px and have a transparent background.
+
+**NocturnalAnimals**: This def extension makes animals Diurnal (default), Nocturnal or Crepuscular.
+
+```
+        public BodyClock bodyClock; //(values can be Diurnal (default), Nocturnal or Crepuscular 
+```
+
 
 # How do I use this code?
 
@@ -24,7 +32,7 @@ Def Extensions are added to the ThingDef of the animal you want to add them to.
 
 If you aren't sure if the def ALREADY has an extension (for example, if you think another mod will add their own), always use XPATH (xml patching) to add an extension, as there is already a PatchOperationAddModExtension to ensure they don't collide.
 
-For example, the Lernaean Hydra in Magical menagerie uses this to display details about its roles and ranged abilities. All entries point to translateable strings in Languages/English/Keyed/Misc_Gameplay.xml
+As an example of the first def extension, AnimalStatExtension, the Lernaean Hydra in Magical menagerie uses this to display details about its roles and ranged abilities. All entries point to translateable strings in Languages/English/Keyed/Misc_Gameplay.xml
 
 ```
 <modExtensions>
@@ -46,4 +54,16 @@ For example, the Lernaean Hydra in Magical menagerie uses this to display detail
 		</statDescriptions>					
 	</li>
 </modExtensions>
+```
+As an example of the second def extension, NocturnalAnimals, this patch makes the Nightram in Alpha Animals nocturnal
+
+```
+    <Operation Class="PatchOperationAddModExtension">
+        <xpath>/Defs/ThingDef[defName="AA_NightRam"]</xpath>
+        <value>
+            <li Class="NocturnalAnimals.ExtendedRaceProperties">
+                <bodyClock>Nocturnal</bodyClock>
+            </li>
+        </value>
+    </Operation>
 ```
