@@ -38,7 +38,37 @@ Add the `VFECore.ThingDefExtension` Def Extension to the `ThingDef` you want to 
 
 # Specifying draw offsets for weapons when the pawn is drafted
 
-*coming soon*
+For long polearm weapons (e.g. spears, glaives, pikes, halberds), you can customize their relative position and angle when wielded by a drafted pawn.
+
+Notes:
+- All orientations (north/south/east/west), position and angular offsets are optional, and default to 0,0,0 and 0 degrees respectively
+- The offsets apply cumulatively over the base game's existing `equippedAngleOffset` parameter
+- The offsets only apply when the pawn is drafted but not actively attacking a target
+
+```xml
+<modExtensions>
+	<li Class="VFECore.ThingDefExtension">
+		<draftedDrawOffsets>
+			<north>
+				<posOffset>(0.25, 0, 0.25)</posOffset>
+			</north>
+			<east>
+				<posOffset>(0.3, 0, 0.20)</posOffset>
+				<angOffset>21</angOffset>
+			</east>
+			<south>
+				<posOffset>(-0.25, 0, 0.25)</posOffset>
+			</south>
+			<west>
+				<posOffset>(-0.3, 0, 0.20)</posOffset>
+				<angOffset>339</angOffset>
+			</west>
+		</draftedDrawOffsets>
+	</li>
+</modExtensions>
+```
+![mousekin_pike_drafted_march](https://user-images.githubusercontent.com/4993380/161544731-7054fac6-5d21-40b7-8012-cd0c6ea09335.gif)
+![mousekin_pike_melee_attack](https://user-images.githubusercontent.com/4993380/161544943-911bcefc-1a4e-45f8-9cbb-ccbcca095fad.gif)
 
 # Customizing the color of a deep lump for a minable resource/item
 
