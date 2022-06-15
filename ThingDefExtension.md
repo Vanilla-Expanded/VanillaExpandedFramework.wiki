@@ -42,12 +42,13 @@ Add the `VFECore.ThingDefExtension` Def Extension to the `ThingDef` you want to 
 
 # Customizing the color of a deep lump for a minable resource/item
 
-You can add this to ThingDef, with it, you can customize the colour of deep lump discovered.
+For items or resources that can be mined using Deep drills, you can customize the color and transparency of their associated underground deposits detected by the Long-range mineral scanners:
+
 ```xml
 <modExtensions>
-  <li Class="VFECore.ThingDefExtension">
-    <deepColor>(0.72, 0.29, 0.29)</deepColor>
-    <transparencyMultiplier>0.5</transparencyMultiplier>
-  </li>
+	<li Class="VFECore.ThingDefExtension">
+		<deepColor>(0.72, 0.29, 0.29)</deepColor> <!-- defaults to white if unspecified -->
+		<transparencyMultiplier>0.75</transparencyMultiplier> <!-- defaults to 0.5 if unspecified -->
+	</li>
 </modExtensions>
 ```
