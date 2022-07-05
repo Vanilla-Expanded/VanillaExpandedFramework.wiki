@@ -87,3 +87,25 @@ Here is the output of exporting one of the map ruin :
 ```
 
 `modRequirements` is added and filled automatically. Here the ancient fences require the Ideology DLC. If you want, you can remove the requirement, if the user don't have Ideology, the fences will simply be skipped.
+
+And symbols would look like this (examples from VFE Medieval):
+
+```xml
+  <KCSG.SymbolDef>
+    <defName>VFEM_CobblestoneWall_ChunkGranite</defName>
+    <thing>VFEM_CobblestoneWall</thing>
+    <stuff>ChunkGranite</stuff>
+  </KCSG.SymbolDef>
+
+  <KCSG.SymbolDef>
+    <defName>VFEM_LowRockWall_ChunkGranite</defName>
+    <thing>VFEM_LowRockWall</thing>
+    <stuff>ChunkGranite</stuff>
+  </KCSG.SymbolDef>
+
+  <KCSG.SymbolDef>
+    <defName>VFEM_WineBarrel_North</defName>
+    <thing>VFEM_WineBarrel</thing>
+    <rotation>North</rotation>
+  </KCSG.SymbolDef>
+```
