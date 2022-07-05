@@ -69,6 +69,17 @@ Here is the output of exporting one of the map ruin :
       <li>Wall_BlocksLimestone,Wall_BlocksLimestone,Wall_BlocksLimestone,.,AncientFence,AncientFence,.,AncientFence,.</li>
     </li>
   </layouts>
+  <roofGrid>
+    <li>.,.,.,.,.,.,.,.,.</li>
+    <li>.,.,.,.,.,.,.,.,.</li>
+    <li>.,.,.,.,.,.,.,.,.</li>
+    <li>1,1,1,1,.,.,.,.,.</li>
+    <li>1,1,1,1,.,.,.,.,.</li>
+    <li>1,1,1,1,.,.,.,.,.</li>
+    <li>1,1,1,1,.,.,.,.,.</li>
+    <li>1,1,1,1,.,.,.,.,.</li>
+    <li>1,1,1,1,.,.,.,.,.</li>
+  </roofGrid>
   <modRequirements>
     <li>ludeon.rimworld.ideology</li>
   </modRequirements>
