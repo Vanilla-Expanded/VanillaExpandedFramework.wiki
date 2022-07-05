@@ -46,6 +46,7 @@
 # Custom Structure Generation
 * **WIP**
 * [Exporting buildings](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Exporting-buildings)
+* [Customizing symbols](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Customizing-symbols)
 * [Biome based structures](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Biome-based-structure-spawning)
 
 # Multi Verb Combat Framework - MVCF
