@@ -34,6 +34,8 @@ If you're planning to use a building which can contain pawn, you may need to cre
   <rotation>North</rotation>
   <!-- Can be any thingSetMakerDef -->
   <thingSetMakerDef>MapGen_AncientComplex_SecurityCrate</thingSetMakerDef>
+  <!-- Same thing as above, used when the map faction is Player -->
+  <thingSetMakerDefForPlayer>...</thingSetMakerDefForPlayer>
   <!-- default is 1, will not spawn stack bigger than the item maxStackSize -->
   <crateStackMultiplier>5</crateStackMultiplier>
 </KCSG.SymbolDef>
