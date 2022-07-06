@@ -6,7 +6,7 @@ The Vanilla Expanded Framework is a code library that adds some shared behaviour
 
 Right now, the Vanilla Expanded Framework has all these sub-libraries, which will be explained in detail in this Wiki:
 
-- [VFE Core](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/VFE-Core-Basics): defines code shared by the Vanilla Factions Expanded series of mods
+- VFE Core: defines code shared by the Vanilla Factions Expanded series of mods
 - [Item Processor](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Item-Processor-Basics): defines code for buildings that take 1 to 3 items as input and produce an output
 - [Multi Verb Combat Framework](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Multi-Verb-Combat-Framework) - MVCF: allows use of attack verbs on races, hediffs, equipment and more
 - [Animal Behaviours](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Behaviours-Basics): defines code to add new behaviours to animals
