@@ -47,6 +47,7 @@
 * **WIP**
 * [Exporting buildings](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Exporting-buildings)
 * [Customizing symbols](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Customizing-symbols)
+* [Debug helpers options](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Debug-helpers-options)
 * [Biome based structures](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Biome-based-structure-spawning)
 
 # Multi Verb Combat Framework - MVCF
