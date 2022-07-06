@@ -1,4 +1,4 @@
-[Home](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki)
+# [Home](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki)
 
 # VFE Core
 * [QuestNode_GetFaction](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/QuestNode_GetFaction)
