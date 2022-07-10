@@ -47,9 +47,9 @@
 * [Exporting buildings](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Exporting-buildings)
 * [Customizing symbols](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Customizing-symbols)
 * [Debug helpers options](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Debug-helpers-options)
-* [Prevent settlement spawning for nomadic factions](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Prevent-settlement-spawning-for-nomadic-factions)
 * [Custom structure and scenarios](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Custom-structure-and-scenarios)
 * [Biome based structures](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Biome-based-structure-spawning)
+* [Prevent settlement spawning for nomadic factions](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Prevent-settlement-spawning-for-nomadic-factions)
 
 # Multi Verb Combat Framework - MVCF
 * [Multi Verb Combat Framework](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Multi-Verb-Combat-Framework)
