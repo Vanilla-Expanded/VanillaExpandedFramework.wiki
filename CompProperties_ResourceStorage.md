@@ -30,6 +30,8 @@ Below, an example of the comp, the building do not need to tick (🟢 mean it de
     <descKey>VCHE_ExtractChemfuelDesc</descKey>
     <!-- The amount extracted -->
     <extractAmount>150</extractAmount>
+    <!-- The amount of ticks it take to extract-->
+    <extractTime>150</extractTime>
     <!-- The thing spawned after extract -->
     <thing>Chemfuel</thing>
     <!-- 1 spawned, 1*X less in the grid -->
