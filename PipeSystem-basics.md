@@ -10,6 +10,8 @@ This def allows anyone to create a new network type.
 ```xml
 <PipeSystem.PipeNetDef>
   <defName>VCHE_ChemfuelNet</defName>
+  <!-- Tanks marked for transfer will output the bellow amount each net tick (each 100 game ticks)-->
+  <transferAmount>100</transferAmount>
   <resource>
     <!-- This is the name used in all the comps inspect panels -->
     <name>Chemfuel</name>
