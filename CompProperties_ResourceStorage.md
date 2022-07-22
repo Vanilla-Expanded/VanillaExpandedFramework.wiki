@@ -37,6 +37,17 @@ Below, an example of the comp, the building do not need to tick (🟢 mean it de
     <!-- 1 spawned, 1*X less in the grid -->
     <ratio>X</ratio>
   </extractOptions>
+  <refillOptions>
+    <!-- If true, will always be refilled by pawns. -->
+    <!-- If false, allow user to enable/disable tank refill -->
+    <alwaysRefill>false</alwaysRefill>
+    <!-- Number of ticks needed to refill -->
+    <refillTime>150</refillTime>
+    <!-- Thing to refill with -->
+    <thing>Chemfuel</thing>
+    <!-- 1 used, 1*X more in the grid -->
+    <ratio>X</ratio>
+  </refillOptions>
 </li>
 ```
 
