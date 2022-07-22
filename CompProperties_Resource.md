@@ -24,12 +24,12 @@ public PipeNetManager PipeNetManager
 /// <summary>
 /// Try spawn sustainer
 /// </summary>
-public void StartSustainer()
+public void StartSustainer();
 
 /// <summary>
 /// End and remove sustainer
 /// </summary>
-public void EndSustainer()
+public void EndSustainer();
 
 /// <summary>
 /// If have an ambient sound, and should be active now, maintain it
@@ -37,5 +37,5 @@ public void EndSustainer()
 /// If it shouldn't make sound, end it and null it.
 /// </summary>
 /// <param name="check">Should make sound?</param>
-public void UpdateSustainer(bool check)
+public void UpdateSustainer(bool check);
 ```
