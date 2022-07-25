@@ -11,6 +11,34 @@ Add the extension to your faction. You need to add it to your `FactionDef`, dire
          patches in general to generate. Use this if you 
          don't want your settlement to have to use bridges -->
     <preventBridgeable>true</preventBridgeable>
+    <!-- If you want the structure to not be generated in the center,
+         but in a free of mountain space (will default to center if
+         no such space exist)-->
+    <tryFindFreeArea>True</tryFindFreeArea>
+    <!-- Premade resolver, you can add or remove any of them, and 
+         also add custom ones -->
+    <symbolResolvers>
+      <li>kcsg_randomdamage</li>
+      <li>kcsg_randomfilth</li>
+      <li>kcsg_randomterrainremoval</li>
+      <li>kcsg_randomroofremoval</li>
+      <li>kcsg_randomitemremoval</li>
+      <li>kcsg_removeperishable</li>
+      <li>kcsg_destroyrefuelablelightsource</li>
+      <li>kcsg_scatterstuffaround</li>
+    </symbolResolvers>
+    <!-- Only if tou use kcsg_randomfilth -->
+    <filthTypes>
+      <li>Filth_Dirt</li>
+      <li>Filth_Trash</li>
+      <li>Filth_RubbleBuilding</li>
+    </filthTypes>
+    <!-- Only if tou use kcsg_scatterstuffaround-->
+    <scatterThings>
+      <li>Gold</li>
+      <li>Silver</li>
+    </scatterThings>
+    <scatterChance>0.02</scatterChance>
   </li>
 </modExtensions>
 ```
@@ -43,36 +71,6 @@ You will need to add a list of `StructureLayoutDef` (list tag is `chooseFromlayo
   <li>Wiki_Struct2</li>
   <li>...</li>
 </chooseFromlayouts>
-```
-
-There are a couple of options you can use:
-* Add `<tryFindFreeArea>True</tryFindFreeArea>` if you want the structure to not be generated in the center, but in a free of mountain space (will default to center if no such space exist).
-* Ruin option:
-```xml
-    <shouldRuin>true</shouldRuin>
-    <!-- Premade options, you can add or remove any of them, and also add custom ones -->
-    <ruinSymbolResolvers>
-      <li>kcsg_randomdamage</li>
-      <li>kcsg_randomfilth</li>
-      <li>kcsg_randomterrainremoval</li>
-      <li>kcsg_randomroofremoval</li>
-      <li>kcsg_randomitemremoval</li>
-      <li>kcsg_removeperishable</li>
-      <li>kcsg_destroyrefuelablelightsource</li>
-      <li>kcsg_scatterstuffaround</li>
-    </ruinSymbolResolvers>
-    <!-- Only if tou use kcsg_randomfilth -->
-    <filthTypes>
-      <li>Filth_Dirt</li>
-      <li>Filth_Trash</li>
-      <li>Filth_RubbleBuilding</li>
-    </filthTypes>
-    <!-- Only if tou use kcsg_scatterstuffaround-->
-    <scatterThings>
-      <li>Gold</li>
-      <li>Silver</li>
-    </scatterThings>
-    <scatterChance>0.02</scatterChance>
 ```
 
 ## Using `SettlementLayoutDef`
