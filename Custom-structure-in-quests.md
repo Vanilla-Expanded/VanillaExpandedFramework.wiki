@@ -36,7 +36,7 @@ Example:
   </GenStepDef>
 ```
 
-There is a "Ruin" option available. It can be customized, and will ruin your structure randomly (at generation). This is usually better than making ruins yourself, because it means fewer structures to export, and more ruins variety. To enable the option, follow the example below:
+There is also an option to run additional resolvers. For example, you can use the premade resolver to ruin your structure randomly (at generation). This is usually better than making ruins yourself, because it means fewer structures to export, and more ruins variety. To enable the option, follow the example below:
 
 ```xml
 <GenStepDef>
@@ -45,7 +45,7 @@ There is a "Ruin" option available. It can be customized, and will ruin your str
     [...]
     <!-- Premade resolver, you can add or remove any of 
          them, and also add custom ones -->
-    <ruinSymbolResolvers>
+    <symbolResolvers>
       <li>kcsg_randomdamage</li>
       <li>kcsg_randomfilth</li>
       <li>kcsg_randomterrainremoval</li>
@@ -54,7 +54,7 @@ There is a "Ruin" option available. It can be customized, and will ruin your str
       <li>kcsg_removeperishable</li>
       <li>kcsg_destroyrefuelablelightsource</li>
       <li>kcsg_scatterstuffaround</li>
-    </ruinSymbolResolvers>
+    </symbolResolvers>
     <!-- Only if tou use kcsg_randomfilth -->
     <filthTypes>
       <li>Filth_Dirt</li>
