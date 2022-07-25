@@ -50,6 +50,7 @@
 * [Custom faction settlement](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Custom-faction-settlement)
 * [Custom structure and scenarios](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Custom-structure-and-scenarios)
 * [Custom structure in quests](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Custom-structure-in-quests)
+* [Custom structure in WorldObjects](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Custom-structure-in-WorldObjects)
 * [Biome based structures](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Biome-based-structure-spawning)
 * [Prevent settlement spawning for nomadic factions](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Prevent-settlement-spawning-for-nomadic-factions)
 
