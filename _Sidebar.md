@@ -43,7 +43,6 @@
 * [PipeValve](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/PipeValve)
 
 # Custom Structure Generation
-* **WIP**
 * [Exporting buildings](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Exporting-buildings)
 * [Customizing symbols](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Customizing-symbols)
 * [Debug helpers options](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Debug-helpers-options)
@@ -52,6 +51,7 @@
 * [Custom structure in quests](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Custom-structure-in-quests)
 * [Custom structure in WorldObjects](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Custom-structure-in-WorldObjects)
 * [Biome based structures](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Biome-based-structure-spawning)
+* [Spawning world object(s) at world generation](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Spawning-world-object(s)-at-world-generation)
 * [Prevent settlement spawning for nomadic factions](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Prevent-settlement-spawning-for-nomadic-factions)
 
 # Multi Verb Combat Framework - MVCF
