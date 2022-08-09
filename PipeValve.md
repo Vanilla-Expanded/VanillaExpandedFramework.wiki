@@ -2,16 +2,18 @@ This comp can be added to any building. It is used to create a valve (similar to
 
 ### Basic
 
-Below, an example of the comp, the building need to tick.
+Below, an example of the comp (from Vanilla Chemfuel Expanded), the building need to tick.
 ```xml
-<li Class="PipeSystem.CompProperties_Resource">
-  <compClass>PipeSystem.CompPipeValve</compClass>
+<li Class="PipeSystem.CompProperties_PipeValve">
   <pipeNet>VCHE_ChemfuelNet</pipeNet>
+  <!-- Should pipe link with the valve even when closed ? -->
+  <!-- Default: false -->
+  <alwaysLinkToPipes>true</alwaysLinkToPipes>
 </li>
 <li Class="CompProperties_Flickable">
   <commandTexture>Things/Item/Resource/Chemfuel</commandTexture>
-  <commandLabelKey>PipeSystem_TO</commandLabelKey>
-  <commandDescKey>PipeSystem_TO</commandDescKey>
+  <commandLabelKey>VCHE_ChemValve</commandLabelKey>
+  <commandDescKey>VCHE_ChemValveDesc</commandDescKey>
 </li>
 ```
 
