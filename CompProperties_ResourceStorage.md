@@ -48,6 +48,15 @@ Below, an example of the comp, the building do not need to tick (🟢 mean it de
     <!-- 1 used, 1*X more in the grid -->
     <ratio>X</ratio>
   </refillOptions>
+  <!-- Use this if you want filth to be spawned when the storage is destroyed -->
+  <destroyOption>
+    <!-- Filth to spawn -->
+    <filth>VNPE_Filth_Paste</filth>
+    <!-- Amount to spawn: X/ratio -->
+    <ratio>1</ratio>
+    <!-- Spawn around -->
+    <maxRadius>4</maxRadius>
+  </destroyOption>
 </li>
 ```
 
