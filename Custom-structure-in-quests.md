@@ -35,6 +35,7 @@ Example:
       <!-- Additional options -->
       <fullClear>false</fullClear> <!-- Clear any impassable in the way -->
       <clearFogInRect>false</clearFogInRect> <!-- Clear fog on the structure -->
+      <preventBridgeable>false</preventBridgeable> <!-- Prevent lake/river/marsh (bridgeable) -->
     </genStep>
   </GenStepDef>
 ```
