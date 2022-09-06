@@ -13,9 +13,8 @@
 * [CompApparelHediffs](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompApparelHediffs)
 * [CompShieldBubble](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompShieldBubble)
 * [CompHediffGiver](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompHediffGiver)
-* [CompLeavesSpawner & CompAutumnLeavesSpawner](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompLeavesSpawner-&-
-CompAutumnLeavesSpawner)
-* [CompProperties_HomingProjectile] (https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Homing-Projectile)
+* [CompLeavesSpawner & CompAutumnLeavesSpawner](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompLeavesSpawner-&-CompAutumnLeavesSpawner)
+* [CompProperties_HomingProjectile](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Homing-Projectile)
 
 # DefModExtensions
 * [ThoughtExtensions](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/ThoughtExtensions)
