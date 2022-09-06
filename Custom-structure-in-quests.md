@@ -32,6 +32,9 @@ Example:
         <li>Wiki_Struct3</li>
         <li>Wiki_Struct4</li>
       </structureLayoutDefs>
+      <!-- Additional options -->
+      <fullClear>false</fullClear> <!-- Clear any impassable in the way -->
+      <clearFogInRect>false</clearFogInRect> <!-- Clear fog on the structure -->
     </genStep>
   </GenStepDef>
 ```
