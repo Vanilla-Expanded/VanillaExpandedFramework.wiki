@@ -17,6 +17,6 @@ This comp must be placed the ThingDef of the defaultProjectile your weapon uses.
 
 ```<homingCorrectionTickRate>5</homingCorrectionTickRate>``` defines how often the projectile can change its angle. Here it can change its projectile every 5 ticks.
 
-```<initialDispersionFromTarget>2.5</initialDispersionFromTarget>``` defines at what angle to the target the bullets will be fired from. This allows the weapon to shoot the bullets in different angles at the target, allow them to feel like a swarm homing in.
+```<initialDispersionFromTarget>2.5</initialDispersionFromTarget>``` defines at what angle to the target the bullets will be fired from. This allows the weapon to shoot the bullets in different angles at the target, allow them to feel like a swarm homing in. Min value is 0.
 
 ```<hitSound>RM_Hit_Needler</hitSound>``` defines a custom sound that is played when the projectile hits its target or something else, like a wall.
