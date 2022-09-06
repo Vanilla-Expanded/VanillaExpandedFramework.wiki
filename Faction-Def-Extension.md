@@ -188,3 +188,37 @@ In the Vanilla Factions Expanded: Insectoid mod, the following configuration mak
   </modExtensions>
 </FactionDef>
 ```
+
+# Making a faction not require a leader
+
+In the Reinforced Mechanoids 2 mod, the following configuration makes the ancient remnant faction spawn human-like, but without a faction leader. This will also hide the faction from the call list at the Comms console, as a faction requires an active leader to be called. That is however optional!
+
+```xml
+	<FactionDef ParentName="FactionBase">
+		<modExtensions>
+			<li Class="VFECore.FactionDefExtension">
+				<shouldHaveLeader>false</shouldHaveLeader>
+				<excludeFromCommConsole>true</excludeFromCommConsole>
+			</li>
+		</modExtensions>
+	</FactionDef>
+```
+
+# Prevent faction bases from being connected to roads
+
+In the Reinforced Mechanoids 2 mod, the following configuration makes it so the bases of the factions are never connected by a road on the world map:
+
+```xml
+	<FactionDef ParentName="FactionBase">
+		<modExtensions>
+			<li Class="VFECore.FactionDefExtension">
+				<neverConnectToRoads>true</neverConnectToRoads>
+				<minDistanceToOtherSettlements>30</minDistanceToOtherSettlements>
+			</li>
+		</modExtensions>
+	</FactionDef>
+```
+
+```<neverConnectToRoads>true</neverConnectToRoads>``` defines if faction bases should be connected to roads.
+
+```<minDistanceToOtherSettlements>30</minDistanceToOtherSettlements>``` defines the min distance a base of this faction can be spawned from another factions bases. Here it is ```30``` world tiles.
