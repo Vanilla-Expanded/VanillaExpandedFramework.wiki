@@ -4,6 +4,7 @@ CompDieAfterPeriod is a comp class that is added to an animal and creates a coun
         //"effect" is just an effectFilth splash around the animal, and a hive spawn sound being played        
 
         public int timeToDieInTicks = 1000;
+        public bool justVanish = false;
         public bool effect = false;
         public string effectFilth = "Filth_Blood";
 
