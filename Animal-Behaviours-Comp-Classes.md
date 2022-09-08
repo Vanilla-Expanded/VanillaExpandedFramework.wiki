@@ -2,6 +2,7 @@ The AnimalBehaviours module of the framework has A LOT of comp classes that can 
 
 * [Acid Attacks and Acid Immunity](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Acid-Attacks-and-Acid-Immunity): A type of attack that causes damage over time, as well as a comp class to make animals immune to it.
 * [Animal Resources](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Resources): An alternative to Milkable and Shearable, to allow animals to produce things that aren't milk or wood. Customizable to produce a random item, as well as to sometimes produce additional items.
+* [Animal Resources On Caravan](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Resources-On-Caravan): Allows the animal to produce resources while being on a caravan, independently of what they produce on the map, and without need for pawn work (shearing, milking, etc).
 * [Apply Hediff When Bound](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Apply-Hediff-When-Bound): When a creature develops a bond with a colonist, apply a hediff to the creature. Optionally, do a Job if the bonded pawn dies.
 * [Asexual Reproduction](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Asexual-Reproduction): Animals that reproduce by either sporulation, strobilation or partition.
 * [Auto Nutrition](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Auto-Nutrition): Makes an animal eat automatically without consuming anything visible to the player (ants, air, etc)
