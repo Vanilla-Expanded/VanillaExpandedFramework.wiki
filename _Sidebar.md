@@ -105,6 +105,7 @@
   * [Hediff When Fleeing](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Hediff-When-Fleeing)
   * [Highly Flammable](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Highly-Flammable)
   * [Infecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Infecter)
+  * [Initial Ability](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Initial-Ability)
   * [Initial Hediff](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Initial-Hediff)
   * [Initial Mental State](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Initial-Mental-State)
   * [Last Stand](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Last-Stand)
