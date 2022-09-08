@@ -42,6 +42,7 @@ The AnimalBehaviours module of the framework has A LOT of comp classes that can 
 * [Infecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Infecter): Makes the animal's attacks cause extra infections
 * [Initial Hediff](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Initial-Hediff): Makes the animal always spawn with an initial health condition (hediff)
 * [Initial Mental State](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Initial-Mental-State): Makes the animal always spawn with an initial mental state
+* [Last Stand](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Last-Stand): Makes animals scale their melee cooldowns the more damaged they are
 * [Light Sustenance](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Light-Sustenance): Makes the animal require light to live
 * [Metamorphosis](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Metamorphosis): Makes the animal change into a different animal after a given time
 * [Mind Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Mind-Effecter): Makes the animal cause a mental state on nearby pawns
