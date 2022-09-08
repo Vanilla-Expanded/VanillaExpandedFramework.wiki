@@ -81,6 +81,7 @@
   * [Die And Change Into Another Def](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Die-And-Change-Into-Another-Def)
   * [Dig Periodically](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Dig-Periodically)
   * [Dig When Hungry](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Dig-When-Hungry)
+  * [Disease Event Immunity](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Disease-Event-Immunity)
   * [Disease Immunity](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Disease-Immunity)
   * [Diseases After Period](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Diseases-After-Period)
   * [Doesn't flee](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Doesnt-flee)
