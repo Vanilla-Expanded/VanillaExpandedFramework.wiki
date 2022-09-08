@@ -67,6 +67,7 @@
 * [Animal Behaviours Comp Classes](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Behaviours-Comp-Classes)
   * [Acid Attacks and Acid Immunity](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Acid-Attacks-and-Acid-Immunity)
   * [Animal Resources](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Resources)
+  * [Animal Resources On Caravan](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Resources-On-Caravan)
   * [Apply Hediff When Bound](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Apply-Hediff-When-Bound)
   * [Asexual Reproduction](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Asexual-Reproduction)
   * [Auto Nutrition](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Auto-Nutrition)
