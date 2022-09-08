@@ -1,7 +1,7 @@
 CompHediffWhenFleeing is a comp class that applies a hediff to a pawn if it starts fleeing from contact, usually due to being attacked. The optional graphicAndSoundEffect is the usual PsycastPsychicEffect that distorts the screen in a circle.
 
-        //Applies a hediff when a creature starts fleeing. The hediff can also be applied to other 
-pawns in a radius
+        //Applies a hediff when a creature starts fleeing. 
+        //The hediff can also be applied to other pawns in a radius
 
         public int tickInterval = 60;
         public HediffDef hediffToCause;
