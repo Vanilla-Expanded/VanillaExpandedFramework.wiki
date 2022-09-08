@@ -16,6 +16,7 @@ The AnimalBehaviours module of the framework has A LOT of comp classes that can 
 * [Die And Change Into Another Def](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Die-And-Change-Into-Another-Def): A gizmo that the player can use if the creature is tamed that destroys the animal and spawns a different thing in the same position
 * [Dig Periodically](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Dig-Periodically): Allows an animal to dig in the ground for a given resource
 * [Dig When Hungry](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Dig-When-Hungry): Allows an animal to dig in the ground for a given resource, but only when hungry
+* [Disease Event Immunity](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Disease-Event-Immunity): Makes an animal not be affected by the animal disease event
 * [Disease Immunity](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Disease-Immunity): Makes an animal recover from specified diseases
 * [Diseases After Period](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Diseases-After-Period): After a set amount, the animal will begin to acquire hediffs
 * [Doesn't flee](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Doesnt-flee): Makes an animal not flee from combat when fired upon
