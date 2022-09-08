@@ -13,6 +13,8 @@ CompDigPeriodically allows an animal to dig in the ground for a given resource
         //If digBiomeRocks is true, do we also go further and turn those into bricks?
         public bool digBiomeBricks = false;
         public int customAmountToDigIfRocksOrBricks = 1;
+        //Is the result a corpse? If so, spawn a pawn, and kill it
+        public bool resultIsCorpse = false;
 
 # How do I use this code?
 
