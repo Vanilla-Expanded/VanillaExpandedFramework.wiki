@@ -3,6 +3,8 @@ CompRegeneration is a comp class that allows an animal to regenerate wounds
         //A very simple class that regenerates wounds
 
         public int rateInTicks = 1000;
+        public float healAmount = 0.1f;
+        public bool healAll = true;
 
 # How do I use this code?
 
