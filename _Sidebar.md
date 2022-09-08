@@ -111,6 +111,7 @@
   * [Metamorphosis](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Metamorphosis)
   * [Mind Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Mind-Effecter)
   * [Nearby Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Nearby-Effecter)
+  * [No Taming Decay](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/No-Taming-Decay)
   * [Passive Regenerator](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Passive-Regenerator)
   * [Pawn Overlay](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Pawn-Overlay)
   * [Produces no filth](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Produces-no-filth)
