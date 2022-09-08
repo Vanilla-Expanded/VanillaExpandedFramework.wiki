@@ -2,8 +2,11 @@ When a creature develops a bond with a colonist, CompApplyHediffWhenBound applie
 
         public int checkingInterval = 1000;
         public HediffDef hediffToApply;
+        public bool applyHediffToBonded = false;
+        public HediffDef hediffToApplyToBonded;
         public bool doJobIfBondedDies = false;
         public JobDef jobToDoIfBondedDies;
+        public bool dieIfBondedDies = false;
 
 # How do I use this code?
 
