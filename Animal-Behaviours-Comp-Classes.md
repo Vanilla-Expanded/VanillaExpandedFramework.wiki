@@ -46,6 +46,7 @@ The AnimalBehaviours module of the framework has A LOT of comp classes that can 
 * [Metamorphosis](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Metamorphosis): Makes the animal change into a different animal after a given time
 * [Mind Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Mind-Effecter): Makes the animal cause a mental state on nearby pawns
 * [Nearby Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Nearby-Effecter): Makes the animal affect nearby Things and turn them into other Things
+* [No Taming Decay](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/No-Taming-Decay): Makes the animal keep their taming and training forever, independently of their wildness
 * [Passive Regenerator](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Passive-Regenerator): Makes the animal regenerate wounds on nearby pawns
 * [Pawn Overlay](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Pawn-Overlay): Draws overlays on the animal's sprite, allowing for very VERY low lag animations and effects
 * [Produces no filth](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Produces-no-filth): Makes the animal produce and spread no filth
