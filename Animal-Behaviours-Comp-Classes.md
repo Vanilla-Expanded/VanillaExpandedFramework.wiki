@@ -40,6 +40,7 @@ The AnimalBehaviours module of the framework has A LOT of comp classes that can 
 * [Hediff When Fleeing](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Hediff-When-Fleeing): Applies a health condition (hediff) when the creature starts fleeing from an attacker
 * [Highly Flammable](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Highly-Flammable): Makes the animal take extra damage from fire
 * [Infecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Infecter): Makes the animal's attacks cause extra infections
+* [Initial Ability](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Initial-Ability): Makes the animal always spawn with an initial ability
 * [Initial Hediff](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Initial-Hediff): Makes the animal always spawn with an initial health condition (hediff)
 * [Initial Mental State](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Initial-Mental-State): Makes the animal always spawn with an initial mental state
 * [Last Stand](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Last-Stand): Makes animals scale their melee cooldowns the more damaged they are
