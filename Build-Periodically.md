@@ -8,6 +8,8 @@ CompBuildPeriodically is a comp class that allows an animal to periodically crea
         public int maxBuildingsPerMap = 10;
         public List<string> acceptedTerrains = null;
         public bool onlyOneExistingPerPawn = false;
+        public bool checkForExistingEdifices = false;
+        public bool ifBedAssignOwnership = false;
         public bool onlyTamed = false;
 
 
