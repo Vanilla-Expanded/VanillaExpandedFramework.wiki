@@ -7,6 +7,8 @@ CompThoughtEffecter is a comp class that causes nearby pawns to get a given Thou
         public string thoughtDef = "AteWithoutTable";
         public bool showEffect = false;
         public bool needsToBeTamed = false;
+        public bool conditionalOnWellBeing = false;
+        public string thoughtDefWhenSuffering = "AteWithoutTable";
 
 # How do I use this code?
 
