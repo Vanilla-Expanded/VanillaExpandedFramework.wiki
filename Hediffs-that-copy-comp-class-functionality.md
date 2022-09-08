@@ -19,3 +19,4 @@ It is a comp class, so you just add it in XML in the `<comps>` tag of the hediff
 * HediffCompProperties_Electrified, a copy of [CompProperties_Electrified](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Electrified)
 * HediffCompProperties_LightSustenance, a copy of [CompProperties_LightSustenance](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Light-Sustenance)
 * HediffCompProperties_Regeneration, a copy of [CompProperties_Regeneration](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Regeneration)
+* HediffCompProperties_Floating, a copy of [CompProperties_Floating](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Floating)
