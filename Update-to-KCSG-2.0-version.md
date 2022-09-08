@@ -2,4 +2,4 @@
 
 ### FallingStructure
 - `weightedStruct` tag renamed to `structures`
-- structure inside `structures` no longer can have parentheses
+- structure inside `structures` can no longer have parentheses
