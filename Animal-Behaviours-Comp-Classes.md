@@ -34,6 +34,7 @@ The AnimalBehaviours module of the framework has A LOT of comp classes that can 
 * [Graphic by Style](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Graphic-by-Style): Changes the graphic of an animal depending on the styles present in the main colony's ideoligion
 * [Graphic by Terrain](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Graphic-by-Terrain): Makes an animal change its graphic to a different one when it steps on some terrains
 * [Hediff Effecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Hediff-Effecter): Makes the animal cause a health condition (hediff) on nearby pawns
+* [Hediff When Fleeing](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Hediff-When-Fleeing): Applies a health condition (hediff) when the creature starts fleeing from an attacker
 * [Highly Flammable](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Highly-Flammable): Makes the animal take extra damage from fire
 * [Infecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Infecter): Makes the animal's attacks cause extra infections
 * [Initial Hediff](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Initial-Hediff): Makes the animal always spawn with an initial health condition (hediff)
