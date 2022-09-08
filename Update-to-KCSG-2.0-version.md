@@ -1,0 +1,1 @@
+- FactionSettlement can no longer be used as a defModExtension. Replaced by CustomGenOption.
