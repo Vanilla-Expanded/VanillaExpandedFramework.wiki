@@ -9,14 +9,14 @@
 * [Adding new backstories](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Adding-new-backstories-into-the-game)
 * [Spawning things on new generated maps](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Spawning-things-on-new-generated-maps)
 
-# Comps
+# General Comp classes
 * [CompApparelHediffs](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompApparelHediffs)
 * [CompShieldBubble](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompShieldBubble)
 * [CompHediffGiver](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompHediffGiver)
 * [CompLeavesSpawner & CompAutumnLeavesSpawner](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompLeavesSpawner-&-CompAutumnLeavesSpawner)
 * [CompProperties_HomingProjectile](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Homing-Projectile)
 
-# DefModExtensions
+# General DefModExtensions
 * [ThoughtExtensions](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/ThoughtExtensions)
 * [ExcludeFromQuestsExtension](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/ExcludeFromQuestsExtension)
 * [WeatherLetterExtensions](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/WeatherLetterExtensions)
