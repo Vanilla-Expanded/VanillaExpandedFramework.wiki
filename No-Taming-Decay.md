@@ -1,4 +1,4 @@
-CompNoTamingDecay makes it so both taming and training of ananimal won't ever decay, avoiding it losing training abilities and returning to the wild
+CompNoTamingDecay makes it so both taming and training of an animal won't ever decay, avoiding it losing training abilities and returning to the wild
 
 # How do I use this code?
 
