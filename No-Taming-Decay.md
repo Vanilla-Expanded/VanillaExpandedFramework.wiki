@@ -1,0 +1,13 @@
+CompNoTamingDecay makes it so both taming and training of ananimal won't ever decay, avoiding it losing training abilities and returning to the wild
+
+# How do I use this code?
+
+It is a comp class, so you just add it in XML in the `<comps>` tag. 
+
+```
+<comps>
+	<li Class="AnimalBehaviours.CompProperties_NoTamingDecay">
+		
+	</li>
+</comps>
+```
