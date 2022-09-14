@@ -1,6 +1,7 @@
 ### Others
 - `FactionSettlement` can no longer be used as a defModExtension. Replaced by `CustomGenOption`.
 - Now fully work with VE mountableOnWall
+- Layouts can now be tested right after export (without reloading the game) with the "Quickspawn temp structure" debug option.
 
 ### CustomGenOption
 - `useStructureLayout` no longer needed and removed.
