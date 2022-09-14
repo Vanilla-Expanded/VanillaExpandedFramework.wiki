@@ -1,4 +1,6 @@
+### Others
 - `FactionSettlement` can no longer be used as a defModExtension. Replaced by `CustomGenOption`.
+- Now fully work with VE mountableOnWall
 
 ### CustomGenOption
 - `useStructureLayout` no longer needed and removed.
