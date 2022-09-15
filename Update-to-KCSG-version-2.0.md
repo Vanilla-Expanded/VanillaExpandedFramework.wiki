@@ -6,8 +6,13 @@
 - `ruinSymbolResolvers` renamed to `symbolResolvers`.
 
 ### FallingStructure
-- `weightedStruct` tag renamed to `structures`
-- structure inside `structures` can no longer have parentheses
+- `weightedStruct` tag renamed to `structures`. It's filled with li:
+```xml
+<li>
+  <layout>Def</layout>
+  <commonality>1.5</commonality>
+</li>
+```
 
 ### GenStep_CustomStructureGen
 - `shouldRuin` no longer required and removed.
