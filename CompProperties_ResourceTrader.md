@@ -6,7 +6,7 @@ Below, an example of the comp, the building need to tick if you use the ambient 
 ```xml
 <li Class="PipeSystem.CompProperties_ResourceTrader">
   <pipeNet>VCHE_ChemfuelNet</pipeNet>
-  <!-- Amount used per tick, it it's negative, it's producing -->
+  <!-- Amount used per net tick (100 game ticks), it it's negative, it's producing -->
   <consumptionPerTick>-1</consumptionPerTick>
   <!-- Ambient sound -->
   <soundAmbientReceivingResource>SoundDef</soundAmbientReceivingResource>
