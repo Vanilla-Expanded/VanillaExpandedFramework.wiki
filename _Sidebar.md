@@ -38,9 +38,10 @@
 * [Resource storage](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_ResourceStorage)
 * [Resource processor](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_ResourceProcessor)
 * [Resource to thing](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_ConvertResourceToThing)
+* [Resource to power](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Resource-to-power)
 * [Thing to resource](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_ConvertThingToResource)
-* [Refill building with pipes](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_RefillWithPipes)
 * [Resource trader](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_ResourceTrader)
+* [Refill building with pipes](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_RefillWithPipes)
 * [Pipe valve](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/PipeValve)
 
 # Custom Structure Generation
