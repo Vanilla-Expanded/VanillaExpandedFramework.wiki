@@ -35,13 +35,13 @@
 # PipeSystem
 * [PipeSystem basics](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/PipeSystem-basics)
 * [Resource](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_Resource)
-* [ResourceStorage](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_ResourceStorage)
-* [ResourceProcessor](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_ResourceProcessor)
-* [ConvertResourceToThing](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_ConvertResourceToThing)
-* [ConvertThingToResource](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_ConvertThingToResource)
-* [CompProperties_RefillWithPipes](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_RefillWithPipes)
-* [ResourceTrader](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_ResourceTrader)
-* [PipeValve](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/PipeValve)
+* [Resource storage](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_ResourceStorage)
+* [Resource processor](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_ResourceProcessor)
+* [Resource to thing](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_ConvertResourceToThing)
+* [Thing to resource](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_ConvertThingToResource)
+* [Refill building with pipes](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_RefillWithPipes)
+* [Resource trader](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_ResourceTrader)
+* [Pipe valve](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/PipeValve)
 
 # Custom Structure Generation
 * [Exporting buildings](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Exporting-buildings)
