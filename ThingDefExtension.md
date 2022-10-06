@@ -47,7 +47,6 @@ Notes:
 <modExtensions>
 	<li Class="VFECore.ThingDefExtension">
 		<weaponCarryDrawOffsets>
-			<onlyAttacking>false</onlyAttacking>
 			<north>
 				<drawOffset>(0.25, 0, 0.25)</drawOffset>
 			</north>
