@@ -5,7 +5,7 @@ public class ThingDefExtension : DefModExtension
 {
 	// For weapons
 	public bool usableWithShields = false;
-	public DraftedDrawOffsets draftedDrawOffsets = null;
+	public WeaponCarryDrawOffsets weaponCarryDrawOffsets = null;
 
 	// For shields and apparel
 	public List<PawnKindDef> useFactionColourForPawnKinds;
@@ -48,22 +48,22 @@ Notes:
 ```xml
 <modExtensions>
 	<li Class="VFECore.ThingDefExtension">
-		<draftedDrawOffsets>
+		<weaponCarryDrawOffsets>
 			<north>
-				<posOffset>(0.25, 0, 0.25)</posOffset>
+				<drawOffset>(0.25, 0, 0.25)</drawOffset>
 			</north>
 			<east>
-				<posOffset>(0.3, 0, 0.20)</posOffset>
-				<angOffset>21</angOffset>
+				<drawOffset>(0.3, 0, 0.20)</drawOffset>
+				<angleOffset>21</angleOffset>
 			</east>
 			<south>
-				<posOffset>(-0.25, 0, 0.25)</posOffset>
+				<drawOffset>(-0.25, 0, 0.25)</drawOffset>
 			</south>
 			<west>
-				<posOffset>(-0.3, 0, 0.20)</posOffset>
-				<angOffset>339</angOffset>
+				<drawOffset>(-0.3, 0, 0.20)</drawOffset>
+				<angleOffset>339</angleOffset>
 			</west>
-		</draftedDrawOffsets>
+		</weaponCarryDrawOffsets>
 	</li>
 </modExtensions>
 ```
