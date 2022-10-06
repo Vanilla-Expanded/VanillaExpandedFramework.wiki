@@ -7,15 +7,15 @@ The Vanilla Expanded Framework is a code library that adds some shared behaviour
 Right now, the Vanilla Expanded Framework has all these sub-libraries, which will be explained in detail in this Wiki:
 
 - VFE Core: defines code shared by the Vanilla Factions Expanded series of mods
-- [Item Processor](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Item-Processor-Basics): defines code for buildings that take 1 to 3 items as input and produce an output
-- [Multi Verb Combat Framework](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Multi-Verb-Combat-Framework) - MVCF: allows use of attack verbs on races, hediffs, equipment and more
-- [Animal Behaviours](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Behaviours-Basics): defines code to add new behaviours to animals
-- [Apparel](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Apparel): defines code handling apparel
-- [Cuisine](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Cuisine-Basics): defines code for cooking, brewing, plants and fishing mods
-- [Furniture](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Furniture-Basics): defines code shared by the Vanilla Furniture Expanded series of mods
-- [Plants](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Plants): defines code shared by the Vanilla Plants Expanded series of mods
-- [Custom Structure Generation](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Exporting-buildings) - KCSG: defines code used to generate custom structures. Can be used to generate quest sites, faction bases, biomes specific structures and world objects.
-- [PipeSystem](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/PipeSystem-basics): defines code used to create custom pipes net
+- [Item Processor](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Item-Processor-Basics): defines code for buildings that take 1 to 3 items as input and produce an output
+- [Multi Verb Combat Framework](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Multi-Verb-Combat-Framework) - MVCF: allows use of attack verbs on races, hediffs, equipment and more
+- [Animal Behaviours](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Animal-Behaviours-Basics): defines code to add new behaviours to animals
+- [Apparel](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Apparel): defines code handling apparel
+- [Cuisine](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Cuisine-Basics): defines code for cooking, brewing, plants and fishing mods
+- [Furniture](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Furniture-Basics): defines code shared by the Vanilla Furniture Expanded series of mods
+- [Plants](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Plants): defines code shared by the Vanilla Plants Expanded series of mods
+- [Custom Structure Generation](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Exporting-buildings) - KCSG: defines code used to generate custom structures. Can be used to generate quest sites, faction bases, biomes specific structures and world objects.
+- [PipeSystem](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/PipeSystem-basics): defines code used to create custom pipes net
 
 # How do I use the framework itself?
 
@@ -27,7 +27,7 @@ First of all, you'll need to add the framework as a dependency. You do this by a
     <packageId>OskarPotocki.VanillaFactionsExpanded.Core</packageId>
     <displayName>Vanilla Expanded Framework</displayName>
     <steamWorkshopUrl>https://steamcommunity.com/workshop/filedetails/?id=2023507013</steamWorkshopUrl>
-    <downloadUrl>https://github.com/AndroidQuazar/VanillaExpandedFramework</downloadUrl>
+    <downloadUrl>https://github.com/Vanilla-Expanded/VanillaExpandedFramework</downloadUrl>
   </li>
 </modDependencies>
 ```
