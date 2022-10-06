@@ -43,12 +43,11 @@ For long polearm weapons (e.g. spears, glaives, pikes, halberds), you can custom
 Notes:
 - All orientations (north/south/east/west), position and angular offsets are optional, and default to 0,0,0 and 0 degrees respectively
 - The offsets apply cumulatively over the base game's existing `equippedAngleOffset` parameter
-- The offsets only apply when the pawn is drafted but not actively attacking a target
-
 ```xml
 <modExtensions>
 	<li Class="VFECore.ThingDefExtension">
 		<weaponCarryDrawOffsets>
+			<onlyAttacking>false</onlyAttacking>
 			<north>
 				<drawOffset>(0.25, 0, 0.25)</drawOffset>
 			</north>
