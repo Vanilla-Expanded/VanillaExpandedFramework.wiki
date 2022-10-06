@@ -65,9 +65,6 @@ Notes:
 	</li>
 </modExtensions>
 ```
-![mousekin_pike_drafted_march](https://user-images.githubusercontent.com/4993380/161544731-7054fac6-5d21-40b7-8012-cd0c6ea09335.gif)
-![mousekin_pike_melee_attack](https://user-images.githubusercontent.com/4993380/161544943-911bcefc-1a4e-45f8-9cbb-ccbcca095fad.gif)
-
 # Customizing the color of a deep lump for a minable resource/item
 
 For items or resources that can be mined using Deep drills, you can customize the color and transparency of their associated underground deposits detected by the Long-range mineral scanners:
