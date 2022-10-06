@@ -45,6 +45,7 @@
 * [Pipe valve](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/PipeValve)
 
 # Custom Structure Generation
+* [Update to KCSG 2.0](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Update-to-KCSG-version-2.0)
 * [Exporting buildings](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Exporting-buildings)
 * [Customizing symbols](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Customizing-symbols)
 * [Debug helpers options](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Debug-helpers-options)
