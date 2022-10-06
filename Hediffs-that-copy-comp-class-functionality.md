@@ -15,8 +15,8 @@ It is a comp class, so you just add it in XML in the `<comps>` tag of the hediff
 ```
 # What hediff comps of this kind are implemented?
 
-* HediffCompProperties_ThoughtEffecter, a copy of [CompProperties_ThoughtEffecter](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Thought-Effecter)
-* HediffCompProperties_Electrified, a copy of [CompProperties_Electrified](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Electrified)
-* HediffCompProperties_LightSustenance, a copy of [CompProperties_LightSustenance](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Light-Sustenance)
-* HediffCompProperties_Regeneration, a copy of [CompProperties_Regeneration](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Regeneration)
-* HediffCompProperties_Floating, a copy of [CompProperties_Floating](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Floating)
+* HediffCompProperties_ThoughtEffecter, a copy of [CompProperties_ThoughtEffecter](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Thought-Effecter)
+* HediffCompProperties_Electrified, a copy of [CompProperties_Electrified](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Electrified)
+* HediffCompProperties_LightSustenance, a copy of [CompProperties_LightSustenance](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Light-Sustenance)
+* HediffCompProperties_Regeneration, a copy of [CompProperties_Regeneration](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Regeneration)
+* HediffCompProperties_Floating, a copy of [CompProperties_Floating](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Floating)

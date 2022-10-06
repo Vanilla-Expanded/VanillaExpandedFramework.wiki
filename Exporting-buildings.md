@@ -87,7 +87,7 @@ Here is the output of exporting one of the map ruin :
 ```
 
 `modRequirements` is added and filled automatically. Here the ancient fences require the Ideology DLC. If you want, you can remove the requirement, if the user don't have Ideology, the fences will simply be skipped.
-If your export contains corpses, make sure to replace the "Corpse_xxxx" with a [custom symbol](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Customizing-symbols).
+If your export contains corpses, make sure to replace the "Corpse_xxxx" with a [custom symbol](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Customizing-symbols).
 
 And symbols would look like this (examples from VFE Medieval):
 

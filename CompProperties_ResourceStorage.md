@@ -82,5 +82,5 @@ If you want the storage to explode when damaged, and the explosion size scaling 
 
 ### Advanced usage
 
-If your building have this comp. Use the `GetComp<CompResourceStorage>()` method. Then you have access to everything inherited from [CompProperties_Resource](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_Resource);
+If your building have this comp. Use the `GetComp<CompResourceStorage>()` method. Then you have access to everything inherited from [CompProperties_Resource](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompProperties_Resource);
 ```

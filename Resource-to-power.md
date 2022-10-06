@@ -2,7 +2,7 @@ Allow a building to convert resource to power.
 
 ### Basic
 
-Below, an example of the comps needed (also see [CompProperties_ResourceTrader](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_ResourceTrader)), the building need to tick if you use the ambient sound.
+Below, an example of the comps needed (also see [CompProperties_ResourceTrader](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompProperties_ResourceTrader)), the building need to tick if you use the ambient sound.
 ```xml
 <li Class="PipeSystem.CompProperties_ResourceTrader">
   <pipeNet>VCHE_ChemfuelNet</pipeNet>

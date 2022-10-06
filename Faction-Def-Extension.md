@@ -153,7 +153,7 @@ Conversely, if your faction can spawn in most biomes except for a few that they'
 
 **Example**
 
-In the [Vanilla Factions Expanded: Vikings mod](https://github.com/AndroidQuazar/Vanilla-Factions-Expanded-Vikings), the following configuration makes Viking factions prefer Ice Sheets, Sea Ice, Boreal Forests, Cold Bogs and Tundras:
+In the [Vanilla Factions Expanded: Vikings mod](https://github.com/Vanilla-Expanded/Vanilla-Factions-Expanded-Vikings), the following configuration makes Viking factions prefer Ice Sheets, Sea Ice, Boreal Forests, Cold Bogs and Tundras:
 
 ```xml
 <FactionDef ParentName="HumanFactionBase" Name="VFEV_VikingBase" Abstract="True">

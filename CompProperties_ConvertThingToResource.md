@@ -54,4 +54,4 @@ public bool CanInputNow
 public int MaxCanInput
 public Thing HeldThing
 ```
-And everything inherited from [CompProperties_Resource](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_Resource);
+And everything inherited from [CompProperties_Resource](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompProperties_Resource);

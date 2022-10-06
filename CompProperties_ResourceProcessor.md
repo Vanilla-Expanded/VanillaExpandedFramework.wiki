@@ -57,4 +57,4 @@ public Result ChoosedResult
 /// </summary>
 public float PushTo(float amount)
 ```
-And everything inherited from [CompProperties_Resource](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_Resource);
+And everything inherited from [CompProperties_Resource](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompProperties_Resource);

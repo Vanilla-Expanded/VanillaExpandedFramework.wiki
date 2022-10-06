@@ -2,7 +2,7 @@
 
 The plants module includes code shared by the Vanilla Plants Expanded series of mods:
 
-* [Plants Def Extensions](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Plants-Def-Extensions), def extensions to give certain behaviours to plants
+* [Plants Def Extensions](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Plants-Def-Extensions), def extensions to give certain behaviours to plants
 
 # How do I use this code?
 

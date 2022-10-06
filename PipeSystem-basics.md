@@ -126,12 +126,12 @@ Below is an example of a pipe definition. Every lines that have the ⚠️ symbo
 ### Other buildings
 
 Now you are ready to add all the others buildings your net might need:
-* [Resource](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_Resource)
-* [ResourceStorage](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_ResourceStorage)
-* [ResourceProcessor](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_ResourceProcessor)
-* [ResourceTrader](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_ResourceTrader)
-* [ConvertResourceToThing](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_ConvertResourceToThing)
-* [ConvertThingToResource](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/CompProperties_ConvertThingToResource)
-* [PipeValve](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/PipeValve)
+* [Resource](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompProperties_Resource)
+* [ResourceStorage](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompProperties_ResourceStorage)
+* [ResourceProcessor](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompProperties_ResourceProcessor)
+* [ResourceTrader](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompProperties_ResourceTrader)
+* [ConvertResourceToThing](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompProperties_ConvertResourceToThing)
+* [ConvertThingToResource](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompProperties_ConvertThingToResource)
+* [PipeValve](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/PipeValve)
 
-Put your request here: https://github.com/AndroidQuazar/VanillaExpandedFramework/issues/39
+Put your request here: https://github.com/Vanilla-Expanded/VanillaExpandedFramework/issues/39

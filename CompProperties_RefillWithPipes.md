@@ -1,4 +1,4 @@
-You can add this comp to any other building that has CompRefuelable or that is an [ItemProcessor](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Item-Processor-Basics). It allows it to connect to nets, and fill up using the net resources.
+You can add this comp to any other building that has CompRefuelable or that is an [ItemProcessor](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Item-Processor-Basics). It allows it to connect to nets, and fill up using the net resources.
 
 ```xml
 <li Class="PipeSystem.CompProperties_RefillWithPipes">

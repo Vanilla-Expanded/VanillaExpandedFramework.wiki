@@ -31,7 +31,7 @@ Another thing MVCF allows is a weapon that has more than one ranged attacks. To 
 To have a pawn's race give them a ranged attack, simple add a `verbs` field to the pawn's race's `ThingDef`. If you are adding these to an animal, you need to enable the `RangedAnimals` and `IntegratedToggle` features.
 
 # AdditionalVerbProps
-Want to customize your verbs even more? You need to provide `AdditionalVerbProps`. How you do this depends on how you provided the verbs. All the `verbProps` fields here are lists of the class [`AdditionalVerbProps`](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/AdditionalVerbProps).
+Want to customize your verbs even more? You need to provide `AdditionalVerbProps`. How you do this depends on how you provided the verbs. All the `verbProps` fields here are lists of the class [`AdditionalVerbProps`](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/AdditionalVerbProps).
 
 ## Apparel
 Simply add a `verbProps` field to your `VerbGiver` comp.

@@ -1,4 +1,4 @@
-CompDraftable makes an animal draftable, it's that simple. They can be forced to move and attack. They can also be added to the [CompDraftable](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Doesnt-flee) list via a boolean
+CompDraftable makes an animal draftable, it's that simple. They can be forced to move and attack. They can also be added to the [CompDraftable](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Doesnt-flee) list via a boolean
 
         //This comp class adds and removes animal to a static class, used to make draftable animals     
 

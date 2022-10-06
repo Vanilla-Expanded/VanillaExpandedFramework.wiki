@@ -1,4 +1,4 @@
-Now that you have exported your own structure(s) (see [Exporting buildings](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Exporting-buildings) if you didn't), you can use them to create custom settlement for factions.
+Now that you have exported your own structure(s) (see [Exporting buildings](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Exporting-buildings) if you didn't), you can use them to create custom settlement for factions.
 
 ## Create the `KCSG.CustomGenOption` modExtension
 

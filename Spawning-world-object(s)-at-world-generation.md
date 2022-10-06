@@ -1,6 +1,6 @@
 KCSG also allow to easily spawn WorldObjects (similar to quest sites, but not disappearing until visited/raider and that won't respawn). It can be useful for story based sites. In the example below, we will describe the creation of a world site containing a ruined spaceship.
 
-First, we export the created spaceship ([Exporting buildings](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Exporting-buildings)):
+First, we export the created spaceship ([Exporting buildings](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Exporting-buildings)):
 ```xml
   <KCSG.StructureLayoutDef>
     <defName>Wiki_AncientShip</defName>

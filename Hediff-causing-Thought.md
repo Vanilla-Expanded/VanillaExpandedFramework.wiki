@@ -16,4 +16,4 @@ There are a couple companion classes:
 
 - First of all, Thought_Hediff_Extension can be used to add a second (and even a third, though no examples of this, you'd have to look at the source code) hediff to the thought. [You can see an example here](https://github.com/juanosarg/VanillaCookingExpanded/blob/8703c73ad585166a79f9e1a1f54be216a914691c/1.2/Defs/ThoughtDefs/Thoughts_Memory_Eating.xml#L19)
 
-- Secondly, there is another hediff comp class, HediffCompProperties_WhileHavingThoughts, [that is explained in its own page](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Hediff-while-having-Thought)
+- Secondly, there is another hediff comp class, HediffCompProperties_WhileHavingThoughts, [that is explained in its own page](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Hediff-while-having-Thought)

@@ -1,4 +1,4 @@
-CompDiseaseEventImmunity is a comp class that allows an animal to not be affected by the animal disease event. If they get animal flu or animal plague through a different means, this will NOT heal them, though, for that use [CompDiseaseImmunity](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Disease-Immunity)
+CompDiseaseEventImmunity is a comp class that allows an animal to not be affected by the animal disease event. If they get animal flu or animal plague through a different means, this will NOT heal them, though, for that use [CompDiseaseImmunity](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Disease-Immunity)
 
 # How do I use this code?
 
