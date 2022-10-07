@@ -36,7 +36,7 @@ Add the `VFECore.ThingDefExtension` Def Extension to the `ThingDef` you want to 
 </modExtensions>
 ```
 
-# Specifying draw offsets for equipped weapons
+# Specifying draw offsets and angles for equipped weapons
 Notes:
 - All orientations (north/south/east/west), position and angular offsets are optional, and default to 0,0,0 and 0 degrees respectively
 - The offsets apply cumulatively over the base game's existing `equippedAngleOffset` parameter
