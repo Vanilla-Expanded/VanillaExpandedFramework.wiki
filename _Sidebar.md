@@ -13,7 +13,6 @@
 * [CompApparelHediffs](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompApparelHediffs)
 * [CompShieldBubble](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompShieldBubble)
 * [CompHediffGiver](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompHediffGiver)
-* [CompLeavesSpawner & CompAutumnLeavesSpawner](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompLeavesSpawner-&-CompAutumnLeavesSpawner)
 * [CompProperties_HomingProjectile](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Homing-Projectile)
 
 # General DefModExtensions
