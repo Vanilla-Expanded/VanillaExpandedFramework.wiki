@@ -66,6 +66,7 @@ For oversized weapons such as the Warcasket lasers and wardrone mini-blasters fr
 	</li>
 </modExtensions>
 ```
+![Vanilla Factions Expanded - Pirate Warcasket armed with an oversized laser weapon from Vanilla Weapons Expanded - Laser (regular pawn with Charge Rifle for scale)](https://user-images.githubusercontent.com/4993380/197375956-4bf5cc16-be52-4dbc-b05e-6314cdd64c9d.png)
 
 ## Offsetting weapons only when drafted but not attacking
 
