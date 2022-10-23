@@ -46,21 +46,21 @@ Add the `VFECore.ThingDefExtension` Def Extension to the `ThingDef` you want to 
 
 For oversized weapons such as the Warcasket lasers and wardrone mini-blasters from Vanilla Factions Expanded - Pirates, you can use `weaponCarryDrawOffsets` to specify draw offsets and angles. These apply at all times, whenever the pawn is drafted, carrying weapons openly, watching for targets or actively aiming/attacking a target.
 ```xml
-<!-- Example: VFEPGun_MiniBlaster from Vanilla Factions Expanded - Pirates -->
+<!-- Example: VFEP_WarcasketGun_LaserBlaster from Vanilla Factions Expanded - Pirates -->
 <modExtensions>
 	<li Class="VFECore.ThingDefExtension">
 		<weaponCarryDrawOffsets>
 			<north>
-				<angleOffset>180</angleOffset>
+				<drawOffset>(0,0,-0.18)</drawOffset>
 			</north>
 			<east>
-				<drawOffset>(-0.17, 0, 0.2)</drawOffset>
+				<drawOffset>(0,0,-0.18)</drawOffset>
 			</east>
 			<south>
-				<drawOffset>(0, 0, 0.2)</drawOffset>
+				<drawOffset>(0,0,-0.18)</drawOffset>
 			</south>
 			<west>
-				<drawOffset>(0.17, 0, 0.2)</drawOffset>
+				<drawOffset>(0,0,-0.18)</drawOffset>
 			</west>
 		</weaponCarryDrawOffsets>
 	</li>
