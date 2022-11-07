@@ -10,6 +10,7 @@ Right now, the Vanilla Expanded Framework has all these sub-libraries, which wil
 - [Item Processor](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Item-Processor-Basics): defines code for buildings that take 1 to 3 items as input and produce an output
 - [Multi Verb Combat Framework](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Multi-Verb-Combat-Framework) - MVCF: allows use of attack verbs on races, hediffs, equipment and more
 - [Animal Behaviours](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Animal-Behaviours-Basics): defines code to add new behaviours to animals
+- [Genes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Genes): defines code to add new behaviours to the genetics system added by the Biotech DLC
 - [Apparel](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Apparel): defines code handling apparel
 - [Cuisine](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Cuisine-Basics): defines code for cooking, brewing, plants and fishing mods
 - [Furniture](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Furniture-Basics): defines code shared by the Vanilla Furniture Expanded series of mods
