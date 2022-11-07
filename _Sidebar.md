@@ -134,6 +134,12 @@
 * [Animal Behaviours Extra Defs](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Animal-Behaviours-Extra-Defs)
 * [Animal Behaviours Misc](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Animal-Behaviours-Misc)
 
+# Genes
+* [Gene Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Gene-Extension)
+* [Gene Classes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Gene-Classes)
+* [Gene HediffComps](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Gene-HediffComps)
+* [Gene Conditional Stat Affecters](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Gene-Conditional-Stat-Affecters)
+
 # Apparel
 * [Apparel Comp Classes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Apparel)
   * [Camouflage](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Camouflage)
