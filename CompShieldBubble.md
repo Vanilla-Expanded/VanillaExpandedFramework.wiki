@@ -3,7 +3,7 @@ CompProperties_ShieldBubble allow you to add a shield bubble to any apparel/pawn
 For an apparel:
 - Add `<tickerType>Normal</tickerType>` to it's def
 
-For a pawn:
+Comp properties:
 
 
 ```xml
