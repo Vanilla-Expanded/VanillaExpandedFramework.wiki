@@ -1,7 +1,6 @@
 CompProperties_ShieldBubble allow you to add a shield bubble to any apparel/pawn. They are multiples options you can tweak. Below is an example (this need to be added to the comps list of your apparel/pawn).
 
 For an apparel:
-- Add `<thingClass>VFECore.Apparel_ShieldBubble</thingClass>` to it's def
 - Add `<tickerType>Normal</tickerType>` to it's def
 
 For a pawn:
