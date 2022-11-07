@@ -1,7 +1,7 @@
 GeneExtension is the main way to add custom behaviours to genes. You can use any number of customizations simply by setting XML fields on the extension:
 
 * **Gene Backgrounds**: backgroundPathEndogenes and backgroundPathXenogenes change the background image of a gene. They are a string with the image path you want.
-* **Hediffs**: when added to a gene, these two fields will add a hediff to the pawn. hediffsToBodyParts adds the hediffs to a specific body part, using a custom structure called [HediffToBodyparts]((https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/HediffToBodyparts)). hediffToWholeBody just adds the hediff to the whole body.
+* **Hediffs**: when added to a gene, these two fields will add a hediff to the pawn. hediffsToBodyParts adds the hediffs to a specific body part, using a custom structure called [HediffToBodyparts](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/HediffToBodyparts). hediffToWholeBody just adds the hediff to the whole body.
 * **Fur colours and masks**: useSkinColorForFur makes a fur adding gene use the skin colour to tint the fur, instead of the usual hair colour. dontColourFur makes the fur appear untinted. useMaskForFur changes shader to be CutoutComplex rather than skin shader, which allows you to use masks.
 * **Gene goodies**: thingSetMaker allows you to set a starting set of things (items or pawns) that pawns with this gene will start play with. These things will drop pod along with the pawns when the game is started.
 * **Fixed gender**: genes with these flags will force gender to be either male or female.
