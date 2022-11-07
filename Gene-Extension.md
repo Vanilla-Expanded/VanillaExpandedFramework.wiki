@@ -1,0 +1,64 @@
+GeneExtension is the main way to add custom behaviours to genes. You can use any number of customizations simply by setting XML fields on the extension:
+
+* **Gene Backgrounds**: backgroundPathEndogenes and backgroundPathXenogenes change the background image of a gene. They are a string with the image path you want.
+* **Hediffs**: when added to a gene, these two fields will add a hediff to the pawn. hediffsToBodyParts adds the hediffs to a specific body part, using a custom structure called [HediffToBodyparts]((https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/HediffToBodyparts)). hediffToWholeBody just adds the hediff to the whole body.
+* **Fur colours and masks**: useSkinColorForFur makes a fur adding gene use the skin colour to tint the fur, instead of the usual hair colour. dontColourFur makes the fur appear untinted. useMaskForFur changes shader to be CutoutComplex rather than skin shader, which allows you to use masks.
+* **Gene goodies**: thingSetMaker allows you to set a starting set of things (items or pawns) that pawns with this gene will start play with. These things will drop pod along with the pawns when the game is started.
+* **Fixed gender**: genes with these flags will force gender to be either male or female.
+* **Custom bloodr**: with these four fields you can customize blood ThingDef that is dropped when the pawn bleeds, blood icon that appears in the health screen, blood effecter that shows up when the pawns is damaged, and blood wounds specified in a FleshTypeDef.
+
+```
+    public class GeneExtension : DefModExtension
+    {
+
+        //Custom gene backgrounds
+        public string backgroundPathEndogenes;
+        public string backgroundPathXenogenes;
+
+        //Applies hediffs to existing body parts when the gene is acquired
+        public List<HediffToBodyparts> hediffsToBodyParts;
+        //Applies a hediff to the whole body when the gene is acquired
+        public HediffDef hediffToWholeBody;
+
+        //Makes "fur" associated with this gene use the body's colour, instead of the hair
+        public bool useSkinColorForFur = false;
+        //Keeps "fur" untinted
+        public bool dontColourFur = false;
+        //Switches "fur" shader to be CutoutComplex rather than skin shader.
+        public bool useMaskForFur = false;
+
+        //Reference to a thingsetmaker that makes pawns with this gene start play with some things (only on game start)
+        public ThingSetMakerDef thingSetMaker = null;
+
+        //Gender bender
+        public bool forceMale = false;
+        public bool forceFemale = false;
+
+        //Custom blood thingDef, custom blood icon, custom flood splash effecter, custom wounds from a fleshtype
+        public ThingDef customBloodThingDef = null;
+        public string customBloodIcon = "";
+        public EffecterDef customBloodEffect = null;
+        public FleshTypeDef customWoundsFromFleshtype = null;
+    }
+```
+# How do I use this code?
+
+Def Extensions are added to the GeneDef of the gene you want to add them to.
+
+If you aren't sure if the GeneDef ALREADY has an extension (for example, if you think another mod will add their own), always use XPATH (xml patching) to add an extension, as there is already a PatchOperationAddModExtension to ensure they don't collide.
+
+As an example of the GeneExtension, this would make a pawn start with the GreenPower hediff, always be male, bleed green blood and start with a set of things defined in a GreenThings ThingSetMaker (both the defs for each thing and the graphics should be there too, of course):
+
+```
+<modExtensions>
+	<li Class="VanillaGenesExpanded.GeneExtension">		
+                <hediffToWholeBody>GreenPower</hediffToWholeBody>	
+                <forceMale>true</forceMale>
+                <thingSetMaker>GreenThings</thingSetMaker>  
+		<customBloodThingDef>Filth_GreenBlood</customBloodThingDef>
+		<customBloodIcon>UI/Icons/Medical/GreenBlood_BleedingIcon</customBloodIcon>
+		<customBloodEffect>Damage_HitGreenFlesh</customBloodEffect>
+		<customWoundsFromFleshtype>GreenWoundsFlesh</customWoundsFromFleshtype>
+	</li>
+</modExtensions>
+```
