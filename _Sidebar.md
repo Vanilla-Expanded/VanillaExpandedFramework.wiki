@@ -135,6 +135,7 @@
 * [Animal Behaviours Misc](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Animal-Behaviours-Misc)
 
 # Genes
+* [Gene Basics](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Genes)
 * [Gene Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Gene-Extension)
 * [Gene Classes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Gene-Classes)
 * [Gene HediffComps](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Gene-HediffComps)
