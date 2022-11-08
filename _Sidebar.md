@@ -17,7 +17,6 @@
 
 # General DefModExtensions
 * [ThoughtExtensions](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/ThoughtExtensions)
-* [ExcludeFromQuestsExtension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/ExcludeFromQuestsExtension)
 * [WeatherLetterExtensions](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/WeatherLetterExtensions)
 * [WeatherOverlayExtension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Weather-overlays)
 * [WeatherEffectsExtension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/WeatherEffectsExtension)
@@ -162,3 +161,5 @@
 * [Plants Basics](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Plants)
 * [Plants Def Extensions](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Plants-Def-Extensions)
 
+# Deprecated
+* [ExcludeFromQuestsExtension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/ExcludeFromQuestsExtension)
