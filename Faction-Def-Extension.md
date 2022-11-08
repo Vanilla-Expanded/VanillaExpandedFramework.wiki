@@ -13,6 +13,13 @@ public class FactionDefExtension : DefModExtension
 
   public List<BiomeDef> allowedBiomes = new List<BiomeDef>();
   public List<BiomeDef> disallowedBiomes = new List<BiomeDef>();
+  public List<Hilliness> requiredHillLevels;
+  public bool spawnOnCoastalTilesOnly;
+  public bool neverConnectToRoads;
+  public float minDistanceToOtherSettlements;
+  public bool shouldHaveLeader = true;
+  public bool excludeFromCommConsole;
+  public bool excludeFromQuests;
 
   public List<RaidStrategyDef> allowedStrategies = new List<RaidStrategyDef>();
 }
