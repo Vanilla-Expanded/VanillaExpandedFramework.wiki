@@ -6,6 +6,8 @@ GeneExtension is the main way to add custom behaviours to genes. You can use any
 * **Gene goodies**: thingSetMaker allows you to set a starting set of things (items or pawns) that pawns with this gene will start play with. These things will drop pod along with the pawns when the game is started.
 * **Fixed gender**: genes with these flags will force gender to be either male or female.
 * **Custom blood**: with these four fields you can customize blood ThingDef that is dropped when the pawn bleeds, blood icon that appears in the health screen, blood effecter that shows up when the pawns is damaged, and blood wounds specified in a FleshTypeDef. 
+* **Disease progression factor**: with this field, you can make genes that make disease progress (tick) faster or slower. This only affects diseases when they are have not been immunized against yet.
+* **Caravan Carrying factor**: with this field, you can pawns carry less or more during caravaning.
 
 ```
     public class GeneExtension : DefModExtension
@@ -39,6 +41,12 @@ GeneExtension is the main way to add custom behaviours to genes. You can use any
         public string customBloodIcon = "";
         public EffecterDef customBloodEffect = null;
         public FleshTypeDef customWoundsFromFleshtype = null;
+
+        //Disease progression factor. Diseases will advance (when not immunized) by this factor
+        public float diseaseProgressionFactor = 1f;
+
+        //Caravan carrying factor. Pawns will have their caravan carrying capacity multiplied by this factor
+        public float caravanCarryingFactor = 1f;
     }
 ```
 # How do I use this code?
