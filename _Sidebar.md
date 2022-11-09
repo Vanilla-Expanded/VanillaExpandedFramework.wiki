@@ -136,7 +136,6 @@
 # Genes
 * [Gene Basics](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Genes)
 * [Gene Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Gene-Extension)
-* [Gene Classes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Gene-Classes)
 * [Gene HediffComps](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Gene-HediffComps)
 * [Gene Conditional Stat Affecters](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Gene-Conditional-Stat-Affecters)
 
