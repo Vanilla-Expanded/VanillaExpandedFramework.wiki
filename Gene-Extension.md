@@ -4,10 +4,14 @@ GeneExtension is the main way to add custom behaviours to genes. You can use any
 * **Hediffs**: when added to a gene, these two fields will add a hediff to the pawn. hediffsToBodyParts adds the hediffs to a specific body part, using a custom structure called [HediffToBodyparts](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/HediffToBodyparts). hediffToWholeBody just adds the hediff to the whole body. 
 * **Fur colours and masks**: useSkinColorForFur makes a fur adding gene use the skin colour to tint the fur, instead of the usual hair colour. dontColourFur makes the fur appear untinted. useMaskForFur changes shader to be CutoutComplex rather than skin shader, which allows you to use masks.
 * **Gene goodies**: thingSetMaker allows you to set a starting set of things (items or pawns) that pawns with this gene will start play with. These things will drop pod along with the pawns when the game is started.
-* **Fixed gender**: genes with these flags will force gender to be either male or female.
+* **Fixed sex**: genes with these flags will force sex to be either male or female.
 * **Custom blood**: with these four fields you can customize blood ThingDef that is dropped when the pawn bleeds, blood icon that appears in the health screen, blood effecter that shows up when the pawns is damaged, and blood wounds specified in a FleshTypeDef. 
+* **Custom vomit**: with these two fields you can customize vomit ThingDef that is dropped when the pawn vomits as well as the vomit effecter.
 * **Disease progression factor**: with this field, you can make genes that make disease progress (tick) faster or slower. This only affects diseases when they are have not been immunized against yet.
 * **Caravan Carrying factor**: with this field, you can pawns carry less or more during caravaning.
+* **Hide gene**: a field that hides the gene from appearing on the xenotype creator, useful to make special functionality genes that you don't want the player to be able to select.
+* **Skills**: two fields to make a gene cause no skill loss for a given skill, and make a gene increases recreation when a skill gains XP.
+* **Body and head scale factors**: two vector fields that scale the pawn graphically.
 
 ```
     public class GeneExtension : DefModExtension
@@ -47,6 +51,18 @@ GeneExtension is the main way to add custom behaviours to genes. You can use any
 
         //Caravan carrying factor. Pawns will have their caravan carrying capacity multiplied by this factor
         public float caravanCarryingFactor = 1f;
+
+        //Hide gene from appearing on the xenotype creation screen. Useful for special genes that only appear as rewards during gameplay.
+        public bool hideGene = false;
+
+        //Makes this gene cause no skill loss for a given skill.
+        public SkillDef noSkillLoss = null;
+        //Makes this gene give the pawn recreation when gaining XP on a given skill.
+        public SkillDef skillRecreation = null;
+
+        //Makes genes scale body and head
+        public Vector2 bodyScaleFactor = new Vector2(1f, 1f);
+        public Vector2 headScaleFactor = new Vector2(1f, 1f);
     }
 ```
 # How do I use this code?
