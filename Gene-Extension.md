@@ -14,7 +14,7 @@ GeneExtension is the main way to add custom behaviours to genes. You can use any
 * **Body and head scale factors**: two vector fields that scale the pawn graphically.
 * **Offsets**: Offset the gene graphic data depending on specific conditions like bodytype.
 
-```
+```cs
     public class GeneExtension : DefModExtension
     {
 
@@ -79,7 +79,7 @@ If you aren't sure if the GeneDef ALREADY has an extension (for example, if you 
 As an example of the GeneExtension, this would make a pawn always be male, bleed green blood and start with a set of things defined in a GreenThings ThingSetMaker (both the defs for each thing and the graphics should be there too, of course).
 It will also move the gene graphic of the addon by (0.01, 0.2, -0.7) if the pawn is Thin.
 
-```
+```xml
 <modExtensions>
 	<li Class="VanillaGenesExpanded.GeneExtension">		
                
