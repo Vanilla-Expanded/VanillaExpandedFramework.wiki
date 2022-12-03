@@ -66,6 +66,8 @@ GeneExtension is the main way to add custom behaviours to genes. You can use any
         //Makes genes scale body and head
         public Vector2 bodyScaleFactor = new Vector2(1f, 1f);
         public Vector2 headScaleFactor = new Vector2(1f, 1f);
+
+        public GeneOffsets offsets = new();
     }
 ```
 # How do I use this code?
@@ -74,7 +76,8 @@ Def Extensions are added to the GeneDef of the gene you want to add them to.
 
 If you aren't sure if the GeneDef ALREADY has an extension (for example, if you think another mod will add their own), always use XPATH (xml patching) to add an extension, as there is already a PatchOperationAddModExtension to ensure they don't collide.
 
-As an example of the GeneExtension, this would make a pawn always be male, bleed green blood and start with a set of things defined in a GreenThings ThingSetMaker (both the defs for each thing and the graphics should be there too, of course):
+As an example of the GeneExtension, this would make a pawn always be male, bleed green blood and start with a set of things defined in a GreenThings ThingSetMaker (both the defs for each thing and the graphics should be there too, of course).
+It will also move the gene graphic of the addon by (0.01, 0.2, -0.7) if the pawn is Thin.
 
 ```
 <modExtensions>
@@ -86,6 +89,14 @@ As an example of the GeneExtension, this would make a pawn always be male, bleed
 		<customBloodIcon>UI/Icons/Medical/GreenBlood_BleedingIcon</customBloodIcon>
 		<customBloodEffect>Damage_HitGreenFlesh</customBloodEffect>
 		<customWoundsFromFleshtype>GreenWoundsFlesh</customWoundsFromFleshtype>
+
+		<offsets>
+		 <north>
+		  <bodyTypes>
+		   <Thin>(0.01, 0.2, -0.7)</Thin>
+		  </bodyTypes>
+		 </north>
+		</offsets>
 	</li>
 </modExtensions>
 ```
