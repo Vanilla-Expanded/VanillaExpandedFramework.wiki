@@ -27,6 +27,12 @@ For an example of how to use all this, you can take a look at our [Vanilla Cooki
         //a "bring ingredients" order. The machine also won't "forget" the set ingredient.
         public bool isSemiAutomaticMachine = false;
 
+        //Can this building only be loaded/unloaded from its interaction spot?
+        //Separate fields for loading/unloading offers flexibility
+        //(e.g. a giant funnel-like building that can be loaded from any nearby cell, but only unloaded from a specific cell)
+        public bool mustLoadFromInteractionSpot = false;
+        public bool mustUnloadFromInteractionSpot = false;
+
         //Can this building automatically drop products on its interaction spot?
         public bool isAutoDropper = false;
 
