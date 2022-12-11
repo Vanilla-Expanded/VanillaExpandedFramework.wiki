@@ -61,6 +61,7 @@
 * [More Details](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/More-Details)
 * [New Verbs](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/New-Verbs)
 * [Examples](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Examples)
+* [Testing](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/MVCF:-Testing)
 
 # Animal Behaviours
 * [Animal Behaviours Basics](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Animal-Behaviours-Basics)
