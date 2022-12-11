@@ -59,6 +59,7 @@
 * [Multi Verb Combat Framework](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Multi-Verb-Combat-Framework)
 * [AdditionalVerbProps](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/AdditionalVerbProps)
 * [More Details](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/More-Details)
+* [Verb Comps](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Verb-Comps)
 * [New Verbs](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/New-Verbs)
 * [Examples](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Examples)
 * [Testing](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/MVCF:-Testing)
