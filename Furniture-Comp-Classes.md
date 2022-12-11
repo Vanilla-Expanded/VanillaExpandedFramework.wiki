@@ -2,7 +2,7 @@ The Furniture module of the framework has two comp classes that can be added to 
 
 - CompProperties_SelectBuildingBehind: Adds a command button (called gizmos in the code) to the Building that allows the player to deselect it and select another building that is in the same tile. This is also done in the game by clicking in the same spot several times, so this class is mostly cosmetic. You can set via XML the button's graphic, text and description. For example, we use it with Vanilla Furniture Expanded - Art's holograms, where a button appears on hologram to select the underneath hologram base. [You can check an example here](https://github.com/juanosarg/VanillaFurnitureExpanded-Art/blob/0b22717329c2f261945d7568613970c68f28140b/1.2/Defs/ThingDefs_Buildings/Buildings_Holograms.xml#L133)
 
-- [CompProperties_RandomBuildingGraphic](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/RandomBuildingGraphic): Complex enough to deserve its own page. Allows random building graphics. 
+- [CompProperties_RandomBuildingGraphic](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Random-Building-Graphic): Complex enough to deserve its own page. Allows random building graphics. 
 
 - CompProperties_RockSpawner: This is just code for an auto-drill. It selects rocks from the biome it is in.
 
