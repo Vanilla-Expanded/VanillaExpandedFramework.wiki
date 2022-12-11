@@ -71,11 +71,78 @@ Here is an example of a hediff that adds an independently firing and rendered mi
           <label>minigun</label>
           <draw>true</draw>
           <canBeToggled>true</canBeToggled>
-          <graphic>
-            <texPath>Things/Item/Equipment/WeaponRanged/Minigun</texPath>
-            <graphicClass>Graphic_Single</graphicClass>
-          </graphic>
-          <canFireIndependently>true</canFireIndependently>
+          <comps>
+            <li Class="MVCF.Comps.VerbCompProperties_Turret">
+              <compClass>MVCF.Comps.VerbComp_Turret</compClass>
+              <graphic>
+                <texPath>Things/Item/Equipment/WeaponRanged/Minigun</texPath>
+                <graphicClass>Graphic_Single</graphicClass>
+              </graphic>
+            </li>
+          </comps>
+        </li>
+      </verbProps>
+    </li>
+  </comps>
+</HediffDef>
+```
+
+# Hediff Verb and Cooldown and Reloading
+```xml
+<HediffDef ParentName="ImplantHediffBase">
+  <defName>FF_SwarmWristImplant</defName>
+  <label>whistling birds</label>
+  <labelNoun>a whistling birds</labelNoun>
+  <description>An installed whistling birds.</description>
+  <descriptionHyperlinks><ThingDef>FF_SwarmWristImplant</ThingDef></descriptionHyperlinks>
+  <spawnThingOnRemoved>FF_SwarmWristImplant</spawnThingOnRemoved>
+  <comps>
+    <li Class="MVCF.Comps.HediffCompProperties_ExtendedVerbGiver">
+      <verbs>
+        <li>
+          <verbClass>Verb_Shoot</verbClass>
+          <label>whistling birds</label>
+          <hasStandardCommand>True</hasStandardCommand>
+          <defaultProjectile>Bullet_FF_SwarmRocket</defaultProjectile>
+          <forcedMissRadius>4.9</forcedMissRadius>
+          <burstShotCount>8</burstShotCount>
+          <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+          <warmupTime>0.5</warmupTime>
+          <ai_AvoidFriendlyFireRadius>5</ai_AvoidFriendlyFireRadius>
+          <range>21.9</range>
+          <soundCast>InfernoCannon_Fire</soundCast>
+          <soundCastTail>GunTail_Heavy</soundCastTail>
+          <onlyManualCast>true</onlyManualCast>
+          <stopBurstWithoutLos>false</stopBurstWithoutLos>
+          <targetParams>
+            <canTargetLocations>true</canTargetLocations>
+          </targetParams>
+          <muzzleFlashScale>14</muzzleFlashScale>
+        </li>
+      </verbs>
+      <verbProps>
+        <li>
+          <label>whistling birds</label>
+          <canBeToggled>true</canBeToggled>
+          <uniqueTargets>true</uniqueTargets>
+          <comps>
+            <li Class="MVCF.VerbComps.VerbCompProperties_Cooldown">
+              <compClass>MVCF.VerbComps.VerbComp_Cooldown</compClass>
+              <cooldownTime>600</cooldownTime>
+            </li>
+            <li Class="MVCF.Reloading.Comps.VerbCompProperties_Reloadable">
+              <compClass>MVCF.Reloading.Comps.VerbComp_Reloadable</compClass>
+              <AmmoFilter>
+                <thingDefs>
+                  <li>Chemfuel</li>
+                </thingDefs>
+              </AmmoFilter>
+              <ItemsPerShot>5</ItemsPerShot>
+              <MaxShots>8</MaxShots>
+              <ReloadSound>Reload_Standard</ReloadSound>
+              <ReloadTimePerShot>1</ReloadTimePerShot>
+            </li>
+          </comps>
         </li>
       </verbProps>
     </li>
@@ -135,14 +202,17 @@ Here is an example of a weapon with multiple verbs, where one has its own textur
       <compClass>CompEquippable</compClass>
       <verbProps>
         <li>
-          <canFireIndependently>true</canFireIndependently>
-          <graphic>
-            <texPath>Things/Item/Equipment/WeaponRanged/ChargeLance</texPath>
-            <graphicClass>Graphic_Single</graphicClass>
-          </graphic>
-          <draw>true</draw>
           <label>secondary</label>
           <canBeToggled>true</canBeToggled>
+          <comps>
+            <li Class="MVCF.Comps.VerbCompProperties_Turret">
+              <compClass>MVCF.Comps.VerbComp_Turret</compClass>
+              <graphic>
+                <texPath>Things/Item/Equipment/WeaponRanged/ChargeLance</texPath>
+                <graphicClass>Graphic_Single</graphicClass>
+              </graphic>
+            </li>
+          </comps>
         </li>
         <li>
           <label>primary</label>
