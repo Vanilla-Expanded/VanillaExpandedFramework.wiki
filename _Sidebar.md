@@ -154,6 +154,7 @@
 # Furniture
 * [Furniture Basics](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Furniture-Basics)
 * [Furniture Comp Classes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Furniture-Comp-Classes)
+   * [Random Building Graphics](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Random-Building-Graphic)
 * [Furniture Thought Classes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Furniture-Thought-Classes)
 
 # Plants
