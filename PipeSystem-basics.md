@@ -12,6 +12,8 @@ This def allows anyone to create a new network type.
   <defName>VCHE_ChemfuelNet</defName>
   <!-- Tanks marked for transfer will output the bellow amount each net tick (each 100 game ticks)-->
   <transferAmount>100</transferAmount>
+  <!-- If you want an alert to be displayed when there isn't any storage built for the network (off by default)-->
+  <noStorageAlert>true</noStorageAlert>
   <resource>
     <!-- This is the name used in all the comps inspect panels -->
     <name>Chemfuel</name>
