@@ -72,8 +72,8 @@ Here is an example of a hediff that adds an independently firing and rendered mi
           <draw>true</draw>
           <canBeToggled>true</canBeToggled>
           <comps>
-            <li Class="MVCF.Comps.VerbCompProperties_Turret">
-              <compClass>MVCF.Comps.VerbComp_Turret</compClass>
+            <li Class="MVCF.VerbComps.VerbCompProperties_Turret">
+              <compClass>MVCF.VerbComps.VerbComp_Turret</compClass>
               <graphic>
                 <texPath>Things/Item/Equipment/WeaponRanged/Minigun</texPath>
                 <graphicClass>Graphic_Single</graphicClass>
@@ -205,8 +205,8 @@ Here is an example of a weapon with multiple verbs, where one has its own textur
           <label>secondary</label>
           <canBeToggled>true</canBeToggled>
           <comps>
-            <li Class="MVCF.Comps.VerbCompProperties_Turret">
-              <compClass>MVCF.Comps.VerbComp_Turret</compClass>
+            <li Class="MVCF.VerbComps.VerbCompProperties_Turret">
+              <compClass>MVCF.VerbComps.VerbComp_Turret</compClass>
               <graphic>
                 <texPath>Things/Item/Equipment/WeaponRanged/ChargeLance</texPath>
                 <graphicClass>Graphic_Single</graphicClass>
