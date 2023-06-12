@@ -69,7 +69,6 @@ Here is an example of a hediff that adds an independently firing and rendered mi
       <verbProps>
         <li>
           <label>minigun</label>
-          <draw>true</draw>
           <canBeToggled>true</canBeToggled>
           <comps>
             <li Class="MVCF.VerbComps.VerbCompProperties_Turret">
@@ -88,6 +87,7 @@ Here is an example of a hediff that adds an independently firing and rendered mi
 ```
 
 # Hediff Verb and Cooldown and Reloading
+This is a verb on a hediff that needs to be reloaded and also has a cooldown.
 ```xml
 <HediffDef ParentName="ImplantHediffBase">
   <defName>FF_SwarmWristImplant</defName>
@@ -124,7 +124,6 @@ Here is an example of a hediff that adds an independently firing and rendered mi
         <li>
           <label>whistling birds</label>
           <canBeToggled>true</canBeToggled>
-          <uniqueTargets>true</uniqueTargets>
           <comps>
             <li Class="MVCF.VerbComps.VerbCompProperties_Cooldown">
               <compClass>MVCF.VerbComps.VerbComp_Cooldown</compClass>
