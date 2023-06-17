@@ -10,6 +10,7 @@ The AnimalBehaviours module of the framework has A LOT of comp classes that can 
 * [Build Periodically](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Build-Periodically): Allows an animal to periodically create a building
 * [Cause Incident](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Cause-Incident): Periodically triggers an ingame incident (eclipse, aurora, etc)
 * [Change Def if Not Unique](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Change-Def-if-Not-Unique): Swaps the animal for a different one if it is not the only existing one in the map
+* [Change Faction After Health Loss](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Change-Faction-After-Health-Loss): Makes an animal change its faction after a percentage of health loss
 * [Change Weather](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Change-Weather): Animal changes the map's weather when spawned
 * [Corpse Decayer](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Corpse-Decayer): Makes an animal detect nearby corpses and increase its hunger meter by decaying them, rotting them in the process
 * [Destroy This Item](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Destroy-This-Item): Can be used to allow the player to get rid of unwanted animal products that aren't otherwise easy to get rid of
@@ -34,6 +35,7 @@ The AnimalBehaviours module of the framework has A LOT of comp classes that can 
 * [Floating](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Floating): Makes animal ignore terrain movement costs
 * [Gas Producer](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Gas-Producer): Makes an animal spawn a cloud of gas around it.WARNING: this is a laggy class, since gasses in RimWorld are laggy. Use sparingly
 * [Give Thoughts On Caravan](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Give-Thoughts-On-Caravan): Makes the animal provide mood buffs and debuffs to caravan members while caravaning
+* [Graphic by Hediff](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Graphic-by-Hediff): Makes an animal change its graphic to a different one when it has a hediff
 * [Graphic by Style](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Graphic-by-Style): Changes the graphic of an animal depending on the styles present in the main colony's ideoligion
 * [Graphic by Terrain](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Graphic-by-Terrain): Makes an animal change its graphic to a different one when it steps on some terrains
 * [Hediff Effecter](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Hediff-Effecter): Makes the animal cause a health condition (hediff) on nearby pawns
