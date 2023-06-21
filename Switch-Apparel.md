@@ -9,7 +9,7 @@ It is a comp class, so you just add it in XML in the `<comps>` tag of the appare
 	<li Class="VanillaApparelExpanded.CompProperties_SwitchApparel">
 		<SwitchTo></SwitchTo>                   //ThingDef to switch to
 		<graphicPath></graphicPath>             //graphicPath for the gizmo icon (default is UI/Gizmo/Switch)		
-		<label></label>                         //description label for the gizmo
+		<Label></Label>                         //description label for the gizmo
 	</li>
 </comps>
 ```
