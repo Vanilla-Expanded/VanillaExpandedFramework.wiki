@@ -2,7 +2,7 @@ Allow pawn to haul to the building, thing hauled will be pushed to net.
 
 ### Basic
 
-Below, an example of the comp, the building need to tick.
+Below, an example of the comp.
 ```xml
 <li Class="PipeSystem.CompProperties_ConvertThingToResource">
   <pipeNet>VCHE_ChemfuelNet</pipeNet>
@@ -44,7 +44,6 @@ You will also need to add to your def:
    </inspectorTabs>
   ```
 - `<surfaceType>Item</surfaceType>`
-- `<tickerType>Rare</tickerType>`
 
 ### Advanced usage
 
