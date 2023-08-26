@@ -77,11 +77,11 @@ You will need to add a list of `StructureLayoutDef` (list tag is `chooseFromlayo
 
 You will need to add a list of `SettlementLayoutDef` (list tag is `chooseFromSettlements`) in the modExtension. There are no limits in the amount of `SettlementLayoutDef` you can use. Example of list:
 ```xml
-<chooseFromlayouts>
+<chooseFromSettlements>
   <li>Wiki_SettlementDef1</li>
   <li>Wiki_SettlementDef2</li>
   <li>...</li>
-</chooseFromlayouts>
+</chooseFromSettlements>
 ```
 
 ### Creating `SettlementLayoutDef`s
