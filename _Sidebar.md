@@ -102,7 +102,7 @@
   * [Floating](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Floating)
   * [Gas Producer](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Gas-Producer)
   * [Give Thoughts On Caravan](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Give-Thoughts-On-Caravan)
-  * [Graphic by Hediff](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Graphic-by-Hediff)
+ <!-- * [Graphic by Hediff](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Graphic-by-Hediff)-->
   * [Graphic by Style](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Graphic-by-Style)
   * [Graphic by Terrain](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Graphic-by-Terrain)
   * [Hediff Effecter](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Hediff-Effecter)
