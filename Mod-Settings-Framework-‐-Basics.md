@@ -22,3 +22,7 @@ As soon as this XML exists in your mod, the Mod Settings Framework will automati
 `<modSettingsName>` - This field defines the name of the options entry of your mod. If not defined it will by default grab the name of your mod. This is useful if you mod has a longer name and you want to shorten it for the options.
 
 `<modPackageSettingsID>` - This field defines an ID that will be used to assign different options to your settings. In ReGrowth this is used to make sure all mod options added by all its different modules are all displayed in the same mod options, rather than each mod having its own.
+
+`<defName>` - Works the same as for any other def in Rimworld. Make sure its unique.
+
+`<label>` - Defines the name of this segment of
