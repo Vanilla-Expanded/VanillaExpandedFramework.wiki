@@ -1,1 +1,1 @@
-Test
+The mod settings framework is a simple tool that allows any modder to quickly and easily create and manage mod settings for their mod with the need for C#! It can be fully done with only a few simple XMLs and uses xpathing/patching for most of its applications. More complex options that do require C# can also be integrated.
