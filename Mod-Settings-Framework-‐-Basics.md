@@ -5,11 +5,13 @@ The **Mod Settings Framework** is a simple tool that allows any modder to quickl
 In your "_Defs_" folder create a new folder called "_ModOptionCategories_", inside create a new XML file called "_ModOptionCategories.xml_". 
 It should look something like this (example from ReGrowth: Core):
 ```
-	<ModSettingsFramework.ModOptionCategoryDef>
-		<defName>RG_Core</defName>
-		<label>General</label>
+	<ModSettingsFramework.ModOptionCategoryDef Name="RG_ModOptionsBase" Abstract="True">
 		<modSettingsName>ReGrowth</modSettingsName>
 		<modPackageSettingsID>ReGrowth.BOTR.Core</modPackageSettingsID>
+	</ModSettingsFramework.ModOptionCategoryDef>
+	<ModSettingsFramework.ModOptionCategoryDef ParentName="RG_ModOptionsBase">
+		<defName>RG_Core</defName>
+		<label>General</label>
 		<order>0</order>
 	</ModSettingsFramework.ModOptionCategoryDef>
 ```
