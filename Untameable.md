@@ -4,6 +4,10 @@ CompUntameable makes a creature impossible to tame, even by using game exploits 
        
         public string factionToReturnTo = "";
 
+        //If true their faction will be reset
+
+        public bool goWild = false;
+
         //If true and factionToReturnTo not set, the creature will go manhunter if tamed
 
         public bool goesManhunter = true;
