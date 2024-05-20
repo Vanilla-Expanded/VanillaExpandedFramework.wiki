@@ -13,10 +13,6 @@ CompGraphicByTerrain makes an animal change graphic when it steps on some terrai
         public List<string> suffix = null;              
         public List<string> hediffToApply = null;
 
-        //In case you need a specific desiccated graphic
-
-        public string dessicatedTxt = "";
-
         //This will ignore the terrain and just check if "IsWater"
 
         public bool waterOverride = false;
@@ -52,7 +48,7 @@ It is a comp class, so you just add it in XML in the `<comps>` tag. For example,
 <comps>
 	<li Class="AnimalBehaviours.CompProperties_GraphicByTerrain">
 		<changeGraphicsInterval>240</changeGraphicsInterval>
-		<dessicatedTxt>Things/Pawn/Animal/AA_ChameleonYak/AA_Dessicated_ChameleonYak</dessicatedTxt>
+		
 		<terrains>
 			<li>Ice</li>
 			<li>MossyTerrain</li>
@@ -106,3 +102,5 @@ It is a comp class, so you just add it in XML in the `<comps>` tag. For example,
 	</li>
 </comps>
 ```
+
+You will also need to add a PawnRenderNode to the animal, AnimalBehaviours.PawnRenderNode_GraphicByTerrain
