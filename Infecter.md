@@ -6,6 +6,8 @@ CompInfecter allows an animal's attack to produce extra infections. This is most
         //damage class DamageWorker_ExtraInfecter
 
         public int infectionChance = 10;
+        public bool worsenExistingInfection = false;
+        public float severityToAdd = 0.15f;
 
 # How do I use this code?
 
