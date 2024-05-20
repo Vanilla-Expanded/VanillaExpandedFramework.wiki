@@ -2,7 +2,10 @@ CompChangeWeather is a simple comp class that makes the animal change the map's 
 
         //A comp class that makes this creature change the map's weather when it spawns (Fog by default)
 
-        public string weatherDef = "Fog";
+         public int tickInterval = 250;
+         public string weatherDef = "Fog";
+         public bool isRandomWeathers = false;
+         public List<WeatherDef> randomWeathers;
 
 # How do I use this code?
 
