@@ -7,6 +7,7 @@ CompGasProducer makes an animal spawn a cloud of gas around it. WARNING: this is
         public string gasType = "";
         public float rate = 0f;
         public int radius = 0;
+        public bool generateIfDowned = false;
 
 # How do I use this code?
 
