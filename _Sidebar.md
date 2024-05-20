@@ -115,7 +115,6 @@
   * [Metamorphosis](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Metamorphosis)
   * [Mind Effecter](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Mind-Effecter)
   * [Nearby Effecter](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Nearby-Effecter)
-  * [No Filth](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/No-Filth)
   * [No Taming Decay](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/No-Taming-Decay)
   * [Passive Regenerator](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Passive-Regenerator)
   * [Pawn Overlay](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Pawn-Overlay)
