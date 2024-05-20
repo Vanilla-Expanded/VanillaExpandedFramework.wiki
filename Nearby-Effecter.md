@@ -12,6 +12,8 @@ CompNearbyEffecter is a comp class that makes an animal turn nearvy things, take
         public bool feedCauser = false;
         public float nutritionGained = 0;
 
+        public bool isForbidden = false;
+
 # How do I use this code?
 
 It is a comp class, so you just add it in XML in the `<comps>` tag. For example, this allows Basilisks in Magical Menagerie to rot vegetation and feed on that
