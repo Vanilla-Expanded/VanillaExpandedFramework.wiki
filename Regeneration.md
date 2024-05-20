@@ -6,6 +6,9 @@ CompRegeneration is a comp class that allows an animal to regenerate wounds
         public float healAmount = 0.1f;
         public bool healAll = true;
 
+        //If not null, regeneration will only affect this BodyPartDef
+        public BodyPartDef bodypart =null;
+
 # How do I use this code?
 
 It is a comp class, so you just add it in XML in the `<comps>` tag. For example, this allows Raptor Shrimp in Alpha Animals to regenerate
