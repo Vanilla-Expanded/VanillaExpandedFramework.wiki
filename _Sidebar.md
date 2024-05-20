@@ -77,7 +77,6 @@
   * [Build Periodically](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Build-Periodically)
   * [Cause Incident](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Cause-Incident)
   * [Change Def if Not Unique](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Change-Def-if-Not-Unique)
-  * [Change Faction After Health Loss](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Change-Faction-After-Health-Loss)
   * [Change Weather](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Change-Weather)
   * [Corpse Decayer](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Corpse-Decayer)
   * [Destroy This Item](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Destroy-This-Item)
