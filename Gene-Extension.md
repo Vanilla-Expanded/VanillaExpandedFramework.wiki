@@ -21,6 +21,7 @@ GeneExtension is the main way to add custom behaviours to genes. You can use any
         //Custom gene backgrounds
         public string backgroundPathEndogenes;
         public string backgroundPathXenogenes;
+        public string backgroundPathArchite;
 
         //Applies hediffs to existing body parts when the gene is acquired
         public List<HediffToBodyparts> hediffsToBodyParts;
@@ -29,6 +30,8 @@ GeneExtension is the main way to add custom behaviours to genes. You can use any
 
         //Makes "fur" associated with this gene use the body's colour, instead of the hair
         public bool useSkinColorForFur = false;
+        //Makes "fur" associated with this gene use the body's and hair's colours
+        public bool useSkinAndHairColorsForFur = false;
         //Keeps "fur" untinted
         public bool dontColourFur = false;
         //Switches "fur" shader to be CutoutComplex rather than skin shader.
@@ -43,17 +46,26 @@ GeneExtension is the main way to add custom behaviours to genes. You can use any
         public bool forceMale = false;
         public bool forceFemale = false;
 
+        // Gene will be active for a given gender only
+        public Gender forGenderOnly;
+
         //Custom blood thingDef, custom blood icon, custom flood splash effecter, custom wounds from a fleshtype
         public ThingDef customBloodThingDef = null;
         public string customBloodIcon = "";
         public EffecterDef customBloodEffect = null;
         public FleshTypeDef customWoundsFromFleshtype = null;
+        public ThingDef customBloodSmearThingDef = null;
+
+        //Custom vomit thingDef, custom vomit effecter
+        public ThingDef customVomitThingDef = null;
+        public EffecterDef customVomitEffect = null;
+        //Custom meat thingDef when butchered. Looks like meat is back on the menu, boys!
+        public ThingDef customMeatThingDef = null;
+        //Custom leather thingDef when butchered
+        public ThingDef customLeatherThingDef = null;
 
         //Disease progression factor. Diseases will advance (when not immunized) by this factor
         public float diseaseProgressionFactor = 1f;
-
-        //Caravan carrying factor. Pawns will have their caravan carrying capacity multiplied by this factor
-        public float caravanCarryingFactor = 1f;
 
         //Hide gene from appearing on the xenotype creation screen. Useful for special genes that only appear as rewards during gameplay.
         public bool hideGene = false;
@@ -62,12 +74,36 @@ GeneExtension is the main way to add custom behaviours to genes. You can use any
         public SkillDef noSkillLoss = null;
         //Makes this gene give the pawn recreation when gaining XP on a given skill.
         public SkillDef skillRecreation = null;
+        //Makes this gene multiply skill loss of all skills by this factor
+        public float globalSkillLossMultiplier = 1f;
+        //Makes this gene make pawns lose skill when below 10
+        public bool skillDegradation = false;
 
-        //Makes genes scale body and head
-        public Vector2 bodyScaleFactor = new Vector2(1f, 1f);
-        public Vector2 headScaleFactor = new Vector2(1f, 1f);
+        //Makes pregancies advance faster or slower
+        public float pregnancySpeedFactor = 1f;
 
-        public GeneOffsets offsets = new();
+        // Makes pawns with this gene have a higher chance of getting food-binge mental break.
+        public float foodBingeMentalBreakSelectionChanceFactor = 1;
+
+        public bool doubleNegativeFoodThought = false;
+
+        // Size by age
+        public SizeByAge sizeByAge = null;
+
+        //Makes genes scale body per lifestages, only works for gene graphics currently
+        public Dictionary<LifeStageDef, Vector2> bodyScaleFactorsPerLifestages;
+
+        public BodyTypeDef forcedBodyType;
+        public string bodyNakedGraphicPath;
+        public string bodyDessicatedGraphicPath;
+        public string headDessicatedGraphicPath;
+        public string skullGraphicPath;
+
+        public List<GeneDef> applySkinColorWithGenes;
+
+        public float? bodyScaleFactor, headScaleFactor;
+
+
     }
 ```
 # How do I use this code?
