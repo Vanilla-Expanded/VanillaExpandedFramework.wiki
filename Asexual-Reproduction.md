@@ -16,6 +16,9 @@ CompAsexualReproduction is a comp class that is offered as alternative to base g
         public string asexualHatchedMessage = "VEF_AsexualHatched";
         public string asexualCloningMessage = "VEF_AsexualCloning";
         public string asexualEggMessage = "VEF_AsexualHatchedEgg";
+        //Some creatures need to spawn a different def
+        public bool convertsIntoAnotherDef = false;
+        public string newDef = "";
 
 # How do I use this code?
 
