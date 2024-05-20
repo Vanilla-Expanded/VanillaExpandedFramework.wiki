@@ -4,6 +4,7 @@ CompElectrified makes creatures recharge batteries nearby
 
         public int electroRate = 0;
         public int electroRadius = 0;
+        public int electroChargeAmount = 1;
         public List<string> batteriesToAffect = null;
 
 # How do I use this code?
