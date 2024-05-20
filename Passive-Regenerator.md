@@ -3,7 +3,9 @@ CompPassiveRegenerator is a comp class that makes an animal regenerate the wound
         //A comp class that makes an animal regenerate other's wounds
 
         public int radius = 1;
-        public int tickInterval = 1000;      
+        public int tickInterval = 1000;
+        public float healAmount = 0.1f;
+        public bool healAll = true;
         public bool showEffect = false;
         public bool needsToBeTamed = false;
 
