@@ -11,7 +11,6 @@ GeneExtension is the main way to add custom behaviours to genes. You can use any
 * **Caravan Carrying factor**: with this field, you can pawns carry less or more during caravaning.
 * **Hide gene**: a field that hides the gene from appearing on the xenotype creator, useful to make special functionality genes that you don't want the player to be able to select.
 * **Skills**: two fields to make a gene cause no skill loss for a given skill, and make a gene increases recreation when a skill gains XP.
-* **Body and head scale factors**: two vector fields that scale the pawn graphically.
 * **Offsets**: Offset the gene graphic data depending on specific conditions like bodytype.
 
 ```cs
@@ -100,9 +99,6 @@ GeneExtension is the main way to add custom behaviours to genes. You can use any
         public string skullGraphicPath;
 
         public List<GeneDef> applySkinColorWithGenes;
-
-        public float? bodyScaleFactor, headScaleFactor;
-
 
     }
 ```
