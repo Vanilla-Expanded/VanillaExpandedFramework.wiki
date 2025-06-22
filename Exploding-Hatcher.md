@@ -13,7 +13,7 @@ It is a comp class, so you just add it in XML in the `<comps>` tag of an item th
 
 ```
 <comps>
-	<li Class="AnimalBehaviours.CompProperties_ExplodingHatcher">
+	<li Class="VEF.AnimalBehaviours.CompProperties_ExplodingHatcher">
 		<hatcherDaystoHatch>10</hatcherDaystoHatch>
 		<hatcherPawn>RttR_Fury</hatcherPawn>
 		<range>4</range>
