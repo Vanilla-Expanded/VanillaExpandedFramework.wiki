@@ -9,7 +9,7 @@ It is a comp class, so you just add it in XML in the `<comps>` tag of the hediff
 
 ```
 <comps>
-	<li Class="AnimalBehaviours.HediffCompProperties_Resurrect">
+	<li Class="VEF.AnimalBehaviours.HediffCompProperties_Resurrect">
 		<livesLeft>9</livesLeft>
 	</li>
 </comps>
