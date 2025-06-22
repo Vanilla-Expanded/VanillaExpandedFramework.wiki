@@ -11,7 +11,7 @@ It is a comp class, so you just add it in XML in the `<comps>` tag of the animal
 
 ```
 <comps>
-	<li Class="AnimalBehaviours.CompProperties_Draftable">
+	<li Class="VEF.AnimalBehaviours.CompProperties_Draftable">
 		<makeNonFleeingToo>true</makeNonFleeingToo>
 	</li>
 </comps>
