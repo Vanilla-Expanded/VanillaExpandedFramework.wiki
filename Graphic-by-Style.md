@@ -12,4 +12,4 @@ StyleGraphics is as follows:
 
 It is a comp class, so you just add it in XML in the `<comps>` tag of the animal you want to be change styles.
 
-You'll also need to add a PawnRenderNode to the animal, AnimalBehaviours.PawnRenderNode_GraphicByStyle
+You'll also need to add a PawnRenderNode to the animal, VEF.AnimalBehaviours.PawnRenderNode_GraphicByStyle
