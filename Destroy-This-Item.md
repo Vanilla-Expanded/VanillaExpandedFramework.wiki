@@ -16,7 +16,7 @@ It is a comp class, so you just add it in XML in the `<comps>` tag of the item y
 
 ```
 <comps>
-	<li Class="AnimalBehaviours.CompProperties_DestroyThisItem">
+	<li Class="VEF.AnimalBehaviours.CompProperties_DestroyThisItem">
 		<buttonLabel>MM_DestroyEggsLabel</buttonLabel>
 		<buttonDesc>MM_DestroyEggsDesc</buttonDesc>
 		<buttonIcon>UI/MM_DestroyPhoenixEgg</buttonIcon>
