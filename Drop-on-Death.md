@@ -29,4 +29,8 @@ For example, this allows an Agaripawn to sometimes drop agarilux mushrooms on de
 </comps>
 ```
 
-It also needs <deathActionWorkerClass>AnimalBehaviours.DeathActionWorker_DropOnDeath</deathActionWorkerClass> on its <race> tag
+It also needs 
+
+```<deathActionWorkerClass>VEF.AnimalBehaviours.DeathActionWorker_DropOnDeath</deathActionWorkerClass>```
+
+ on its <race> tag
