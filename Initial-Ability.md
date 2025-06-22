@@ -10,7 +10,7 @@ It is a comp class, so you just add it in XML in the `<comps>` tag. For example,
 
 ```
 <comps>
-	<li Class="AnimalBehaviours.CompProperties_InitialAbility">
+	<li Class="VEF.AnimalBehaviours.CompProperties_InitialAbility">
 		<initialAbility>GR_Burrow</initialAbility>
 	</li>
 </comps>
