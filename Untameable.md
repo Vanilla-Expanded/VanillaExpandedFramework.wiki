@@ -23,7 +23,7 @@ It is a comp class, so you just add it in XML in the `<comps>` tag. For example,
 
 ```
 <comps>
-	<li Class="AnimalBehaviours.CompProperties_Untameable">
+	<li Class="VEF.AnimalBehaviours.CompProperties_Untameable">
 		<factionToReturnTo>VFEI_Insect</factionToReturnTo>			
 	</li>
 </comps>
