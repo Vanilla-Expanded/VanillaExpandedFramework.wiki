@@ -1,4 +1,4 @@
-Swallow Whole is a comp that allowws an animal to swallow any pawn in a single attack, "storing" it in its stomach. If the animal is killed, it will drop the pawns it has stored inside, albeit damaged. If it fills its stomach and a digestion time passes, everything inside it will die and the pawns will be dropped as skeletons.
+Swallow Whole is a comp that allows an animal to swallow any pawn in a single attack, "storing" it in its stomach. If the animal is killed, it will drop the pawns it has stored inside, albeit damaged. If it fills its stomach and a digestion time passes, everything inside it will die and the pawns will be dropped as skeletons.
 
 To make this code work you'll need to add three things. First of all, the animal needs to have a thingClass tag:
 
