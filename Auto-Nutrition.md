@@ -12,7 +12,7 @@ It is a comp class, so you just add it in XML in the `<comps>` tag. For example,
 
 ```
 <comps>
-	<li Class="AnimalBehaviours.CompProperties_AutoNutrition">
+	<li Class="VEF.AnimalBehaviours.CompProperties_AutoNutrition">
 		<tickInterval>2000</tickInterval>
                 <consumingFoodReportString>Eating ants</consumingFoodReportString>		
 	</li>
