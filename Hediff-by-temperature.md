@@ -20,7 +20,7 @@ It is a comp class, so you just add it in XML in the `<comps>` tag. For example,
 
 ```
 <comps>
-	<li Class="AnimalBehaviours.CompProperties_HediffByTemperature">
+	<li Class="VEF.AnimalBehaviours.CompProperties_HediffByTemperature">
 		<doTemperatureBelow>true</doTemperatureBelow>
 		<temperatureBelow>0</temperatureBelow>
 		<tickInterval>60</tickInterval>
