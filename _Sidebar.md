@@ -3,6 +3,31 @@
 # 1.6 changes
 * [List of 1.6 changes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/16Changes)
 
+# Abilities
+# Aesthetic scaling
+# AI
+# [Animal Behaviours](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Animal-Behaviours-Basics)
+# [Apparels](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Apparel)
+# [Buildings](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Furniture-Basics)
+# [Cooking](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Cuisine-Basics)
+# Factions
+# [Genes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Genes)
+# Graphics
+# Hediffs
+# Maps
+# Memes
+# OptionalFeatures
+# Pawns
+# Planet
+# [Plants](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Plants)
+# Research
+# Storyteller
+# Sounds
+# Things
+# Weapons
+# Weathers
+
+
 # VFE Core
 * [QuestNode_GetFaction](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/QuestNode_GetFaction)
 * [Expandable projectiles](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Expandable-projectiles)
