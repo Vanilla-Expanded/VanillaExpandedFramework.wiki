@@ -98,22 +98,7 @@
   * [Camouflage](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Camouflage)
   * [Switch Apparel](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Switch-Apparel)
 
-# Cuisine
-* [Cuisine Basics](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Cuisine-Basics)
-* [Cuisine Comp Classes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Cuisine-Comp-Classes)
-* [Hediff causing Thought](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Hediff-causing-Thought)
-* [Hediff while having Thought](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Hediff-while-having-Thought)
-* [Cuisine Graphic Classes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Cuisine-Graphic-Classes)
 
-# Furniture
-* [Furniture Basics](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Furniture-Basics)
-* [Furniture Comp Classes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Furniture-Comp-Classes)
-   * [Random Building Graphics](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Random-Building-Graphic)
-* [Furniture Thought Classes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Furniture-Thought-Classes)
-
-# Plants
-* [Plants Basics](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Plants)
-* [Plants Def Extensions](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Plants-Def-Extensions)
 
 # Deprecated
 * [ExcludeFromQuestsExtension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/ExcludeFromQuestsExtension)
