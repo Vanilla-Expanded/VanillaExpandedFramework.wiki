@@ -33,4 +33,4 @@ It also needs
 
 ```<deathActionWorkerClass>VEF.AnimalBehaviours.DeathActionWorker_DropOnDeath</deathActionWorkerClass>```
 
- on its <race> tag
+ on its race tag
