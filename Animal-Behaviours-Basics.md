@@ -14,4 +14,4 @@ The Animal Behaviours part of the Vanilla Expanded Framework includes a lot of c
 
 Most of the code in this module is structured in comp classes, so you just add them in XML in the `<comps>` tag. Examples are provided in each section.
 
-Inside the framework, the namespace to access all the Animal Behaviours classes is "AnimalBehaviours"
+Inside the framework, the namespace to access all the Animal Behaviours classes is "VEF.AnimalBehaviours"
