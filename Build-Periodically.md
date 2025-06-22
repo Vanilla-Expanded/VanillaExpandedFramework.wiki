@@ -19,7 +19,7 @@ It is a comp class, so you just add it in XML in the `<comps>` tag. For example,
 
 ```
 <comps>
-	<li Class="AnimalBehaviours.CompProperties_BuildPeriodically">
+	<li Class="VEF.AnimalBehaviours.CompProperties_BuildPeriodically">
 		<defOfBuilding>AEXP_BeaverDam</defOfBuilding>
 		<ticksToBuild>2000</ticksToBuild>
 		<maxBuildingsPerMap>10</maxBuildingsPerMap>
