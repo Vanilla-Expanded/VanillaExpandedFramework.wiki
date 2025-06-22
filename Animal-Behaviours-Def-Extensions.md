@@ -19,7 +19,7 @@ It also allows you to put an image of an animal in its info card
 ```
 Image is recommended to be 300 x 300 px and have a transparent background.
 
-**NocturnalAnimals**: This def extension makes animals Diurnal (default), Nocturnal or Crepuscular.
+**ExtendedRaceProperties**: This def extension makes animals Diurnal (default), Nocturnal or Crepuscular.
 
 ```
         public BodyClock bodyClock; //(values can be Diurnal (default), Nocturnal or Crepuscular 
@@ -36,7 +36,7 @@ As an example of the first def extension, AnimalStatExtension, the Lernaean Hydr
 
 ```
 <modExtensions>
-	<li Class="AnimalBehaviours.AnimalStatExtension">			
+	<li Class="VEF.AnimalBehaviours.AnimalStatExtension">			
 		<statToAdd>
 			<li>MM_SecondaryRole</li>
 			<li>MM_PrimaryRole</li>
@@ -55,13 +55,13 @@ As an example of the first def extension, AnimalStatExtension, the Lernaean Hydr
 	</li>
 </modExtensions>
 ```
-As an example of the second def extension, NocturnalAnimals, this patch makes the Nightram in Alpha Animals nocturnal
+As an example of the second def extension, ExtendedRaceProperties, this patch makes the Nightram in Alpha Animals nocturnal
 
 ```
     <Operation Class="PatchOperationAddModExtension">
         <xpath>/Defs/ThingDef[defName="AA_NightRam"]</xpath>
         <value>
-            <li Class="NocturnalAnimals.ExtendedRaceProperties">
+            <li Class="VEF.AnimalBehaviours.ExtendedRaceProperties">
                 <bodyClock>Nocturnal</bodyClock>
             </li>
         </value>
