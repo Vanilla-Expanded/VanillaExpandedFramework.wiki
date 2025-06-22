@@ -8,7 +8,7 @@ It is a comp class, so you just add it in XML in the `<comps>` tag.
 
 ```
 <comps>
-	<li Class="AnimalBehaviours.CompProperties_DoesntFlee">
+	<li Class="VEF.AnimalBehaviours.CompProperties_DoesntFlee">
 		
 	</li>
 </comps>
