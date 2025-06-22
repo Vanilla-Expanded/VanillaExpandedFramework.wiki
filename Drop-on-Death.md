@@ -31,6 +31,8 @@ For example, this allows an Agaripawn to sometimes drop agarilux mushrooms on de
 
 It also needs 
 
-```<deathActionWorkerClass>VEF.AnimalBehaviours.DeathActionWorker_DropOnDeath</deathActionWorkerClass>```
+<deathAction>
+	<workerClass>VEF.AnimalBehaviours.DeathActionWorker_DropOnDeath</workerClass>
+</deathAction>
 
  on its race tag
