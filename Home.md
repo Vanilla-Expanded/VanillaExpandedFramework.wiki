@@ -10,37 +10,41 @@ Right now, the Vanilla Expanded Framework has all these sub-libraries, which wil
 
 ## VFE Core:
 
-Abilities:
-Aesthetic scaling:
-AI:
+- Abilities
+- Aesthetic scaling
+- AI
 - [Animal Behaviours](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Animal-Behaviours-Basics): defines code to add new behaviours to animals
 - [Apparels](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Apparel): defines code handling apparel
 - [Buildings](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Furniture-Basics): defines code to modify the behaviour of buildings
 - [Cooking](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Cuisine-Basics): defines code for cooking, brewing, plants and fishing mods
-Factions:
+- Factions
 - [Genes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Genes): defines code to add new behaviours to the genetics system added by the Biotech DLC
-Graphics:
-Hediffs
-ItemProcessor
-Maps:
-Memes:
-OptionalFeatures
-Pawns
-Planet
+- Graphics
+- Hediffs
+- Maps
+- Memes
+- OptionalFeatures
+- Pawns
+- Planet
 - [Plants](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Plants): defines code modifying the behaviour of plants
-Research
-Storyteller
-Sounds
-Things
-Weapons
-Weathers
+- Research
+- Storyteller
+- Sounds
+- Things
+- Weapons
+- Weathers
 
+## Multi Verb Combat Framework
 
-## [Multi Verb Combat Framework](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Multi-Verb-Combat-Framework) - MVCF: allows use of attack verbs on races, hediffs, equipment and more
+- [Multi Verb Combat Framework](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Multi-Verb-Combat-Framework) - MVCF: allows use of attack verbs on races, hediffs, equipment and more
 
-## [Custom Structure Generation](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Exporting-buildings) - KCSG: defines code used to generate custom structures. Can be used to generate quest sites, faction bases, biomes specific structures and world objects.
+## Custom Structure Generation
 
-## [PipeSystem](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/PipeSystem-basics): defines code used to create custom pipes net
+- [Custom Structure Generation](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Exporting-buildings) - KCSG: defines code used to generate custom structures. Can be used to generate quest sites, faction bases, biomes specific structures and world objects.
+
+## Pipe System
+
+- [PipeSystem](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/PipeSystem-basics): defines code used to create custom pipes net
 
 # Legacy, removed systems, and how to swap from them:
 
