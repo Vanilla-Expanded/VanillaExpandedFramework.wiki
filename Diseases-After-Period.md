@@ -19,7 +19,7 @@ It is a comp class, so you just add it in XML in the `<comps>` tag of the animal
 
 ```
 <comps>
-	<li Class="AnimalBehaviours.CompProperties_DiseasesAfterPeriod">
+	<li Class="VEF.AnimalBehaviours.CompProperties_DiseasesAfterPeriod">
 		<timeToApplyInTicks>7200000</timeToApplyInTicks>
 		<hediffsToApply>
 			<li>VDE_SeparationSickness</li>
