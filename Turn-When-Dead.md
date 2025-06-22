@@ -13,7 +13,7 @@ It is a comp class, so you just add it in XML in the `<comps>` tag of the hediff
 
 ```
 <comps>
-	<li Class="AnimalBehaviours.HediffCompProperties_TurnWhenDead">
+	<li Class="VEF.AnimalBehaviours.HediffCompProperties_TurnWhenDead">
 		<thingToTurnTo>WMH_Werewolf</thingToTurnTo>
 		<severityToTurn>0.85</severityToTurn>
 		<numberOfSpawn><li>1</li><li>1</li></numberOfSpawn>
