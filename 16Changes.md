@@ -185,6 +185,9 @@ If you had a project using the VE Framework, this list of changes will help you 
 - Moved WeatherLetterExtensions here
 
 # Other assemblies
+
+## KCSG, MVCF, PipeSystem, Outposts, Mod Settings Framework
+- No changes made to any of these
 ## ExplosiveTrailsEffect
 - Moved to Core, under VEF.Weapons
 ## GraphicCustomization
