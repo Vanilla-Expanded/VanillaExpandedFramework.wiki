@@ -26,7 +26,7 @@ It is a comp class, so you just add it in XML in the `<comps>` tag. For example,
 
 ```
 <comps>
-	<li Class="AnimalBehaviours.CompProperties_AsexualReproduction">
+	<li Class="VEF.AnimalBehaviours.CompProperties_AsexualReproduction">
 		<reproductionIntervalDays>10</reproductionIntervalDays>
 		<customString>Cloning in: </customString>
 		<isGreenGoo>true</isGreenGoo>
