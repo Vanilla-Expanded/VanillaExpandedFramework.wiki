@@ -15,7 +15,7 @@ It is a comp class, so you just add it in XML in the `<comps>` tag. For example,
 
 ```
 <comps>
-	<li Class="AnimalBehaviours.CompProperties_DieAndChangeIntoOtherDef">
+	<li Class="VEF.AnimalBehaviours.CompProperties_DieAndChangeIntoOtherDef">
 		<needsDiggableTerrain>true</needsDiggableTerrain>
 		<gizmoImage>Things/Building/AmbrosiaPalm/AmbrosiaPalmA</gizmoImage>
 		<gizmoLabel>VDE_TurnIntoPalm</gizmoLabel>
