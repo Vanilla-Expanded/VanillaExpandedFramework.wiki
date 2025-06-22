@@ -14,7 +14,7 @@ It is a comp class, so you just add it in XML in the `<comps>` tag. For example,
 
 ```
 <comps>
-	<li Class="AnimalBehaviours.CompProperties_Refueling">
+	<li Class="VEF.AnimalBehaviours.CompProperties_Refueling">
 		<fuelingRate>1000</fuelingRate>
 		<fuelingRadius>5</fuelingRadius>
 		<buildingsToAffect>
