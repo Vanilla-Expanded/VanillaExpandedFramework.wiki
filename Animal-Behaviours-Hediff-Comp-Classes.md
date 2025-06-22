@@ -10,6 +10,7 @@ The AnimalBehaviours module of the framework has some comp classes that can be a
 * [Polluter](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Hediff-Polluter): Makes the hediff carrier cause pollution on a timer
 * [Turn When Dead](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Turn-When-Dead): When this hediff carrier dies, it will turn into another
 * [Resurrect](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Resurrect): When this hediff carrier dies, it will resurrect a configurable amount of times
+* [Spawner](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Hediff-Spawner): The carrier of this hediff periodically spawns items nearby
 
 # How do I use this code?
 
