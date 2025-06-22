@@ -14,7 +14,7 @@ It is a comp class, so you just add it in XML in the `<comps>` tag. For example,
 
 ```
 <comps>
-	<li Class="AnimalBehaviours.CompProperties_ApplyHediffWhenBound">
+	<li Class="VEF.AnimalBehaviours.CompProperties_ApplyHediffWhenBound">
 		<hediffToApply>VAE_StrengthenedByBond</hediffToApply>
 		<doJobIfBondedDies>true</doJobIfBondedDies>
 		<jobToDoIfBondedDies>VAECaves_LeaveMap</jobToDoIfBondedDies>				
