@@ -12,7 +12,7 @@ It is a comp class, so you just add it in XML in the `<comps>` tag. For example,
 
 ```
 <comps>
-	<li Class="AnimalBehaviours.CompProperties_Blink">
+	<li Class="VEF.AnimalBehaviours.CompProperties_Blink">
 		<blinkInterval>1000</blinkInterval>
 		<distance>10~20</distance>
 		<warpEffect>true</warpEffect>
