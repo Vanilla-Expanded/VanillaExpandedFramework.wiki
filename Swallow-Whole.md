@@ -3,7 +3,7 @@ Swallow Whole is a comp that allowws an animal to swallow any pawn in a single a
 To make this code work you'll need to add three things. First of all, the animal needs to have a thingClass tag:
 
 ```
-       <thingClass>AnimalBehaviours.Pawn_SwallowWhole</thingClass>
+       <thingClass>VEF.AnimalBehaviours.Pawn_SwallowWhole</thingClass>
 
 ```
 
@@ -13,7 +13,7 @@ Secondly, you'll need a custom damage for the animal, and remember that you'll n
         <DamageDef>
 		<defName>AA_SwallowWhole</defName>
 		<label>swallow whole</label>
-		<workerClass>AnimalBehaviours.DamageWorker_SwallowWhole</workerClass>
+		<workerClass>VEF.AnimalBehaviours.DamageWorker_SwallowWhole</workerClass>
 		<externalViolence>true</externalViolence>
 		<deathMessage>{0} has been bitten to death.</deathMessage>
 		<hediff>Stab</hediff>
@@ -63,7 +63,7 @@ Besides from all the things mentioned above, to add the comp itself:
 
 ```
 <comps>
-	<li Class="AnimalBehaviours.CompProperties_SwallowWhole">	
+	<li Class="VEF.AnimalBehaviours.CompProperties_SwallowWhole">	
 		Whatever configuration tags you want here
 	</li>			
 </comps>
