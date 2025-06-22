@@ -34,7 +34,7 @@ To add the comp to make an animal immune to this just add:
 
 ```
 <comps>
-	<li Class="AnimalBehaviours.CompProperties_AcidImmunity">		
+	<li Class="VEF.AnimalBehaviours.CompProperties_AcidImmunity">		
 	</li>			
 </comps>
 ```
