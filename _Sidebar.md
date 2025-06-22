@@ -1,5 +1,8 @@
 # [Home](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki)
 
+# 1.6 changes
+* [List of 1.6 changes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/16Changes)
+
 # VFE Core
 * [QuestNode_GetFaction](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/QuestNode_GetFaction)
 * [Expandable projectiles](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Expandable-projectiles)
