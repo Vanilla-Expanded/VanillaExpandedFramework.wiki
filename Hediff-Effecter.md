@@ -14,7 +14,7 @@ It is a comp class, so you just add it in XML in the `<comps>` tag. For example,
 
 ```
 <comps>
-	<li Class="AnimalBehaviours.CompProperties_HediffEffecter">
+	<li Class="VEF.AnimalBehaviours.CompProperties_HediffEffecter">
 		<radius>40</radius>
 		<severity>1</severity>
 		<tickInterval>100</tickInterval>
