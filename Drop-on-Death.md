@@ -21,7 +21,7 @@ For example, this allows an Agaripawn to sometimes drop agarilux mushrooms on de
 
 ```
 <comps>
-	<li Class="AnimalBehaviours.CompProperties_DropOnDeath">
+	<li Class="VEF.AnimalBehaviours.CompProperties_DropOnDeath">
 		<resourceDef>AA_AgariluxRawFungus</resourceDef>
 		<resourceAmount>1</resourceAmount>
 		<dropChance>0.5</dropChance>			
