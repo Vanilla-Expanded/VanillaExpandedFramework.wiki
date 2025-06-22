@@ -49,6 +49,7 @@ The AnimalBehaviours module of the framework has A LOT of comp classes that can 
 * [Initial Mental State](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Initial-Mental-State): Makes the animal always spawn with an initial mental state
 * [Last Stand](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Last-Stand): Makes animals scale their melee cooldowns the more damaged they are
 * [Light Sustenance](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Light-Sustenance): Makes the animal require light to live
+* [Make other pawns flee](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Make-other-pawns-flee): Make nearby pawns of a given type flee when this pawn receives any damage
 * [Metamorphosis](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Metamorphosis): Makes the animal change into a different animal after a given time
 * [Mind Effecter](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Mind-Effecter): Makes the animal cause a mental state on nearby pawns
 * [Nearby Effecter](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Nearby-Effecter): Makes the animal affect nearby Things and turn them into other Things
