@@ -59,6 +59,9 @@ If you had a project using the VE Framework, this list of changes will help you 
 - Moved CompIngestedThoughtFromQuality here
 - Moved IngredientValueGetter_NutritionWithExtraIngredient from VE Cooking here
 
+## ExcludeFromQuestsExtension
+- Gone, reduced to atoms. It has been deprecated for a long time. Use FactionDefExtension's excludeFromQuests field.
+
 ## Factions: 
 - Namespace is **VEF.Factions**
 - Moved ScenPart_ForcedFactionGoodwill here
