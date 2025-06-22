@@ -14,7 +14,7 @@ It is a comp class, so you just add it in XML in the `<comps>` tag. For example,
 
 ```
 <comps>
-	<li Class="AnimalBehaviours.CompProperties_SummonOnSpawn">
+	<li Class="VEF.AnimalBehaviours.CompProperties_SummonOnSpawn">
 		<pawnDef>WMAux_KikimoreWarrior</pawnDef>
 		<groupMinMax>
 			<li>2</li>
