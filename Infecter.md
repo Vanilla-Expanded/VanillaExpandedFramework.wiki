@@ -15,7 +15,7 @@ It is a comp class, so you just add it in XML in the `<comps>` tag. You will als
 
 ```
 <comps>
-	<li Class="AnimalBehaviours.CompProperties_Infecter">
+	<li Class="VEF.AnimalBehaviours.CompProperties_Infecter">
 		<infectionChance>30</infectionChance>		
 	</li>
 </comps>
