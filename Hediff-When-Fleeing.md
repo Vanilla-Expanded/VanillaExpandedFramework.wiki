@@ -15,7 +15,7 @@ It is a comp class, so you just add it in XML in the `<comps>` tag. For example,
 
 ```
 <comps>
-	<li Class="AnimalBehaviours.CompProperties_HediffWhenFleeing">
+	<li Class="VEF.AnimalBehaviours.CompProperties_HediffWhenFleeing">
 		<tickInterval>60</tickInterval>
 		<hediffToCause>VAERoy_PsychicInvisibility</hediffToCause>
 		<graphicAndSoundEffect>true</graphicAndSoundEffect>
