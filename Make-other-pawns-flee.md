@@ -9,7 +9,7 @@ It is a comp class, so you just add it in XML in the `<comps>` tag. For example,
 
 ```
 <comps>
-	<li Class="AnimalBehaviours.CompProperties_MakeOtherPawnsFlee">
+	<li Class="VEF.AnimalBehaviours.CompProperties_MakeOtherPawnsFlee">
 		<pawnkinddefsToAffect>
 			<li>VFEI2_Swarmling</li>				
 		</pawnkinddefsToAffect>
