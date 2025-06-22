@@ -93,13 +93,6 @@
 * [ItemAcceptedDef](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/ItemAcceptedDef)
 * [CombinationDef](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CombinationDef)
 
-
-# Genes
-* [Gene Basics](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Genes)
-* [Gene Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Gene-Extension)
-* [Gene HediffComps](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Gene-HediffComps)
-* [Gene Conditional Stat Affecters](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Gene-Conditional-Stat-Affecters)
-
 # Apparel
 * [Apparel Comp Classes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Apparel)
   * [Camouflage](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Camouflage)
