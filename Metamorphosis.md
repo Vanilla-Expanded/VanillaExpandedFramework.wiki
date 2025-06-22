@@ -12,7 +12,7 @@ It is a comp class, so you just add it in XML in the `<comps>` tag. For example,
 
 ```
 <comps>
-	<li Class="AnimalBehaviours.CompProperties_Metamorphosis">
+	<li Class="VEF.AnimalBehaviours.CompProperties_Metamorphosis">
 		<timeInYears>0.4</timeInYears>
 		<pawnToTurnInto>AA_AngelMoth</pawnToTurnInto>
 	</li>
