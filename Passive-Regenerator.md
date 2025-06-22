@@ -15,7 +15,7 @@ It is a comp class, so you just add it in XML in the `<comps>` tag. For example,
 
 ```
 <comps>
-	<li Class="AnimalBehaviours.CompProperties_PassiveRegenerator">
+	<li Class="VEF.AnimalBehaviours.CompProperties_PassiveRegenerator">
 		<radius>5</radius>
 		<needsToBeTamed>true</needsToBeTamed>
 		<tickInterval>300</tickInterval>	
