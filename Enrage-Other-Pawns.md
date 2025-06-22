@@ -11,7 +11,7 @@ It is a comp class, so you just add it in XML in the <comps> tag. For example, t
 
 ```
 <comps>
-	<li Class="AnimalBehaviours.CompProperties_EnrageOtherPawns">
+	<li Class="VEF.AnimalBehaviours.CompProperties_EnrageOtherPawns">
 		<pawnkinddefsToAffect>
 			<li>VAECaves_GiantSpider</li>
 			<li>VAECaves_GiantSpiderHatchling</li>
