@@ -6,6 +6,7 @@ The AnimalBehaviours module of the framework has some comp classes that can be a
 
 * [Animation](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Hediff-Animation): Makes the hediff carrier have a given animation
 * [Explode On X](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Explode-on-x): Makes the hediff carrier explode under certain conditions
+* [Heat Pusher](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Hediff-heat-pusher): Makes the hediff carrier push positive or negative heat
 * [Turn When Dead](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Turn-When-Dead): When this hediff carrier dies, it will turn into another
 * [Resurrect](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Resurrect): When this hediff carrier dies, it will resurrect a configurable amount of times
 
