@@ -52,6 +52,7 @@ The AnimalBehaviours module of the framework has A LOT of comp classes that can 
 * [Make other pawns flee](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Make-other-pawns-flee): Make nearby pawns of a given type flee when this pawn receives any damage
 * [Metamorphosis](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Metamorphosis): Makes the animal change into a different animal after a given time
 * [Mind Effecter](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Mind-Effecter): Makes the animal cause a mental state on nearby pawns
+* [Mote releaser](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Mote-releaser): Makes the animal release a mote periodically
 * [Nearby Effecter](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Nearby-Effecter): Makes the animal affect nearby Things and turn them into other Things
 * [No Taming Decay](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/No-Taming-Decay): Makes the animal keep their taming and training forever, independently of their wildness
 * [Passive Regenerator](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Passive-Regenerator): Makes the animal regenerate wounds on nearby pawns
