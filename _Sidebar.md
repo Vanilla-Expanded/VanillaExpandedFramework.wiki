@@ -87,11 +87,6 @@
 * [Stuff commonality extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Stuff-commonality-extension)
 * [Biome extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Biome-extension)
 
-# Item Processor
-* [Item Processor Basics](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Item-Processor-Basics)
-* [The CompProperties_ ItemProcessor class](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompProperties_ItemProcessor-class)
-* [ItemAcceptedDef](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/ItemAcceptedDef)
-* [CombinationDef](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CombinationDef)
-
 # Deprecated
 * [ExcludeFromQuestsExtension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/ExcludeFromQuestsExtension)
+* [Item Processor](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Item-Processor-Basics)
