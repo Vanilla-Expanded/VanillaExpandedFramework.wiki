@@ -14,7 +14,7 @@ It is a comp class, so you just add it in XML in the `<comps>` tag. For example,
 
 ```
 <comps>
-	<li Class="AnimalBehaviours.CompProperties_HediffAfterHealthLoss">
+	<li Class="VEF.AnimalBehaviours.CompProperties_HediffAfterHealthLoss">
 		<healthPercent>80</healthPercent>
 		<tickInterval>60</tickInterval>
 		<hediff>VFEI2_ArmorDegradation</hediff>
