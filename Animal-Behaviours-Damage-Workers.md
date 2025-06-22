@@ -18,7 +18,7 @@ Damage Workers must be added as a custom class of the desired DamageDef. For exa
 <DamageDef>
 	<defName>MM_ExtraDamageToPiratesHorn</defName>
 	<label>horn of justice</label>
-	<workerClass>AnimalBehaviours.DamageWorker_ExtraDamagePirates</workerClass>
+	<workerClass>VEF.AnimalBehaviours.DamageWorker_ExtraDamagePirates</workerClass>
 	<externalViolence>true</externalViolence>
 	<deathMessage>{0} has been stabbed to death.</deathMessage>
 	<hediff>Stab</hediff>
