@@ -6,7 +6,7 @@ It is a comp class, so you just add it in XML in the `<comps>` tag.
 
 ```
 <comps>
-	<li Class="AnimalBehaviours.CompProperties_NoTamingDecay">
+	<li Class="VEF.AnimalBehaviours.CompProperties_NoTamingDecay">
 		
 	</li>
 </comps>
