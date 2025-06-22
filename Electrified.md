@@ -13,7 +13,7 @@ It is a comp class, so you just add it in XML in the `<comps>` tag. For example,
 
 ```
 <comps>
-	<li Class="AnimalBehaviours.CompProperties_Electrified">
+	<li Class="VEF.AnimalBehaviours.CompProperties_Electrified">
 		<electroRate>40</electroRate>
 		<electroRadius>5</electroRadius>
 		<batteriesToAffect>
