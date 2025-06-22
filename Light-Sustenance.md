@@ -6,7 +6,7 @@ It is a comp class, and it doesn't even need any parameters, so you just add it 
 
 ```
 <comps>		
-	<li Class="AnimalBehaviours.CompProperties_LightSustenance">
+	<li Class="VEF.AnimalBehaviours.CompProperties_LightSustenance">
 	</li>
 </comps>
 ```
