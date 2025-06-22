@@ -63,6 +63,7 @@ The AnimalBehaviours module of the framework has A LOT of comp classes that can 
 * [Summon On Spawn](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Summon-On-Spawn): Summons other animals when this animal is spawned on a map
 * [Swallow Whole](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Swallow-Whole): Makes animal capable of swallowing other animals or colonists whole, and digesting them after its stomach is full
 * [Thought Effecter](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Thought-Effecter): Makes the animal cause a thought on nearby pawns
+* [Trigger ability on damage](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Trigger-ability-on-damage): Makes the animal automatically trigger an ability when damaged
 * [Untameable](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Untameable): Makes this animal untameable, and either go wild if tamed, or manhunter
 
 # How do I use this code?
