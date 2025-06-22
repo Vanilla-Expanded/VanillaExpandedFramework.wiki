@@ -2,6 +2,11 @@ The 1.6 version of the game brought a lot of interesting changes to the game, an
 
 If you had a project using the VE Framework, this list of changes will help you make the transition!
 
+# PANIC! What do I do as a modder??
+
+- Step 1, relax. We changed a lot, but removed very little. Most of the changes were internal
+- Majority of the changes were namespaces, so if you had a mod using VanillaGenesExpanded.WhateverExtension you'll need to change it to VEF.Genes.WhateverExtension in your XML. We have documented all the relevant changes here!
+
 # General changes:
 
 - VFECore namespace changed to VEF. Individual namespaces created for all of the libraries included in the Framework, as specified below, and they all follow the same naming convention, VEF.Library
@@ -180,27 +185,27 @@ If you had a project using the VE Framework, this list of changes will help you 
 - Moved WeatherLetterExtensions here
 
 # Other assemblies
-##ExplosiveTrailsEffect
+## ExplosiveTrailsEffect
 - Moved to Core, under VEF.Weapons
-##GraphicCustomization
+## GraphicCustomization
 - Moved to Core, under VEF.Graphics
-##HeavyWeapons
+## HeavyWeapons
 - Moved to Core, under VEF.Weapons
-##NoCamShakeExplosions 
+## NoCamShakeExplosions 
 - Moved to Core, under VEF.Weapons
-##OpToxic
+## OpToxic
 - Removed, it was already unused since 1.5. Except DamageWorker_OPToxic, moved to VEF.Weapons
-##RRO
+## RRO
 - Moved to Core, under VEF.Things
-##RecipeInheritance
+## RecipeInheritance
 - Moved to Core, under VEF.Furniture
-##SmokingGun 
+## SmokingGun 
 - Moved to Core, under VEF.Weapons
-##VanillaWeaponsExpandedLaser
+## VanillaWeaponsExpandedLaser
 - Moved to Core, under VEF.Weapons
-##VanillaStorytellersExpanded 
+## VanillaStorytellersExpanded 
 - Moved to Core, under VEF.Storyteller
-##VWEMakeshift  
+## VWEMakeshift  
 - Moved to Core, under VEF.Weapons
 
 
