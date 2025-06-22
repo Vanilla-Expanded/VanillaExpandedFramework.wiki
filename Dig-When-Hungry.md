@@ -34,7 +34,7 @@ It is a comp class, so you just add it in XML in the `<comps>` tag. For example,
 
 ```
 <comps>
-	<li Class="AnimalBehaviours.CompProperties_DigWhenHungry">
+	<li Class="VEF.AnimalBehaviours.CompProperties_DigWhenHungry">
 		<customThingToDig>AEXP_RawFish</customThingToDig>
 		<customAmountToDig>10</customAmountToDig>
 	</li>
