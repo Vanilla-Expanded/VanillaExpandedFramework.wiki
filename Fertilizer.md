@@ -24,7 +24,7 @@ It is a comp class, so you just add it in XML in the `<comps>` tag. For example,
 
 ```
 <comps>		
-	<li Class="AnimalBehaviours.CompProperties_TerrainChanger">
+	<li Class="VEF.AnimalBehaviours.CompProperties_TerrainChanger">
 		<FirstStageTerrain>Sand</FirstStageTerrain>
 		<SecondStageTerrain>AA_FertilizedSand</SecondStageTerrain>
 		<ThirdStageTerrain>AA_SuperiorFertilizedSand</ThirdStageTerrain>
