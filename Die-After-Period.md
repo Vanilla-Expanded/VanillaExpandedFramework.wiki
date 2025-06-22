@@ -14,7 +14,7 @@ It is a comp class, so you just add it in XML in the `<comps>` tag of the animal
 
 ```
 <comps>
-	<li Class="AnimalBehaviours.CompProperties_DieAfterPeriod">
+	<li Class="VEF.AnimalBehaviours.CompProperties_DieAfterPeriod">
 		<timeToDieInTicks>5000</timeToDieInTicks>
 		<effect>true</effect>
 		<effectFilth>Filth_BloodInsect</effectFilth>
