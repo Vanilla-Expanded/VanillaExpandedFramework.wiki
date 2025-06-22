@@ -8,30 +8,30 @@ The AnimalBehaviours module of Vanilla Expanded Framework adds three new Defs:
 
 Defs are added just by creating an XML file for them. Examples:
 ```
-<AnimalBehaviours.GenericToggleableAnimalDef>
+<VEF.AnimalBehaviours.GenericToggleableAnimalDef>
 	<defName>Example_DisabledAnimalSpawns</defName>
 	<toggleablePawns>			
 		<li>Rat</li>
 	</toggleablePawns>							
-</AnimalBehaviours.GenericToggleableAnimalDef>
+</VEF.AnimalBehaviours.GenericToggleableAnimalDef>
 ```
 
 ```
-<AnimalBehaviours.AnimalsUnaffectedBySelfTameDef>
+<VEF.AnimalBehaviours.AnimalsUnaffectedBySelfTameDef>
 	<defName>Example_DisabledAnimalSelfTames</defName>
 	<unaffectedBySelfTamePawns>			
 		<li>Rat</li>
 	</unaffectedBySelfTamePawns>							
-</AnimalBehaviours.AnimalsUnaffectedBySelfTameDef>
+</VEF.AnimalBehaviours.AnimalsUnaffectedBySelfTameDef>
 ```
 
 ```
-<AnimalBehaviours.AnimalsDisabledFromQuestsDef>
+<VEF.AnimalBehaviours.AnimalsDisabledFromQuestsDef>
 	<defName>Example_DisabledAnimalFromQuests</defName>
 	<disabledFromQuestsPawns>			
 		<li>Rat</li>
 	</disabledFromQuestsPawns>							
-</AnimalBehaviours.AnimalsDisabledFromQuestsDef>
+</VEF.AnimalBehaviours.AnimalsDisabledFromQuestsDef>
 ```
 
 Poor rat, why do you hate rats? You monster
