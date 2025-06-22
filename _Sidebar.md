@@ -93,12 +93,5 @@
 * [ItemAcceptedDef](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/ItemAcceptedDef)
 * [CombinationDef](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CombinationDef)
 
-# Apparel
-* [Apparel Comp Classes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Apparel)
-  * [Camouflage](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Camouflage)
-  * [Switch Apparel](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Switch-Apparel)
-
-
-
 # Deprecated
 * [ExcludeFromQuestsExtension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/ExcludeFromQuestsExtension)
