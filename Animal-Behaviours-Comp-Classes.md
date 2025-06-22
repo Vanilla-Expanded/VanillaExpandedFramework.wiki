@@ -11,7 +11,6 @@ The AnimalBehaviours module of the framework has A LOT of comp classes that can 
 * [Build Periodically](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Build-Periodically): Allows an animal to periodically create a building
 * [Cause Incident](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Cause-Incident): Periodically triggers an ingame incident (eclipse, aurora, etc)
 * [Change Def if Not Unique](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Change-Def-if-Not-Unique): Swaps the animal for a different one if it is not the only existing one in the map
-* [Change Faction After Health Loss](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Change-Faction-After-Health-Loss): Makes an animal change its faction after a percentage of health loss
 * [Change Weather](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Change-Weather): Animal changes the map's weather when spawned
 * [Corpse Decayer](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Corpse-Decayer): Makes an animal detect nearby corpses and increase its hunger meter by decaying them, rotting them in the process
 * [Destroy This Item](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Destroy-This-Item): Can be used to allow the player to get rid of unwanted animal products that aren't otherwise easy to get rid of
