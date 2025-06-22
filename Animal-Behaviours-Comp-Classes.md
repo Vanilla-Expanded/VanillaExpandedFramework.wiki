@@ -5,6 +5,7 @@ The AnimalBehaviours module of the framework has A LOT of comp classes that can 
 * [Animal Resources On Caravan](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Animal-Resources-On-Caravan): Allows the animal to produce resources while being on a caravan, independently of what they produce on the map, and without need for pawn work (shearing, milking, etc).
 * [Apply Hediff When Bound](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Apply-Hediff-When-Bound): When a creature develops a bond with a colonist, apply a hediff to the creature. Optionally, do a Job if the bonded pawn dies.
 * [Asexual Reproduction](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Asexual-Reproduction): Animals that reproduce by either sporulation, strobilation or partition.
+* [Attach Effecter](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Attach-Effecter): Attaches an animated graphical effecter to an animal
 * [Auto Nutrition](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Auto-Nutrition): Makes an animal eat automatically without consuming anything visible to the player (ants, air, etc)
 * [Blink](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Blink): Animal changes position uncontrollably every X ticks. This behaviour only happens when the animal is iddle.
 * [Build Periodically](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Build-Periodically): Allows an animal to periodically create a building
