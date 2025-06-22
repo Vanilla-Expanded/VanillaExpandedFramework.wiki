@@ -8,17 +8,43 @@ The Vanilla Expanded Framework is a code library that adds some shared behaviour
 
 Right now, the Vanilla Expanded Framework has all these sub-libraries, which will be explained in detail in this Wiki:
 
-- VFE Core: defines code shared by the Vanilla Factions Expanded series of mods
-- [Item Processor](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Item-Processor-Basics): defines code for buildings that take 1 to 3 items as input and produce an output
-- [Multi Verb Combat Framework](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Multi-Verb-Combat-Framework) - MVCF: allows use of attack verbs on races, hediffs, equipment and more
+## VFE Core:
+
+Abilities:
+Aesthetic scaling:
+AI:
 - [Animal Behaviours](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Animal-Behaviours-Basics): defines code to add new behaviours to animals
+- [Apparels](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Apparel): defines code handling apparel
+- [Buildings](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Furniture-Basics): defines code to modify the behaviour of buildings
+- [Cooking](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Cuisine-Basics): defines code for cooking, brewing, plants and fishing mods
+Factions:
 - [Genes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Genes): defines code to add new behaviours to the genetics system added by the Biotech DLC
-- [Apparel](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Apparel): defines code handling apparel
-- [Cuisine](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Cuisine-Basics): defines code for cooking, brewing, plants and fishing mods
-- [Furniture](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Furniture-Basics): defines code shared by the Vanilla Furniture Expanded series of mods
-- [Plants](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Plants): defines code shared by the Vanilla Plants Expanded series of mods
-- [Custom Structure Generation](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Exporting-buildings) - KCSG: defines code used to generate custom structures. Can be used to generate quest sites, faction bases, biomes specific structures and world objects.
-- [PipeSystem](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/PipeSystem-basics): defines code used to create custom pipes net
+Graphics:
+Hediffs
+ItemProcessor
+Maps:
+Memes:
+OptionalFeatures
+Pawns
+Planet
+- [Plants](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Plants): defines code modifying the behaviour of plants
+Research
+Storyteller
+Sounds
+Things
+Weapons
+Weathers
+
+
+## [Multi Verb Combat Framework](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Multi-Verb-Combat-Framework) - MVCF: allows use of attack verbs on races, hediffs, equipment and more
+
+## [Custom Structure Generation](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Exporting-buildings) - KCSG: defines code used to generate custom structures. Can be used to generate quest sites, faction bases, biomes specific structures and world objects.
+
+## [PipeSystem](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/PipeSystem-basics): defines code used to create custom pipes net
+
+# Legacy, removed systems, and how to swap from them:
+
+- [Item Processor](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Item-Processor-Basics): defined code for buildings that took 1 to 3 items as input and produced an output. Obsoleted by the PipeSystem
 
 # How do I use the framework itself?
 
