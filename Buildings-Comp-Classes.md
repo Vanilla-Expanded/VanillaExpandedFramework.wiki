@@ -1,7 +1,7 @@
 The Furniture module of the framework has several comp classes that can be added to any Building to provide special behaviours:
 
 - [Bouncing Arrow](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Bouncing-Arrow): Displays a bouncing arrow over the building
-- [Configurable Spawner](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Configurable- Spawner): A slightly more configurable version of the base game spawner
+- [Configurable Spawner](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Configurable-Spawner): A slightly more configurable version of the base game spawner
 
 - CompProperties_SelectBuildingBehind: Adds a command button (called gizmos in the code) to the Building that allows the player to deselect it and select another building that is in the same tile. This is also done in the game by clicking in the same spot several times, so this class is mostly cosmetic. You can set via XML the button's graphic, text and description. For example, we use it with Vanilla Furniture Expanded - Art's holograms, where a button appears on hologram to select the underneath hologram base. [You can check an example here](https://github.com/juanosarg/VanillaFurnitureExpanded-Art/blob/0b22717329c2f261945d7568613970c68f28140b/1.2/Defs/ThingDefs_Buildings/Buildings_Holograms.xml#L133)
 
