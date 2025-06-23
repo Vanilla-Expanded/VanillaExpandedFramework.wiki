@@ -9,7 +9,7 @@ CompProperties_SelectBuildingBehind adds a command button to the Building that a
 
 # How do I use this code?
 
-It is a comp class, so you just add it in XML in the `<comps>` tag. For example, we use it with Vanilla Furniture Expanded - Art's holograms, where a button appears on hologram to select the underneath hologram base. [You can check an example here](https://github.com/juanosarg/VanillaFurnitureExpanded-Art/blob/0b22717329c2f261945d7568613970c68f28140b/1.2/Defs/ThingDefs_Buildings/Buildings_Holograms.xml#L133)
+It is a comp class, so you just add it in XML in the `<comps>` tag. For example, we use it with Vanilla Furniture Expanded - Art's holograms, where a button appears on hologram to select the underneath hologram base.
 
 ```xml
 <comps>
