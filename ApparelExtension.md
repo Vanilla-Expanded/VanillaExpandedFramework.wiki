@@ -1,6 +1,6 @@
 ApparelExtension adds a few new behaviours to apparel:
 
-```
+```c#
        public float? skillGainModifier;
        public List<WorkTags> workDisables;
        public List<SkillDef> skillDisables;
@@ -18,7 +18,7 @@ ApparelExtension adds a few new behaviours to apparel:
 
 PawnCapacityMinLevel is a container class:
 
-```
+```c#
        public class PawnCapacityMinLevel
        {
            public PawnCapacityDef capacity;
@@ -30,7 +30,7 @@ PawnCapacityMinLevel is a container class:
 
 Def extensions are added to the `<modExtensions>` tag of a ThingDef. For example, this is added to the jester outfit in VFE Medieval 2
 
-```
+```xml
        <modExtensions>
               <li Class="VEF.Apparels.ApparelExtension">
                      <skillGainModifier>0</skillGainModifier>
@@ -40,7 +40,7 @@ Def extensions are added to the `<modExtensions>` tag of a ThingDef. For example
 
 And this is the dame dress in the same mod:
 
-```
+```xml
        <modExtensions>
               <li Class="VEF.Apparels.ApparelExtension">
                      <workDisables>
