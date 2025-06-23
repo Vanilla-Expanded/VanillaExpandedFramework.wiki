@@ -4,13 +4,13 @@ LootableBuilding_Custom creates lootable buildings that don't use base game IOpe
 
 First of all, the thingClass of the building needs to be: 
 
-```
+```xml
        <thingClass>VEF.Buildings.LootableBuilding_Custom</thingClass>
 ```
 
 Secondly, you need a mod extension that tells the main class what to pop up when the building is opened. This mod extension is **LootableBuildingDetails**, which is the same as VEF.Buildings.LootableBuilding
 
-```
+```c#
     public bool randomFromContents = false;
     public IntRange totalRandomLoops = new IntRange(1, 1);
     public List<ThingAndCount> contents = null;
@@ -28,7 +28,7 @@ Secondly, you need a mod extension that tells the main class what to pop up when
 
 ThingAndCount is a container class:
 
-```
+```c#
 public class ThingAndCount
 {
     public ThingDef thing;
@@ -39,7 +39,7 @@ public class ThingAndCount
 # Please, I beg you, a crumb of example
 
 These are the chunks in Vanilla Quests Expanded - Cryptoforge:
-```
+```xml
 <modExtensions>
 	<li Class="VEF.Buildings.LootableBuildingDetails">
 		<contents>
