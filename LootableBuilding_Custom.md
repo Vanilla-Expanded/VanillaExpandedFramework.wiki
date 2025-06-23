@@ -19,6 +19,9 @@ Secondly, you need a mod extension that tells the main class what to pop up when
     public string gizmoTexture;
     public string gizmoText;
     public string gizmoDesc;
+    public string cancelLootingGizmoTexture;
+    public string cancelLootinggizmoText;
+    public string cancelLootinggizmoDesc;
     public string requiredMod = "";
     public string overlayTexture;
 ```
@@ -35,47 +38,23 @@ public class ThingAndCount
 
 # Please, I beg you, a crumb of example
 
-These are the lootable crates from our Quests mods:
-```
-<modExtensions>
-	<li Class="VEF.Buildings.LootableBuildingDetails">
-		<contents>
-			<li Name="BasicCarParts">
-				<thing>ComponentIndustrial</thing>
-				<count>8</count>
-			</li>
-		</contents>
-		<buildingLeft>VQED_EmptyMilitaryPallet</buildingLeft>
-	</li>
-</modExtensions>
-```
-
-Here is a more complex one with random contents:
-
+These are the chunks in Vanilla Quests Expanded - Cryptoforge:
 ```
 <modExtensions>
 	<li Class="VEF.Buildings.LootableBuildingDetails">
 		<contents>
 			<li>
-				<thing>VQED_Gun_Autopistol_Ancient</thing>
-				<count>1</count>
-			</li>
-			<li>
-				<thing>VQED_Gun_MachinePistol_Ancient</thing>
-				<count>1</count>
-			</li>
-			<li>
-				<thing>VQED_Gun_PumpShotgun_Ancient</thing>
-				<count>1</count>
-			</li>
-			<li>
-				<thing>VQED_Gun_LMG_Ancient</thing>
-				<count>1</count>
+				<thing>Steel</thing>
+				<count>15</count>
 			</li>
 		</contents>
-		<randomFromContents>true</randomFromContents>
-		<totalRandomLoops>1~1</totalRandomLoops>
-		<buildingLeft>VQED_EmptyAncientWeaponBox</buildingLeft>
+		<deconstructSound>Building_Deconstructed</deconstructSound>
+		<gizmoText>VQE_Scavenge</gizmoText>
+		<gizmoTexture>UI/ScavengeJunk_Gizmo</gizmoTexture>
+		<gizmoDesc>VQE_ScavengeDesc</gizmoDesc>
+		<cancelLootinggizmoDesc>VQE_CancelScavengeDesc</cancelLootinggizmoDesc>
+		<cancelLootinggizmoText>VQE_CancelScavenge</cancelLootinggizmoText>
+		<cancelLootingGizmoTexture>UI/Designators/Cancel</cancelLootingGizmoTexture>
 	</li>
 </modExtensions>
 ```
