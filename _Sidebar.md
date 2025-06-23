@@ -77,7 +77,7 @@
 
 # General Comp classes
 
-* [CompShieldBubble](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompShieldBubble)
+
 * [CompHediffGiver](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompHediffGiver)
 * [CompProperties_HomingProjectile](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Homing-Projectile)
 
