@@ -49,11 +49,6 @@ For examples of several Processdefs , you can check out [our VFE Medieval 2 mod 
      public string messageIfRainingWarning = "IP_ItRains";
      public string messageIfRaining = "IP_SpoiledDueToRain";
 
-     public bool isTemperatureAcceleratingProcess = false;          // This defines whether the process goes faster if temperature is in a given range.           UNIMPLEMENTED ATM
-     public float maxAccelerationTemp = 1f;
-     public float minAccelerationTemp = 0f;
-     public float accelerationFactor = 1f;
-
      // Variables handling ingredients and their handling
 
      public bool useIngredients = false;                             // Use ingredients. This refers to ingredients in base game (eg, those in a meal)
