@@ -9,4 +9,5 @@ The Apparel module of the framework has two comp classes that can be added to an
 
 They are all comp classes, so you just add them in XML in the `<comps>` tag of an appropiate hediff. Check any of the examples to see.
 
+Inside the framework, the namespace to access all the Apparels classes is "VEF.Apparels"
 
