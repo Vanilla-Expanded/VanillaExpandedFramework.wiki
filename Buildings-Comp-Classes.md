@@ -4,30 +4,14 @@ The Furniture module of the framework has several comp classes that can be added
 - [Configurable Spawner](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Configurable-Spawner): A slightly more configurable version of the base game spawner
 - [Custom Cause Hediff AoE](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Custom-Cause-Hediff-AoE): Roughly based off of CompCauseHediff_AoE, however it's changed to fit our needs, as well as making it possible to modify if further with subclasses
 - [Jammed Airlock](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Jammed-Airlock): Adds doors that need to be unjammed by colonists to be opened
-
+- [Random Building Graphic](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Random-Building-Graphic): Allows random building graphics, even for Graphic_Multi. 
 - [Select Building Behind](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Select-Building-Behind): Adds a command button (called gizmos in the code) to the Building that allows the player to deselect it and select another building that is in the same tile. 
+- [Spawn Other Building When Powered](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Spawn-Other-Building-When-Powered): A comp class to detect whether this Building is powered (and flicked ON) and then spawn a different Building on top of it.
 
-- [CompProperties_RandomBuildingGraphic](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Random-Building-Graphic): Allows random building graphics, even for Graphic_Multi. 
 
 - CompProperties_RockSpawner: This is just code for an auto-drill. It selects rocks from the biome it is in.
 
-- CompProperties_SpawnOtherBuildingWhenPowered: A comp class to detect whether this Building is powered (and flicked ON) and then spawn a different Building on top of it. If the first Building is flicked OFF, or runs out of power, or is moved away, the second Building despawns
 
-This second building needs to have:
-
-
-        <clearBuildingArea>false</clearBuildingArea>
-	<building>
-		<isEdifice>false</isEdifice>
-		<canPlaceOverWall>true</canPlaceOverWall>
-	</building>
-
-
-Or it will just delete the first one! Though maybe that's what you want, I won't judge
-
-We use this class with Vanilla Furniture Expanded - Art's holograms. The base spawns the hologram itself. The base has 0 Beauty, but the hologram has variable beauty (depending on quality). This allows us to create a building that only produces Beauty when powered, with very very low lag.
-
-Example of this code in use is [here](https://github.com/juanosarg/VanillaFurnitureExpanded-Art/blob/0b22717329c2f261945d7568613970c68f28140b/1.2/Defs/ThingDefs_Buildings/Buildings_Holograms.xml#L48)
 
 
 
