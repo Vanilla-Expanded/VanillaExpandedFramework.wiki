@@ -24,7 +24,7 @@ Second of all (the hard part), you need to make a C# class that inherits from th
     }
 ```
 
-Secondly, you need a mod extension that tells details to the main class what to pop up when the building is opened. This mod extension is **StudiableBuildingDetails**
+Thirdly, you need a mod extension that tells details to the main class what to pop up when the building is opened. This mod extension is **StudiableBuildingDetails**
 
 ```
     public ThingDef buildingLeft = null;
