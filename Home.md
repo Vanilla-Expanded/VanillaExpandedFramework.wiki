@@ -14,7 +14,6 @@ Right now, the Vanilla Expanded Framework has all these sub-libraries, which wil
 
 - Abilities
 - Aesthetic scaling
-- AI
 - [Animal Behaviours](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Animal-Behaviours-Basics): defines code to add new behaviours to animals
 - [Apparels](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Apparel): defines code handling apparel
 - [Buildings](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Buildings-Basics): defines code to modify the behaviour of buildings
