@@ -71,7 +71,6 @@
 * [Expandable projectiles](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Expandable-projectiles)
 * [Faction Def Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Faction-Def-Extension)
 * [Toggable patches](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Toggable-patches)
-* [Recipes Inheritance](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Recipes-Inheritance)
 * [Adding new backstories](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Adding-new-backstories-into-the-game)
 * [Spawning things on new generated maps](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Spawning-things-on-new-generated-maps)
 
