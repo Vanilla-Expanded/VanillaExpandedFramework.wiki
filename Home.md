@@ -50,7 +50,7 @@ Right now, the Vanilla Expanded Framework has all these sub-libraries, which wil
 
 # Legacy, removed systems, and how to swap from them:
 
-- [Item Processor](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Item-Processor-Basics): defined code for buildings that took 1 to 3 items as input and produced an output. Obsoleted by the PipeSystem
+- [Item Processor](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Item-Processor-Basics): defined code for buildings that took 1 to 3 items as input and produced an output. Obsoleted by the PipeSystem's [Advanced Resource Processors](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Advanced-Resource-Processor)
 
 # How do I use the framework itself?
 
