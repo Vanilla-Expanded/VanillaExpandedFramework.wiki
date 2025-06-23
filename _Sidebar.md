@@ -40,6 +40,8 @@
 * [Refill building with pipes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompProperties_RefillWithPipes)
 * [Pipe valve](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/PipeValve)
 * [Advanced Resource Processor](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Advanced-Resource-Processor)
+   * [CompAdvancedResourceProcessor](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompAdvancedResourceProcessor)
+   * [ProcessDef](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/ProcessDef)
 
 # Custom Structure Generation
 * [Update to KCSG 2.0](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Update-to-KCSG-version-2.0)
