@@ -39,6 +39,7 @@
 * [Resource trader](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompProperties_ResourceTrader)
 * [Refill building with pipes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompProperties_RefillWithPipes)
 * [Pipe valve](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/PipeValve)
+* [Advanced Resource Processor](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Advanced-Resource-Processor)
 
 # Custom Structure Generation
 * [Update to KCSG 2.0](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Update-to-KCSG-version-2.0)
