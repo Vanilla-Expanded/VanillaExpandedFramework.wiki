@@ -5,7 +5,7 @@ For an apparel (because this can be added to Pawns too!):
 
 You'll also need a comp class, VEF.Apparels.CompProperties_ShieldBubble:
 
-```
+```xml
 <li Class="VFECore.CompProperties_ShieldBubble">
 	<EnergyShieldRechargeRate>0.1</EnergyShieldRechargeRate>	<!-- Set the shield energy recharge rate -->
 	<EnergyShieldEnergyMax>100</EnergyShieldEnergyMax>	        <!-- Set the shield max energy -->
@@ -33,7 +33,7 @@ You'll also need a comp class, VEF.Apparels.CompProperties_ShieldBubble:
 
 It is a comp class, so you just add it in XML in the `<comps>` tag. For example, these are the shields for the Siegebreaker armors in Vanilla Armour Expanded:
 
-```
+```xml
 <comps>
 	<li Class="VEF.Apparels.CompProperties_ShieldBubble">
 		<compClass>VEF.Apparels.CompShieldBubble</compClass>
