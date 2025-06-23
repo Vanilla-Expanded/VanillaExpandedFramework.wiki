@@ -6,7 +6,7 @@ It is a comp class, so you just add it in XML in the `<comps>` tag of the appare
 
 ```
 <comps>
-	<li Class="VanillaApparelExpanded.CompProperties_SwitchApparel">
+	<li Class="VEF.Apparels.CompProperties_SwitchApparel">
 		<SwitchTo></SwitchTo>                   //ThingDef to switch to
 		<graphicPath></graphicPath>             //graphicPath for the gizmo icon (default is UI/Gizmo/Switch)		
 		<Label></Label>                         //description label for the gizmo
