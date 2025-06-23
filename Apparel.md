@@ -5,6 +5,7 @@ The Apparel module of the framework has several comp classes that can be added t
 * [Apparel hediffs](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompApparelHediffs): A list of hediffs that will be applied to a wearer and will be vanish as soon as the apparel with this comp is removed from the wearer.
 * [Camouflage](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Camouflage): Hostile pawns that wear this apparel will have their name hidden from the player, and they cannot be manually selected while on the map.
 * [Shield apparel](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Shield-apparel): Allows you to make defensive shields. Not in the sci-fi sense, but in the classical plank-of-wood defense sense
+* [Shield bubble](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Shield-bubble): Allows you to make sci-fi shields on apparel that protect against damage
 * [Switch Apparel](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Switch-Apparel): New Comp that allows switching between different apparels, but only if they have the same layers and bodypartgroups.
 
 # Def Extensions
