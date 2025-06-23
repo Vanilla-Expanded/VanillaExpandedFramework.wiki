@@ -16,9 +16,12 @@ Secondly, you need a mod extension that tells the main class what to pop up when
     public List<ThingAndCount> contents = null;
     public ThingDef buildingLeft = null;
     public SoundDef deconstructSound = null;
-    public string gizmoTexture;
-    public string gizmoText;
-    public string gizmoDesc;
+    public string gizmoTexture;                     //Ignored by this class
+    public string gizmoText;                        //Ignored by this class
+    public string gizmoDesc;                        //Ignored by this class
+    public string cancelLootingGizmoTexture;        //Ignored by this class
+    public string cancelLootinggizmoText;           //Ignored by this class
+    public string cancelLootinggizmoDesc;           //Ignored by this class
     public string requiredMod = "";
     public string overlayTexture;
 ```
