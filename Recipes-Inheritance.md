@@ -5,7 +5,7 @@ This is a new DefModExtension, that you can add to any Thing with the Building_W
 Here is the simplest example (from Vanilla Furniture Expanded Production):
 ```xml
 <modExtensions>
-  <li Class="RecipeInheritance.ThingDefExtension">
+  <li Class="VEF.Buildings.RecipeInheritanceExtension">
     <inheritRecipesFrom>
       <li>TableMachining</li>
     </inheritRecipesFrom>
@@ -23,7 +23,7 @@ Other xml tags you can use:
 Here is a more advanced example:
 ```xml
 <modExtensions>
-  <li Class="RecipeInheritance.ThingDefExtension">
+  <li Class="VEF.Buildings.RecipeInheritanceExtension">
     <inheritRecipesFrom>
       <li>FabricationBench</li>
     </inheritRecipesFrom>
@@ -48,3 +48,5 @@ You also need to add your work table to the list of the workgiver. Let's take th
   </value>
 </Operation>
 ```
+
+Alternatively, it can have its own WorkGiverDef
