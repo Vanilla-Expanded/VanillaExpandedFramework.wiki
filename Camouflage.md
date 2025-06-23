@@ -2,7 +2,7 @@ CompCamouflage makes hostile pawns that wear this apparel have their name hidden
 
 # How do I use this code?
 
-It is a comp class, so you just add ir in XML in the `<comps>` tag of an appropiate apparel. For example, this makes the ghillie suit in Vanilla Apparel Expanded work:
+It is a comp class, so you just add it in XML in the `<comps>` tag of an appropiate apparel. For example, this makes the ghillie suit in Vanilla Apparel Expanded work:
 
 ```
 <comps>
