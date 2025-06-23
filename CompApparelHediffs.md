@@ -1,6 +1,6 @@
 CompApparelHediffs allows you to define a list of hediffs that will be applied to a wearer and will be vanish as soon as the apparel with this comp is removed from the wearer. This allows the introduction of various kinds of wearable effects that affect the pawn. Example of usage:
 
-```
+```xml
 		<tickerType>Normal</tickerType>
 		<comps>
 			<li Class="VEF.Apparels.CompProperties_ApparelHediffs">
