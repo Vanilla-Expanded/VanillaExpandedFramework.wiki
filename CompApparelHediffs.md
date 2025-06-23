@@ -3,7 +3,7 @@ CompApparelHediffs allows you to define a list of hediffs that will be applied t
 ```
 		<tickerType>Normal</tickerType>
 		<comps>
-			<li Class="VFECore.CompProperties_ApparelHediffs">
+			<li Class="VEF.Apparels.CompProperties_ApparelHediffs">
 				<hediffDefnames>
 					<li>VFEV_BleedrateCrypto_20</li>
 				</hediffDefnames>
