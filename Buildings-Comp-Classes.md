@@ -5,11 +5,12 @@ The Furniture module of the framework has several comp classes that can be added
 - [Custom Cause Hediff AoE](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Custom-Cause-Hediff-AoE): Roughly based off of CompCauseHediff_AoE, however it's changed to fit our needs, as well as making it possible to modify if further with subclasses
 - [Jammed Airlock](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Jammed-Airlock): Adds doors that need to be unjammed by colonists to be opened
 - [Random Building Graphic](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Random-Building-Graphic): Allows random building graphics, even for Graphic_Multi. 
+- [Rock Spawner](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Rock-Spawner): Simple code for an auto-drill that just selects rocks from the biome it is in.
 - [Select Building Behind](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Select-Building-Behind): Adds a command button (called gizmos in the code) to the Building that allows the player to deselect it and select another building that is in the same tile. 
 - [Spawn Other Building When Powered](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Spawn-Other-Building-When-Powered): A comp class to detect whether this Building is powered (and flicked ON) and then spawn a different Building on top of it.
 
 
-- CompProperties_RockSpawner: This is just code for an auto-drill. It selects rocks from the biome it is in.
+
 
 
 
