@@ -1,6 +1,6 @@
 A new Hediff, Hediff_AcidBuildup, has been added to provide acid attacks that cause extra damage over time. This hediff can be applied to any DamageDef by referring to it by its defName, "VEF_AcidBuildup". This hediff will then create additional acid burns for a while.
 
-```
+```xml
         <DamageDef>
 		<defName>MM_AcidicBreath</defName>
 		<label>acidic breath</label>
@@ -32,7 +32,7 @@ You can either use it like shown above, or assign the AnimalBehaviours.Hediff_Ac
 
 To add the comp to make an animal immune to this just add:
 
-```
+```xml
 <comps>
 	<li Class="VEF.AnimalBehaviours.CompProperties_AcidImmunity">		
 	</li>			
