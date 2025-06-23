@@ -9,7 +9,7 @@
 * AI
 * [Animal Behaviours](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Animal-Behaviours-Basics)
 * [Apparels](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Apparel)
-* [Buildings](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Furniture-Basics)
+* [Buildings](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Buildings-Basics)
 * [Cooking](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Cuisine-Basics)
 * Factions
 * [Genes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Genes)
