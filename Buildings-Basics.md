@@ -1,8 +1,8 @@
 ![](https://i.imgur.com/KsQi4Wj.png)
 
-The furniture module includes code shared by the Vanilla Furniture Expanded series of mods:
+The buildings module includes code that affects, well... Buildings!
 
-* [Furniture Comp Classes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Furniture-Comp-Classes), several classes that can be accessed through XML to give certain behaviours to items
+* [Building Comp Classes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Furniture-Comp-Classes), several classes that can be accessed through XML to give certain behaviours to items
 * [Furniture Thought Classes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Furniture-Thought-Classes), several classes that add different Thoughts to pawns
 
 # How do I use this code?
