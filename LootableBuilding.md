@@ -4,13 +4,13 @@ LootableBuilding creates lootable buildings that use base game IOpenable interfa
 
 First of all, the thingClass of the building needs to be: 
 
-```
+```xml
        <thingClass>VEF.Buildings.LootableBuilding</thingClass>
 ```
 
 Secondly, you need a mod extension that tells the main class what to pop up when the building is opened. This mod extension is **LootableBuildingDetails**
 
-```
+```c#
     public bool randomFromContents = false;
     public IntRange totalRandomLoops = new IntRange(1, 1);
     public List<ThingAndCount> contents = null;
@@ -28,7 +28,7 @@ Secondly, you need a mod extension that tells the main class what to pop up when
 
 ThingAndCount is a container class:
 
-```
+```c#
 public class ThingAndCount
 {
     public ThingDef thing;
@@ -39,7 +39,7 @@ public class ThingAndCount
 # Please, I beg you, a crumb of example
 
 These are the lootable crates from our Quests mods:
-```
+```xml
 <modExtensions>
 	<li Class="VEF.Buildings.LootableBuildingDetails">
 		<contents>
@@ -55,7 +55,7 @@ These are the lootable crates from our Quests mods:
 
 Here is a more complex one with random contents:
 
-```
+```xml
 <modExtensions>
 	<li Class="VEF.Buildings.LootableBuildingDetails">
 		<contents>
