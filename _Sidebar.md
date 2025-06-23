@@ -6,7 +6,6 @@
 # Core
 * Abilities
 * Aesthetic scaling
-* AI
 * [Animal Behaviours](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Animal-Behaviours-Basics)
 * [Apparels](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Apparel)
 * [Buildings](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Buildings-Basics)
