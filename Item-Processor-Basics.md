@@ -8,7 +8,10 @@ We have removed Item Processor from the VE Framework, and swapped it for the Pip
 
 ## How do I swap?
 
-- Buildings no longer need a custom class.
+- Buildings no longer need a custom class. You can remove this, as the code isn't even there anymore:
+```
+<thingClass>ItemProcessor.Building_ItemProcessor</thingClass>
+```
 - Buildings need a comp. This was the case before, it's just a new comp now, PipeSystem.[CompProperties_AdvancedResourceProcessor](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompAdvancedResourceProcessor)
 - ItemAcceptedDef and CombinationDef are now gone, and instead there is a [ProcessDef](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/ProcessDef) that links everything together. Processes are linked through the aforementioned comp
 - The building needs:
