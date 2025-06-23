@@ -1,0 +1,40 @@
+The CompAdvancedResourceProcessor class is the heart of the Advanced Resource Processor code. You add it in XML to the comps tag of a Building, and you can define all its variables there. A lot of possible machine combinations are possible. We copy here all this code so it can serve as a reference.
+
+Note that all the values shown here are the defaults, and they are overriden by anything fed through XML, for example `<showBufferInfo>`false`</showBufferInfo>` would override the "true". 
+
+For an example of how to use all this, you can take a look at our [VFE Medieval 2 mod here](https://github.com/Vanilla-Expanded/VanillaFactionsExpanded-Medieval2/blob/2a203eb269b9356d4592f3e5d7e115a91f03281f/1.6/Defs/ThingDefs_Buildings/Buildings_MeadBarrel.xml#L36)
+´´´
+        // Show inspect string?
+public bool showBufferInfo = true;
+// Translation key:
+public string notWorkingKey;
+// All possible processes
+public List<ProcessDef> processes;
+// Sound when working
+public SoundDef soundAmbient; // TODO
+// TODO output cell
+// TODO input cell
+// Progress bar
+public bool showProgressBar = true;
+public Vector3 progressBarOffset = Vector3.zero;
+// Wastepack bar
+public bool showWastepackBar = true;
+public Vector3 wastepackBarOffset = Vector3.zero;
+public bool stopWhenWastepackFull = false;
+// Result icon
+public bool showResultItem = false;
+public Vector3 resultItemOffset = Vector3.zero;
+public Vector3 resultItemSize = new Vector3(0.5f, 1, 0.5f);
+// Time required to put item inside processor
+public int ticksToFill = 200;
+// Heat push
+public bool heatPushWhileWorking = false;
+// Image changing
+public string inProgressTexture="";
+public string finishedTexture="";
+
+       
+public bool hideSettings = true;
+
+public bool alwaysShowProgressBar = false;
+´´´
