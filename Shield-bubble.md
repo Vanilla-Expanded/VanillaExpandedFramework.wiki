@@ -1,6 +1,9 @@
 This allows you to create shields, defined as "a force field that protects against damage". If you want a regular shield, [we have those too](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Shield-apparel)!
 
-You'll need a comp class, VEF.Apparels.CompProperties_ShieldBubble:
+For an apparel (because this can be added to Pawns too!):
+- Add `<tickerType>Normal</tickerType>` to it's def
+
+You'll also need a comp class, VEF.Apparels.CompProperties_ShieldBubble:
 
 ```
        public float EnergyShieldEnergyMax = 0f;
