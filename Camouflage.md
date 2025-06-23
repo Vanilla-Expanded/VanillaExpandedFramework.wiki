@@ -4,7 +4,7 @@ CompCamouflage makes hostile pawns that wear this apparel have their name hidden
 
 It is a comp class, so you just add it in XML in the `<comps>` tag of an appropiate apparel. For example, this makes the ghillie suit in Vanilla Apparel Expanded work:
 
-```
+```xml
 <comps>
 	<li Class="VEF.Apparels.CompProperties_Camouflage">
 	</li>
