@@ -7,7 +7,7 @@ First of all, the ThingDef you want to be a shield needs to have
 
 You'll then also need a comp class, VEF.Apparels.CompProperties_Shield:
 
-```c
+```c#
         public List<string> shieldTags;
         public bool useDeflectMetalEffect;
         public List<BodyPartGroupDef> coveredBodyPartGroups;
