@@ -76,7 +76,7 @@
 * [Spawning things on new generated maps](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Spawning-things-on-new-generated-maps)
 
 # General Comp classes
-* [CompApparelHediffs](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompApparelHediffs)
+
 * [CompShieldBubble](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompShieldBubble)
 * [CompHediffGiver](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompHediffGiver)
 * [CompProperties_HomingProjectile](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Homing-Projectile)
