@@ -6,7 +6,7 @@ It is a comp class, so you just add ir in XML in the `<comps>` tag of an appropi
 
 ```
 <comps>
-	<li Class="VanillaApparelExpanded.CompProperties_Camouflage">
+	<li Class="VEF.Apparels.CompProperties_Camouflage">
 	</li>
 </comps>
 ```
