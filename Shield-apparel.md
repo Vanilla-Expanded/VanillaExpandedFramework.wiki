@@ -19,7 +19,7 @@ You'll then also need a comp class, VEF.Apparels.CompProperties_Shield:
 
 As mentioned above, you'll need both the thingClass tag, and the comp. For example, these are the shields in VFE Classical:
 
-```
+```xml
 <thingClass>VEF.Apparels.Apparel_Shield</thingClass>
 <comps>
 	<li Class="VEF.Apparels.CompProperties_Shield">
