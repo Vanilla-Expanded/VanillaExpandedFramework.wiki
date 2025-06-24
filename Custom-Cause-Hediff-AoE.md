@@ -32,6 +32,9 @@ CompProperties_CustomCauseHediff_AoE is roughly based off of CompProperties_Caus
          protected virtual bool LogWorksBothInsideAndOutsideFieldAreFalse => true;
 ```
 
+A PlaceWorker, PlaceWorker_CompCustomCauseHediff_AoE, will also handle showing the radius on placement.
+
+
 # How do I use this code?
 
 It is a comp class, so you just add it in XML in the `<comps>` tag. For example, this is the air purifier in VE Furniture - Spacer:
@@ -46,4 +49,12 @@ It is a comp class, so you just add it in XML in the `<comps>` tag. For example,
                   <worksOutside>false</worksOutside>
          </li>
 </comps>
+```
+
+You will also need its PlaceWorker:
+
+```xml
+<placeWorkers>
+      <li>VEF.Buildings.PlaceWorker_CompCustomCauseHediff_AoE</li>
+</placeWorkers>
 ```
