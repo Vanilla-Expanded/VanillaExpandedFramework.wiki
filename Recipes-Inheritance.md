@@ -1,3 +1,5 @@
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Buildings-Def-Mod-Extensions)
+
 This is a new DefModExtension, that you can add to any Thing with the Building_WorkTable class (or one that inherit from it). It will allow your Thing to inherit all the recipes (including modded ones) of the wanted other Building_WorkTable.
 
 # How to use this code?
