@@ -1,5 +1,7 @@
-CompDiseasesAfterPeriod makes an animal start getting hediffs after a period of time has passed. This is similar to the way vanilla RimWorld aging works: old pawns do not just die, they just start getting age related diseases. This comp however can be configured to be as lenient or as drastic as needed
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Animal-Behaviours-Comp-Classes)
 
+CompDiseasesAfterPeriod makes an animal start getting hediffs after a period of time has passed. This is similar to the way vanilla RimWorld aging works: old pawns do not just die, they just start getting age related diseases. This comp however can be configured to be as lenient or as drastic as needed
+```c#
         //A comp class that will apply a random hediff to the animal after timeToDieInTicks ticks.
        
         public int timeToApplyInTicks = 1000;
@@ -12,12 +14,12 @@ CompDiseasesAfterPeriod makes an animal start getting hediffs after a period of 
         at 20% the amount of time the first took. Why? To avoid players healing these diseases!
 
         public float percentageOfMaxToReapply = 0.8f;
-
+```
 # How do I use this code?
 
 It is a comp class, so you just add it in XML in the `<comps>` tag of the animal you want to be draftable. For example, this allows Awakened dryads to die after two years in VIE - Dryads
 
-```
+```xml
 <comps>
 	<li Class="VEF.AnimalBehaviours.CompProperties_DiseasesAfterPeriod">
 		<timeToApplyInTicks>7200000</timeToApplyInTicks>
