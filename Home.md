@@ -20,7 +20,7 @@ Right now, the Vanilla Expanded Framework has all these sub-libraries, which wil
 - [Cooking](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Cooking-Basics): defines code for cooking, brewing, plants and fishing mods
 - Factions
 - [Genes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Genes): defines code to add new behaviours to the genetics system added by the Biotech DLC
-- Graphics
+- [Graphics](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Graphics): defines code to modify the graphics of things in the game
 - Hediffs
 - Maps
 - Memes
