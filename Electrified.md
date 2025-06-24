@@ -1,17 +1,19 @@
-CompElectrified makes creatures recharge batteries nearby
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Animal-Behaviours-Comp-Classes)
 
+CompElectrified makes creatures recharge batteries nearby
+```c#
         //This comp class makes creatures recharge batteries nearby
 
         public int electroRate = 0;
         public int electroRadius = 0;
         public int electroChargeAmount = 1;
         public List<string> batteriesToAffect = null;
-
+```
 # How do I use this code?
 
 It is a comp class, so you just add it in XML in the `<comps>` tag. For example, this allows Tetraslugs in Alpha Animals to recharge batteries
 
-```
+```xml
 <comps>
 	<li Class="VEF.AnimalBehaviours.CompProperties_Electrified">
 		<electroRate>40</electroRate>
