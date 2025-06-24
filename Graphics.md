@@ -1,3 +1,5 @@
+![](https://i.imgur.com/Uhtxo0y.png)
+
 The Graphics module includes code that modifies the graphics of things in the game
 
 * [Graphics Classes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Graphics-Classes), several classes to modify the graphics of things in the game
