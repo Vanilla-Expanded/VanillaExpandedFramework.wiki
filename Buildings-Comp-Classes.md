@@ -1,3 +1,5 @@
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Buildings-Basics)
+
 The Furniture module of the framework has several comp classes that can be added to any Building to provide special behaviours:
 
 - [Bouncing Arrow](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Bouncing-Arrow): Displays a bouncing arrow over the building
