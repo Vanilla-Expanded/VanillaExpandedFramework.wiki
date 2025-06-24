@@ -2,6 +2,7 @@
 
 The Plants module includes code shared by the Vanilla Plants Expanded series of mods:
 
+* [Plants Classes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Plant-Classes), new varied plant classes
 * [Plants Def Extensions](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Plants-Def-Extensions), def extensions to give certain behaviours to plants
 
 # How do I use this code?
