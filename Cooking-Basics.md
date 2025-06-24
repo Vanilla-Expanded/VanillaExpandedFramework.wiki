@@ -6,7 +6,7 @@ Most of the code in the cuisine mods (Cooking, Brewing, Plants and Fishing) is v
 * [Cooking Def Mod Extensions](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Cooking-Def-Mod-Extensions), def extensions that can be accessed through XML to give certain behaviours to items
 * [Hediff causing Thought](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Hediff-causing-Thought), a system to make ingredients produce a thought, and then that thought immediately cause a hediff in the pawn
 * [Hediff while having Thought](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Hediff-while-having-Thought), a Hediff comp class that checks the pawn every 10 seconds to see if it has a Thought, and when the Thought ends, destroys the Hediff
-* [Cuisine Graphic Classes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Cuisine-Graphic-Classes): custom graphic classes for different purposes
+* [Cooking Graphic Classes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Cooking -Graphic-Classes): custom graphic classes for different purposes
 
 # How do I use this code?
 
