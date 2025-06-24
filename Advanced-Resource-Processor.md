@@ -7,7 +7,7 @@ Advanced Resource Processors are machines (Buildings) that can take some inputs 
 ## What do I need to use this code?
 
 - Buildings need a comp. this comp is PipeSystem.[CompProperties_AdvancedResourceProcessor](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompAdvancedResourceProcessor)
-- You need to add [ProcessDefs](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/ProcessDef)that define the processes. Processes are linked through the aforementioned comp
+- You need to add [ProcessDefs](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/ProcessDef) that define the processes, which is how the recipes of this system are called. Processes are linked through the aforementioned comp.
 - The building needs:
 ```
 <inspectorTabs>
