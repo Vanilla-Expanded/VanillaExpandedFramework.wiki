@@ -1,3 +1,5 @@
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Buildings-Basics)
+
 The Buildings module adds several def mod extensions:
 
 * [Recipe Inheritance](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Recipes-Inheritance): Allows a building to inherit recipes from another building
