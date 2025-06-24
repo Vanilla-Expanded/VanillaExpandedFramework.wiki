@@ -17,7 +17,7 @@ If you aren't sure if the def ALREADY has an extension (for example, if you thin
 
 For example, this makes Barley in Vanilla Plants Expanded - More Plants to produce flour and hay
 
-```
+```xml
 <modExtensions>
 	<li Class="VEF.Plants.DualCropExtension">
 		<secondaryOutput>Hay</secondaryOutput>
