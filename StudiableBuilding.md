@@ -1,3 +1,5 @@
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Buildings-Classes)
+
 StudiableBuilding creates buildings that colonists can approach, study for a while, and produce an effect of some kind
 
 # How do I use this code?
