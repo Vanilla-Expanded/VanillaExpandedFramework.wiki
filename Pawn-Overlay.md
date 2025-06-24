@@ -1,12 +1,14 @@
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Animal-Behaviours-Comp-Classes)
+
 CompPawnOverlay is a comp class that allows you to add graphical overlays to any pawn, providing an easy way to add very, VERY low lag animations and effects. The overlays move with the pawn and can be made to have different facings.
-
+```c#
        public List<GraphicData> graphicElements;
-
+```
 # How do I use this code?
 
 It is a comp class, so you just add it in XML in the `<comps>` tag. For example, this code adds the graphical overlays to the Svarog in Bastyon
 
-```
+```xml
 <li Class="VEF.AnimalBehaviours.CompProperties_PawnOverlay">
       <graphicElements>
              <!--========== Layer One Graphics ==========-->
