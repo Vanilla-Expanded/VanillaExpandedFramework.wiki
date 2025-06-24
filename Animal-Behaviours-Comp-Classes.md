@@ -1,3 +1,5 @@
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Animal-Behaviours-Basics)
+
 The AnimalBehaviours module of the framework has A LOT of comp classes that can be added to any animal to provide special behaviours:
 
 * [Acid Attacks and Acid Immunity](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Acid-Attacks-and-Acid-Immunity): A type of attack that causes damage over time, as well as a comp class to make animals immune to it.
