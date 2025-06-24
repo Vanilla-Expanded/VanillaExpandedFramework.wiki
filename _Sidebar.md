@@ -86,8 +86,8 @@
 * [WeatherEffectsExtension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/WeatherEffectsExtension)
 * [ThingDefExtension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/ThingDefExtension)
 * [Stuff commonality extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Stuff-commonality-extension)
-* [Biome extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Biome-extension)
 
 # Deprecated
 * [ExcludeFromQuestsExtension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/ExcludeFromQuestsExtension)
 * [Item Processor](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Item-Processor-Basics)
+* [Biome extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Biome-extension)
