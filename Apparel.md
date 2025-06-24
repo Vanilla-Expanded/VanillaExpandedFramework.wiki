@@ -1,3 +1,5 @@
+![](https://i.imgur.com/aXPW0MQ.png)
+
 # Comp classes
 
 The Apparel module of the framework has several comp classes that can be added to any apparel item to provide special behaviours:
