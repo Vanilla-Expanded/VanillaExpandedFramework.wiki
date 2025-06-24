@@ -14,6 +14,7 @@ We provide a few comps to add to terrains. They go in the `<terrainComps>` tag o
 * [Mote Spawner](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Active-Terrain-Mote-Spawner)
 * [Power Trader](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Active-Terrain-Power-Trader)
 * [Self Clean](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Active-Terrain-Self-Clean)
+* [Temp Control](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Active-Terrain-Temp-Control)
 
 # How do I use this code?
 
