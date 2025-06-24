@@ -10,7 +10,7 @@ The Vanilla Expanded Framework is a code library that adds some shared behaviour
 
 Right now, the Vanilla Expanded Framework has all these sub-libraries, which will be explained in detail in this Wiki:
 
-## VFE Core:
+## Framework Core:
 
 - Abilities
 - Aesthetic scaling
