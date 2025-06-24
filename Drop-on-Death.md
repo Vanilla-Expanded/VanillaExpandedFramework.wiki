@@ -1,5 +1,7 @@
-CompDropOnDeath is a comp class that makes an animal drop a resource on death, with a configurable drop chance. It is also customizable to produce a random item.
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Animal-Behaviours-Comp-Classes)
 
+CompDropOnDeath is a comp class that makes an animal drop a resource on death, with a configurable drop chance. It is also customizable to produce a random item.
+```c#
         //CompDropOnDeath makes an animal drop a resource when killed
 
         public int resourceAmount = 1;
@@ -10,7 +12,7 @@ CompDropOnDeath is a comp class that makes an animal drop a resource on death, w
 
         public bool isRandom = false;
         public List<string> randomItems = null;
-
+```
 # How do I use this code?
 
 It is a comp class, so you just add it in XML in the `<comps>` tag.
@@ -19,7 +21,7 @@ You will ALSO need to add a DeathActionWorker, or the comp class by itself won't
 
 For example, this allows an Agaripawn to sometimes drop agarilux mushrooms on death
 
-```
+```xml
 <comps>
 	<li Class="VEF.AnimalBehaviours.CompProperties_DropOnDeath">
 		<resourceDef>AA_AgariluxRawFungus</resourceDef>
@@ -30,7 +32,7 @@ For example, this allows an Agaripawn to sometimes drop agarilux mushrooms on de
 ```
 
 It also needs 
-```
+```xml
 <deathAction>
 	<workerClass>VEF.AnimalBehaviours.DeathActionWorker_DropOnDeath</workerClass>
 </deathAction>
