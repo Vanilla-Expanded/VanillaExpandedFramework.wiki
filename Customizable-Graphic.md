@@ -1,3 +1,5 @@
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Buildings-Comp-Classes)
+
 CompProperties_CustomizableGraphic allows the building graphic to be customizable via menu
 
 ```c#
