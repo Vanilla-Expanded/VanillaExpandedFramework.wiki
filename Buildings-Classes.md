@@ -1,3 +1,5 @@
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Buildings-Basics)
+
 The Buildings module of Vanilla Expanded Framework adds several classes inheriting from the base game Building class:
 
 * [LootableBuilding](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/LootableBuilding): creates lootable buildings that use base game IOpenable interface, which automatically handles the gizmo, the workgivers, the jobdrivers, etc 
