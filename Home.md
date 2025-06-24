@@ -23,7 +23,7 @@ Right now, the Vanilla Expanded Framework has all these sub-libraries, which wil
 - [Graphics](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Graphics): defines code to modify the graphics of things in the game
 - Hediffs
 - Maps
-- Memes
+- [Memes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Memes): defines code to add new behaviours to the ideoligion system added by the Ideology DLC
 - OptionalFeatures
 - Pawns
 - Planet
