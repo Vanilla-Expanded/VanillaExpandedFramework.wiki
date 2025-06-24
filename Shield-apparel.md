@@ -1,3 +1,5 @@
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Apparel)
+
 This allows you to create shields, defined as "a piece of armor made of rigid material and strapped to the arm or carried in the hand for protection against hurled or thrusted weapons". If you want a sci-fi, stops-ranged-weapons-via-magic shield, [we have those too](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Shield-bubble)!
 
 First of all, the ThingDef you want to be a shield needs to have
