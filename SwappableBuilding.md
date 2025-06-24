@@ -1,3 +1,5 @@
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Buildings-Classes)
+
 SwappableBuilding creates buildings that can be swapped for another via code
 
 # How do I use this code?
