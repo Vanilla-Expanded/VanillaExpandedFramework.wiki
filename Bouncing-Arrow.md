@@ -1,3 +1,5 @@
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Buildings-Comp-Classes)
+
 CompProperties_BouncingArrow just displays a bouncing white arrow over a building. We use these in Vanilla Quests Expanded mods to display quest items in quest maps (for example lootables) so they are more easily seen by the player
 
 ```c#
