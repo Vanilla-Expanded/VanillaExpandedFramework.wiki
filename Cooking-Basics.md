@@ -3,6 +3,7 @@
 Most of the code in the cuisine mods (Cooking, Brewing, Plants and Fishing) is very specific to the mods, so we haven't included it in the framework, but there are a bunch of things that we think could be useful for other people:
 
 * [Cooking Comp Classes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Cooking-Comp-Classes), several classes that can be accessed through XML to give certain behaviours to items
+* [Cooking Def Mod Extensions](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Cooking-Def-Mod-Extensions), def extensions that can be accessed through XML to give certain behaviours to items
 * [Hediff causing Thought](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Hediff-causing-Thought), a system to make ingredients produce a thought, and then that thought immediately cause a hediff in the pawn
 * [Hediff while having Thought](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Hediff-while-having-Thought), a Hediff comp class that checks the pawn every 10 seconds to see if it has a Thought, and when the Thought ends, destroys the Hediff
 * [Cuisine Graphic Classes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Cuisine-Graphic-Classes): custom graphic classes for different purposes
