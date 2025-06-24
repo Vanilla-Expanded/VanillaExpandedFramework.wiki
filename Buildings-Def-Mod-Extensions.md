@@ -2,8 +2,12 @@
 
 The Buildings module adds several def mod extensions:
 
-* [Recipe Inheritance](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Recipes-Inheritance): Allows a building to inherit recipes from another building
 * [Facility Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Facility-Extension): At the moment, just allows you to tweak the way some linkables link to each other
+* [Lootable Building Details](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/LootableBuilding): Used by LootableBuilding
+* [Recipe Inheritance](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Recipes-Inheritance): Allows a building to inherit recipes from another building
+* [Show Blueprint Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Show-Blueprint-Extension): showd a building's blueprint when it is in ghost (placement) mode
+* [Studiable Building Details](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/StudiableBuilding): Used by StudiableBuilding
+* [Swappable Building Details](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Swappable Building): Used by SwappableBuilding
 
 # How do I use this code?
 
