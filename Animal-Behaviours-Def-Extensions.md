@@ -1,3 +1,5 @@
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Animal-Behaviours-Basics)
+
 The AnimalBehaviours module of Vanilla Expanded Framework adds two Def Extensions:
 
 **AnimalStatExtension**: This def extension allows you to add new entries to the animal stats that appear in the animal info panel (the one that gives you the amounts of meat they produce, their lifespan, etc).
