@@ -1,5 +1,7 @@
-CompEatWeirdFood forks the whole vanilla animal eating classes so the animal can eat whatever you choose.
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Animal-Behaviours-Comp-Classes)
 
+CompEatWeirdFood forks the whole vanilla animal eating classes so the animal can eat whatever you choose.
+```c#
         //Makes the animal have customizable eating habits
 
         //A list of defNames the animal can eat. Note that they can not exist, making it possible for you
@@ -39,14 +41,14 @@ CompEatWeirdFood forks the whole vanilla animal eating classes so the animal can
 
         //This is just for No Water No Life compatibility
         public bool needsWater = true;
-
+```
 # How do I use this code?
 
-**Important**: you need to set the animals <thinkTreeMain> tag to VEF_AnimalWeirdEater, otherwise all this won't work AT ALL.
+**Important**: you need to set the animals `<thinkTreeMain>` tag to VEF_AnimalWeirdEater, otherwise all this won't work AT ALL.
 
 It is a comp class, so you just add it in XML in the `<comps>` tag. For example, this allows the Angel Moth in Alpha Animals to eat clothes (including vanilla clothing and Vanilla Apparel Expanded) and if none are found, eat grass and tall grass.
 
-```
+```xml
 <comps>		
 	<li Class="VEF.AnimalBehaviours.CompProperties_EatWeirdFood">
 		<customThingToEat>
