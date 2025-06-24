@@ -1,3 +1,5 @@
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Buildings-Comp-Classes)
+
 CompProperties_ConfigurableSpawner is a slightly more configurable version of the base game spawner
 
 ```c#
