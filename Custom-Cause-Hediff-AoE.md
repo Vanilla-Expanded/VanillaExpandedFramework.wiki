@@ -1,3 +1,5 @@
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Buildings-Comp-Classes)
+
 CompProperties_CustomCauseHediff_AoE is roughly based off of CompProperties_CauseHediff_AoE, however it's changed to fit our needs, as well as making it possible to modify if further with subclasses
 
 ```c#
