@@ -3,6 +3,7 @@
 The Buildings module adds several def mod extensions:
 
 * [Recipe Inheritance](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Recipes-Inheritance): Allows a building to inherit recipes from another building
+* [Facility Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Facility-Extension): At the moment, just allows you to tweak the way some linkables link to each other
 
 # How do I use this code?
 
