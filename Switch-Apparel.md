@@ -1,3 +1,5 @@
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Apparel)
+
 CompSwitchApparel allows switching between different apparels, but only if they have the same layers and bodypartgroups.
 
 # How do I use this code?
