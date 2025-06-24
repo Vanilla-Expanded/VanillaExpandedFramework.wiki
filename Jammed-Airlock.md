@@ -1,3 +1,5 @@
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Buildings-Comp-Classes)
+
 CompProperties_JammedAirlock adds doors that are initially impassable and need to be unlocked by a colonist to be usable
 
 ```c#
