@@ -1,3 +1,5 @@
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Animal-Behaviours-Comp-Classes)
+
 CompDieAfterPeriod is a comp class that is added to an animal and creates a counter that kills the animal when it reaches a configurable amount. This method has the advantage of making animals that actually DIE when you want, since the game just makes them accumulate diseases but doesn't kill them of old age.
 ```c#
         //A pretty simple comp class that will kill the animal after timeToDieInTicks ticks.
