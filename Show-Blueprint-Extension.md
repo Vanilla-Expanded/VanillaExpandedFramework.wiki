@@ -8,7 +8,7 @@ public bool showBlueprintInGhostMode = true;
 
 # How to use this code?
 
-It is a comp class, so you just add it in XML in the `<comps>` tag. For example, this is the factories in VFE Mechanoids
+It is a def extension, so you just add it in XML in the `<modExtensions>` tag. For example, this is the factories in VFE Mechanoids
 
 ```xml
 <modExtensions>
