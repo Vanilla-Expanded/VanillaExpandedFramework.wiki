@@ -9,7 +9,7 @@ The AnimalBehaviours module of Vanilla Expanded Framework adds two death action 
 
 Under the race tag of the ThingDef of an animal, you add:
 
-```
+```xml
 <deathAction>
 	<workerClass>ClassGoesHere</workerClass>
 </deathAction>
