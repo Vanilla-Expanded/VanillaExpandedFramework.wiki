@@ -2,7 +2,9 @@
 
 The Buildings module of the Framework adds several PlaceWorker classes:
 
-- [Attach to Wall Multicell](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Attach-to-Wall-Multicell): To add buildings that need all their cells attached to the wall
+- [Attach to Wall Multicell](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Attach-to-Wall-Multicell): to add buildings that need all their cells attached to the wall
+- [Custom Cause Hediff AoE](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Custom-Cause-Hediff-AoE): used by CompProperties_CustomCauseHediff_AoE 
+- [On Wall](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/PlaceWorker-On-Wall): to make a building that needs to be on a wall, without needing necessarily to be a wall attachment such as wall lights
 
 # How do I use this code?
 
