@@ -1,3 +1,5 @@
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Animal-Behaviours-Basics)
+
 The AnimalBehaviours module of Vanilla Expanded Framework adds two death action classes:
 
 * DeathActionWorker_DropOnDeath: used by [CompDropOnDeath](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Drop-on-Death), explained there
