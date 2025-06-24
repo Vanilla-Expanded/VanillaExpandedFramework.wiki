@@ -1,3 +1,5 @@
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Buildings-Comp-Classes)
+
 CompProperties_RockSpawner is simple code for an auto-drill that just selects rocks from the biome it is in.
 
 ```c#
