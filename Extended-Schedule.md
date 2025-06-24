@@ -17,7 +17,7 @@ It is a comp class, so you just add it in XML in the `<comps>` tag. For example 
 
 ```xml
 <comps>
-        <li Class="VFECore.CompProperties_ScheduleExtended">
+        <li Class="VEF.Buildings.CompProperties_ScheduleExtended">
                 <minLight>0</minLight>
                 <maxLight>0.5</maxLight>
                 <offMessage>Off due to sufficient sunlight.</offMessage>
