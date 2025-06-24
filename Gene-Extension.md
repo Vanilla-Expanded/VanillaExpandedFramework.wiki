@@ -1,3 +1,5 @@
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Genes)
+
 GeneExtension is the main way to add custom behaviours to genes. You can use any number of customizations simply by setting XML fields on the extension:
 
 * **Gene Backgrounds**: backgroundPathEndogenes and backgroundPathXenogenes change the background image of a gene. They are a string with the image path you want.
