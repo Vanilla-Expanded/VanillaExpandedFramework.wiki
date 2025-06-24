@@ -8,6 +8,7 @@ The Furniture module of the framework has several comp classes that can be added
 - [Customizable Graphic](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Customizable-Graphic): Allows the building graphic to be customizable via menu
 - [Extended Schedule](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Extended-Schedule): A more configurable version of base game's CompSchedule
 - [Jammed Airlock](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Jammed-Airlock): Adds doors that need to be unjammed by colonists to be opened
+- [Mountable on Wall](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Mountable-on-Wall): Adds buildings that need to be over a wall, without them needing to be wall attachments like wall lights
 - [Random Building Graphic](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Random-Building-Graphic): Allows random building graphics, even for Graphic_Multi. 
 - [Rock Spawner](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Rock-Spawner): Simple code for an auto-drill that just selects rocks from the biome it is in.
 - [Select Building Behind](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Select-Building-Behind): Adds a command button (called gizmos in the code) to the Building that allows the player to deselect it and select another building that is in the same tile. 
