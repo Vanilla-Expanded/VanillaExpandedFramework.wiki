@@ -4,7 +4,7 @@ The AnimalBehaviours module of Vanilla Expanded Framework adds two Def Extension
 
 **AnimalStatExtension**: This def extension allows you to add new entries to the animal stats that appear in the animal info panel (the one that gives you the amounts of meat they produce, their lifespan, etc).
 
-```
+```c#
 public class AnimalStatExtension : DefModExtension
     {
         public List<string> statToAdd = null;
@@ -15,7 +15,7 @@ public class AnimalStatExtension : DefModExtension
 
 It also allows you to put an image of an animal in its info card
 
-```
+```c#
         public bool showImageInInfoCard = false;
         public string ImageToShowInInfoCard = "UI/EmptyImage";
 ```
@@ -23,7 +23,7 @@ Image is recommended to be 300 x 300 px and have a transparent background.
 
 **ExtendedRaceProperties**: This def extension makes animals Diurnal (default), Nocturnal or Crepuscular.
 
-```
+```c#
         public BodyClock bodyClock; //(values can be Diurnal (default), Nocturnal or Crepuscular 
 ```
 
@@ -36,7 +36,7 @@ If you aren't sure if the def ALREADY has an extension (for example, if you thin
 
 As an example of the first def extension, AnimalStatExtension, the Lernaean Hydra in Magical menagerie uses this to display details about its roles and ranged abilities. All entries point to translateable strings in Languages/English/Keyed/Misc_Gameplay.xml
 
-```
+```xml
 <modExtensions>
 	<li Class="VEF.AnimalBehaviours.AnimalStatExtension">			
 		<statToAdd>
@@ -59,7 +59,7 @@ As an example of the first def extension, AnimalStatExtension, the Lernaean Hydr
 ```
 As an example of the second def extension, ExtendedRaceProperties, this patch makes the Nightram in Alpha Animals nocturnal
 
-```
+```xml
     <Operation Class="PatchOperationAddModExtension">
         <xpath>/Defs/ThingDef[defName="AA_NightRam"]</xpath>
         <value>
