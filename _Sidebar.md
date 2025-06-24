@@ -12,7 +12,7 @@
 * [Cooking](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Cooking-Basics)
 * Factions
 * [Genes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Genes)
-* Graphics
+* [Graphics](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Graphics)
 * Hediffs
 * Maps
 * Memes
