@@ -64,7 +64,7 @@
 * [Examples](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Examples)
 * [Testing](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/MVCF:-Testing)
 
-
+<!--
 # VFE Core
 * [QuestNode_GetFaction](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/QuestNode_GetFaction)
 * [Expandable projectiles](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Expandable-projectiles)
@@ -86,7 +86,7 @@
 * [WeatherEffectsExtension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/WeatherEffectsExtension)
 * [ThingDefExtension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/ThingDefExtension)
 * [Stuff commonality extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Stuff-commonality-extension)
-
+-->
 # Deprecated
 * [ExcludeFromQuestsExtension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/ExcludeFromQuestsExtension)
 * [Item Processor](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Item-Processor-Basics)
