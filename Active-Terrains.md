@@ -12,6 +12,7 @@ We provide a few comps to add to terrains. They go in the `<terrainComps>` tag o
 * [Healer](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Active-Terrain-Healer)
 * [Heat Push](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Active-Terrain-Heat-Push)
 * [Mote Spawner](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Active-Terrain-Mote-Spawner)
+* [Power Trader](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Active-Terrain-Power-Trader)
 * [Self Clean](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Active-Terrain-Self-Clean)
 
 # How do I use this code?
