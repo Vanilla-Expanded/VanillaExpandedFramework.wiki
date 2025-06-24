@@ -1,3 +1,5 @@
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Genes)
+
 ConditionalStatAffecters allow a gene to apply a stat modifier when certain conditions are met, such as "under sunlight". The Framework adds a bunch of new ConditionalStatAffecters: 
 
 * **ConditionalStatAffecter_AnyLightSensitivity**: Stats are modified if the subject is in light above 0.11
@@ -10,13 +12,14 @@ ConditionalStatAffecters allow a gene to apply a stat modifier when certain cond
 * **ConditionalStatAffecter_InLight**: Stats are modified if the subject is in light above 0.5
 * **ConditionalStatAffecter_InPain**: Stats are modified if the subject is in any pain
 * **ConditionalStatAffecter_InPollution**: Stats are modified if the subject is in a polluted tile
+* **ConditionalStatAffecter_InSpace**: Stats are modified if the subject is in a space biome
+* **ConditionalStatAffecter_InVacuum**: Stats are modified if the subject is in vacuum
 * **ConditionalStatAffecter_NoSunlight**: Stats are modified if the subject is in a tile that is NOT under direct sunlight
+* **ConditionalStatAffecter_NotInSpace**: Stats are modified if the subject is NOT in a space biome
 * **ConditionalStatAffecter_Outdoors**: Stats are modified if the subject is outdoors (unroofed tile)
 * **ConditionalStatAffecter_OutsideColonyMap**: Stats are modified if the subject is in a map that is not a player base
 * **ConditionalStatAffecter_OverFortyDegrees**: Stats are modified if the subject is in an environment with a temperature above 40ºC
 * **ConditionalStatAffecter_Water**: Stats are modified if the subject is in a terrain that is water
-
-
 
 # How do I use this code?
 
@@ -25,14 +28,11 @@ You'll add these with the conditionalStatAffecters tag in a GeneDef:
 ```
 <GeneDef>
 	<conditionalStatAffecters>	
-		<li Class="VanillaGenesExpanded.ConditionalStatAffecter_Water">
+		<li Class="VEF.Genes.ConditionalStatAffecter_Water">
 			<statFactors>
 				<MoveSpeed>3</MoveSpeed>				
 			</statFactors>
 		</li>
 	</conditionalStatAffecters>
-        .
-        .
-        .
 </GeneDef>
 ```
