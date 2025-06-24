@@ -7,6 +7,7 @@ Most of the code in the cuisine mods (Cooking, Brewing, Plants and Fishing) is v
 * [Hediff causing Thought](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Hediff-causing-Thought), a system to make ingredients produce a thought, and then that thought immediately cause a hediff in the pawn
 * [Hediff while having Thought](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Hediff-while-having-Thought), a Hediff comp class that checks the pawn every 10 seconds to see if it has a Thought, and when the Thought ends, destroys the Hediff
 * [Cooking Graphic Classes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Cooking-Graphic-Classes): custom graphic classes for different purposes
+* [Cooking Ingredient Value Getters](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Cooking-Ingredient-Value-Getters): classes to inform the game how much of each item is needed on a recipe
 
 # How do I use this code?
 
