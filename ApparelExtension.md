@@ -1,3 +1,5 @@
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Apparel)
+
 ApparelExtension adds a few new behaviours to apparel:
 
 ```c#
