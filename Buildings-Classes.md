@@ -6,3 +6,11 @@ The Buildings module of Vanilla Expanded Framework adds several classes inheriti
 * [LootableBuilding_Custom](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/LootableBuilding_Custom): creates lootable buildings that don't use base game IOpenable interface
 * [StudiableBuilding](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/StudiableBuilding): creates buildings that colonists can investigate and study
 * [SwappableBuilding](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/SwappableBuilding): creates buildings that can be swapped via code into another building
+
+# How do I use this code?
+
+Classes can just be specified by placing it in the `<thingClass>` tag of the ThingDef:
+
+```xml
+<thingClass>VEF.Buildings.LootableBuilding</thingClass>
+```
