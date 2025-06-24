@@ -41,9 +41,13 @@ Secondly, you'll need to make a list of ingredients and their offset in an image
 
 And here is an image of the item's folder:
 
-![](https://i.imgur.com/BWDUS4O.png)
+![](https://i.imgur.com/Uhtxo0y.png)
 
-I resized the window so that you can see groups of threes. If you don't make a VEF.Graphics.GraphicOffsets, the image chosen for the item will always be the first group. As specified in the example above, the value field for RawCorn is 3, so if the ingredients contain corn, the game will choose the third group (remember, count starts at 0!), so these:
+I marked them so that you can see groups of threes. 
+
+![](https://i.imgur.com/vyE4GF2.png)
+
+If you don't make a VEF.Graphics.GraphicOffsets, the image chosen for the item will always be the first group. As specified in the example above, the value field for RawCorn is 3, so if the ingredients contain corn, the game will choose the third group (remember, count starts at 0!), so these:
 
 ![](https://i.imgur.com/jsp5mJE.png)
 
