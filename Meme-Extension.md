@@ -2,7 +2,7 @@
 
 ExtendedMemeProperties is the def extension that provides new meme behaviours
 
-```cs
+```c#
     //Used to make a meme only be choosable for a certain structure
     public string neededMeme;
 
