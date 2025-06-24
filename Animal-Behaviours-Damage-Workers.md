@@ -16,7 +16,7 @@ First of all, remember that you'll need to create a new ToolCapacityDef as well 
 
 Damage Workers must be added as a custom class of the desired DamageDef. For example, the Xiezhi in Magical menagerie uses this DamageDef to cause extra damage to Pirates:
 
-```
+```xml
 <DamageDef>
 	<defName>MM_ExtraDamageToPiratesHorn</defName>
 	<label>horn of justice</label>
