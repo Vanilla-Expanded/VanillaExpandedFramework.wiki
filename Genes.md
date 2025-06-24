@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/XhXVDao.png)
 
-The Genes part of the Vanilla Expanded Framework includes a lot of classes that add functionality to the genetics system added with the Biotech DLC.
+The Genes module of the Vanilla Expanded Framework includes a lot of classes that add functionality to the genetics system added with the Biotech DLC.
 
 * [Gene Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Gene-Extension), the main way modders have to add new functionality to genes
 * [Gene HediffComps](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Gene-HediffComps), several comps that are added to hediffs, related to genes
@@ -10,4 +10,4 @@ The Genes part of the Vanilla Expanded Framework includes a lot of classes that 
 
 Read each of the sections for details.
 
-Inside the framework, the namespace to access all the Animal Behaviours classes is "VanillaGenesExpanded".
+Inside the framework, the namespace to access all the Genes classes is "**VEF.Genes**".
