@@ -100,6 +100,8 @@ GeneExtension is the main way to add custom behaviours to genes. You can use any
 
         public List<GeneDef> applySkinColorWithGenes;
 
+        public float? bodyScaleFactor, headScaleFactor;
+
     }
 ```
 # How do I use this code?
@@ -113,7 +115,7 @@ It will also move the gene graphic of the addon by (0.01, 0.2, -0.7) if the pawn
 
 ```xml
 <modExtensions>
-	<li Class="VanillaGenesExpanded.GeneExtension">		
+	<li Class="VEF.Genes.GeneExtension">		
                
                 <forceMale>true</forceMale>
                 <thingSetMaker>GreenThings</thingSetMaker>  
