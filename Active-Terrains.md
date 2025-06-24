@@ -7,6 +7,7 @@ Some of these were implemented on base game, but they are not very versatile.
 We provide a few comps to add to terrains. They go in the `<terrainComps>` tag on an ActiveTerrain:
 
 * [Fire Spreader](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Active-Terrain-Fire-Spreader)
+* [Give Hediffs](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Active-Terrain-Give-Hediffs)
 * [Glower](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Active-Terrain-Glower)
 * [Healer](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Active-Terrain-Healer)
 * [Heat Push](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Active-Terrain-Heat-Push)
