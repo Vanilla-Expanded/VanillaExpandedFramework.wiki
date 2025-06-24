@@ -1,7 +1,8 @@
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Animal-Behaviours-Comp-Classes)
+
 CompGraphicByTerrain makes an animal change graphic when it steps on some terrains
 
-        
-
+```c#
         //CompGraphicByTerrain changes a creature's graphic depending on the terrain it is positioned at
 
 
@@ -39,12 +40,12 @@ CompGraphicByTerrain makes an animal change graphic when it steps on some terrai
 
         public bool provideSeasonalItems = false;
         public List<int> seasonalItemsIndexes = null;
-
+```
 # How do I use this code?
 
 It is a comp class, so you just add it in XML in the `<comps>` tag. For example, this allows the Chameleon Yak in Alpha Animals to change its pelt
 
-```
+```xml
 <comps>
 	<li Class="VEF.AnimalBehaviours.CompProperties_GraphicByTerrain">
 		<changeGraphicsInterval>240</changeGraphicsInterval>
