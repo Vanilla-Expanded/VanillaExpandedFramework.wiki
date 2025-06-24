@@ -17,7 +17,7 @@ Right now, the Vanilla Expanded Framework has all these sub-libraries, which wil
 - [Animal Behaviours](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Animal-Behaviours-Basics): defines code to add new behaviours to animals
 - [Apparels](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Apparel): defines code handling apparel
 - [Buildings](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Buildings-Basics): defines code to modify the behaviour of buildings
-- [Cooking](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Cuisine-Basics): defines code for cooking, brewing, plants and fishing mods
+- [Cooking](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Cooking-Basics): defines code for cooking, brewing, plants and fishing mods
 - Factions
 - [Genes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Genes): defines code to add new behaviours to the genetics system added by the Biotech DLC
 - Graphics
