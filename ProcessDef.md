@@ -1,6 +1,6 @@
 Think of ProcessDef as a vanilla base game bill / recipe, but for Advanced Resource Processors. It specifies all information necessary to make the building work.
 
-Processdefs are linked in CompProperties_AdvancedResourceProcessor.
+Processdefs are linked in [CompProperties_AdvancedResourceProcessor](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompAdvancedResourceProcessor).
 
 For examples of several Processdefs , you can check out [our VFE Medieval 2 mod here](https://github.com/Vanilla-Expanded/VanillaFactionsExpanded-Medieval2/blob/main/1.6/Defs/ProcessDefs/ProcessDefs.xml) 
 
