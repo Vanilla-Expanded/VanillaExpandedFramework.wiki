@@ -10,13 +10,7 @@ The Furniture module of the framework has several comp classes that can be added
 - [Rock Spawner](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Rock-Spawner): Simple code for an auto-drill that just selects rocks from the biome it is in.
 - [Select Building Behind](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Select-Building-Behind): Adds a command button (called gizmos in the code) to the Building that allows the player to deselect it and select another building that is in the same tile. 
 - [Spawn Other Building When Powered](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Spawn-Other-Building-When-Powered): A comp class to detect whether this Building is powered (and flicked ON) and then spawn a different Building on top of it.
-
-
-
-
-
-
-
+- [Stats When Powered](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Stats-When-Powered): A comp class to have a building change stats when powered
 
 # How do I use this code?
 
