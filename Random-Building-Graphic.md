@@ -1,6 +1,8 @@
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Buildings-Comp-Classes)
+
 CompRandomBuildingGraphic allows you to assign random graphics to any building, except beds and other items that use the medical overlay (like nutrient past dispensers). Works both with Graphic_Single and Graphic_Multi.
 
-```
+```c#
         //A simple comp class that changes a building's graphic by using reflection
        
         //A list of image paths
@@ -23,7 +25,7 @@ CompRandomBuildingGraphic allows you to assign random graphics to any building, 
 
 It is a comp class, so you just add it in XML in the <comps> tag of the building. For example, this would give a building a graphic at random chosen from two graphics from Vanilla Genetics Expanded. No buttons hidden, and the building will spawn with one of them at random.
 
-```
+```xml
 <li Class="VanillaFurnitureExpanded.CompProperties_RandomBuildingGraphic">
         <randomGraphics>
 		<li>Things/Building/GR_AnimalEnrichmentCenter</li>
