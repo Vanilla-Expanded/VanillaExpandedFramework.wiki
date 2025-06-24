@@ -8,6 +8,7 @@ We provide a few comps to add to terrains. They go in the `<terrainComps>` tag o
 
 * [Fire Spreader](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Active-Terrain-Fire-Spreader)
 * [Glower](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Active-Terrain-Glower)
+* [Healer](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Active-Terrain-Healer)
 
 # How do I use this code?
 
