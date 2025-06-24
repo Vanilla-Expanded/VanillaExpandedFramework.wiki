@@ -1,3 +1,5 @@
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Buildings-Comp-Classes)
+
 CompProperties_StatsWhenPowered allows a building to have different stats when powered
 
 ```c#
