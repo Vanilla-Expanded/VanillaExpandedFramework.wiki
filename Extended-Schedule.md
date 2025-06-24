@@ -1,3 +1,5 @@
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Buildings-Comp-Classes)
+
 CompProperties_ScheduleExtended is a more configurable version of base game's CompProperties_Schedule
 
 ```c#
