@@ -1,3 +1,5 @@
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Buildings-Comp-Classes)
+
 CompProperties_SpawnOtherBuildingWhenPowered detects whether this Building is powered (and flicked ON) and then spawns a different Building on top of it. If the first Building is flicked OFF, or runs out of power, or is moved away, the second Building despawns
 
 ```c#
