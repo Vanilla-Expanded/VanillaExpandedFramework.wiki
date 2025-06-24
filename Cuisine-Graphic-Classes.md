@@ -6,4 +6,4 @@ The Cuisine module of the framework has one custom graphic class that can be use
 
 It is Graphic class, so it can just be specified by placing it in the graphicClass tag of the Thing:
 
-```<graphicClass>VanillaCookingExpanded.Graphic_RandomStackCount</graphicClass>```
+```<graphicClass>VEF.Cooking.Graphic_RandomStackCount</graphicClass>```
