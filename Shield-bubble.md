@@ -1,3 +1,5 @@
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Apparel)
+
 This allows you to create shields, defined as "a force field that protects against damage". If you want a regular shield, [we have those too](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Shield-apparel)!
 
 For an apparel (because this can be added to Pawns too!):
