@@ -11,6 +11,7 @@ We provide a few comps to add to terrains. They go in the `<terrainComps>` tag o
 * [Glower](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Active-Terrain-Glower)
 * [Healer](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Active-Terrain-Healer)
 * [Heat Push](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Active-Terrain-Heat-Push)
+* [Mote Spawner](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Active-Terrain-Mote-Spawner)
 
 # How do I use this code?
 
