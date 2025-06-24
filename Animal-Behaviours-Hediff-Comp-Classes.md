@@ -1,3 +1,5 @@
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Animal-Behaviours-Basics)
+
 The AnimalBehaviours module of the framework has some comp classes that can be added to hediffs to provide special behaviours:
 
 * [Hediffs that copy comp class functionality](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Hediffs-that-copy-comp-class-functionality): These hediffs apply the same functionality as one of our comp classes, so you can add animal behaviours to ANY pawn (colonists included) through implants, diseases, etc
