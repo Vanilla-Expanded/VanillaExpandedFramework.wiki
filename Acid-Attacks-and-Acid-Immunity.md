@@ -1,3 +1,5 @@
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Animal-Behaviours-Comp-Classes)
+
 A new Hediff, Hediff_AcidBuildup, has been added to provide acid attacks that cause extra damage over time. This hediff can be applied to any DamageDef by referring to it by its defName, "VEF_AcidBuildup". This hediff will then create additional acid burns for a while.
 
 ```xml
