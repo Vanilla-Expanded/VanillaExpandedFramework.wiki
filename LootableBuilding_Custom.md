@@ -1,3 +1,5 @@
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Buildings-Classes)
+
 LootableBuilding_Custom creates lootable buildings that don't use base game IOpenable interface, so you can specify gizmos, descriptions for such, etc
 
 # How do I use this code?
