@@ -23,7 +23,7 @@ And this is the cheese thought:
 ```xml
 <!-- ======= Cheese quality based thoughts ========= -->	
 		
-	<ThoughtDef>
+<ThoughtDef>
         <defName>VCE_AteCheese</defName>
         <!-- <showBubble>true</showBubble>
         <icon>Things/Mote/ThoughtSymbol/Food</icon> -->
@@ -78,5 +78,5 @@ And this is the cheese thought:
                 <baseMoodEffect>15</baseMoodEffect>
             </li>
         </stages>
-    </ThoughtDef>
+</ThoughtDef>
 ```
