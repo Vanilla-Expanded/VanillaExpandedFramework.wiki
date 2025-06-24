@@ -1,5 +1,7 @@
-CompDigWhenHungry allows an animal to dig in the ground for a given resource, but only when hungry. A list of accepted terrain defNames can be specified
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Animal-Behaviours-Comp-Classes)
 
+CompDigWhenHungry allows an animal to dig in the ground for a given resource, but only when hungry. A list of accepted terrain defNames can be specified
+```c#
          //Similar to CompProperties_DigPeriodically, but only when hungry
 
         public string customThingToDig = "";
@@ -26,13 +28,13 @@ CompDigWhenHungry allows an animal to dig in the ground for a given resource, bu
         public bool digOnlyOnGrowingSeason = false;
         public int minTemperature = 0;
         public int maxTemperature = 58;
-
+```
 
 # How do I use this code?
 
 It is a comp class, so you just add it in XML in the `<comps>` tag. For example, this allows Penguins in Vanilla Animals Expanded - Ice Sheet to dig for fish:
 
-```
+```xml
 <comps>
 	<li Class="VEF.AnimalBehaviours.CompProperties_DigWhenHungry">
 		<customThingToDig>AEXP_RawFish</customThingToDig>
