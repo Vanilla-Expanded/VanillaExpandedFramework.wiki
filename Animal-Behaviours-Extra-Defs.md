@@ -9,7 +9,7 @@ The AnimalBehaviours module of Vanilla Expanded Framework adds three new Defs:
 # How do I use this code?
 
 Defs are added just by creating an XML file for them. Examples:
-```
+```xml
 <VEF.AnimalBehaviours.GenericToggleableAnimalDef>
 	<defName>Example_DisabledAnimalSpawns</defName>
 	<toggleablePawns>			
@@ -18,7 +18,7 @@ Defs are added just by creating an XML file for them. Examples:
 </VEF.AnimalBehaviours.GenericToggleableAnimalDef>
 ```
 
-```
+```xml
 <VEF.AnimalBehaviours.AnimalsUnaffectedBySelfTameDef>
 	<defName>Example_DisabledAnimalSelfTames</defName>
 	<unaffectedBySelfTamePawns>			
@@ -27,7 +27,7 @@ Defs are added just by creating an XML file for them. Examples:
 </VEF.AnimalBehaviours.AnimalsUnaffectedBySelfTameDef>
 ```
 
-```
+```xml
 <VEF.AnimalBehaviours.AnimalsDisabledFromQuestsDef>
 	<defName>Example_DisabledAnimalFromQuests</defName>
 	<disabledFromQuestsPawns>			
