@@ -1,5 +1,7 @@
-CompDigPeriodically allows an animal to dig in the ground for a given resource
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Animal-Behaviours-Comp-Classes)
 
+CompDigPeriodically allows an animal to dig in the ground for a given resource
+```c#
         //A comp class that just makes an animal dig a resource every ticksToDig ticks
 
         public List<string> customThingToDig = null;
@@ -17,12 +19,12 @@ CompDigPeriodically allows an animal to dig in the ground for a given resource
         public bool resultIsCorpse = false;
         //Flag to only dig if the terrain is polluted
         public bool onlyDigIfPolluted = false;
-
+```
 # How do I use this code?
 
 It is a comp class, so you just add it in XML in the `<comps>` tag. For example, this allows Gigawigs in Vanilla Factions Expanded - Insectoids to dig around for mineral resources once a day:
 
-```
+```xml
 <comps>
 	<li Class="VEF.AnimalBehaviours.CompProperties_DigPeriodically">
 		<customThingToDig>			
