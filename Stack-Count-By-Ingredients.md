@@ -5,6 +5,10 @@ Graphic_StackCountByIngredient is a graphic class that allows you to change the 
 To make it work, it needs a custom def in tandem, GraphicOffsets:
 
 ```c#
+       //The ThingDef this GraphicOffsets is targetting
+       public ThingDef thingDef;
+
+       //A Dictionary of ingredient ThingDefs and their offset
        public Dictionary<ThingDef, int> ingredientsAndOffsetList;
 ```
 
@@ -25,6 +29,7 @@ Secondly, you'll need to make a list of ingredients and their offset in an image
 <Defs>
 	<VEF.Graphics.GraphicOffsets>
 		<defName>AC_OilOffsets</defName>
+                <thingDef>AC_Oil</thingDef>
 		<ingredientsAndOffsetList>
 			<li>
 				<key>RawCorn</key>
