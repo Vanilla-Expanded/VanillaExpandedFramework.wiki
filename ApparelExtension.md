@@ -16,6 +16,11 @@ ApparelExtension adds a few new behaviours to apparel:
        public float preventKillingUntilHealthHPPercentage = 1f;
        public bool preventKillingUntilBrainMissing;
        public bool preventBleeding;
+
+       public List<ThingDef> secondaryApparelGraphics;
+       public bool isUnifiedApparel;
+       public bool hideHead;
+       public bool showBodyInBedAlways;
 ```
 
 PawnCapacityMinLevel is a container class:
