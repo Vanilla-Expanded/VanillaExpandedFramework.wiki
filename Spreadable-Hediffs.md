@@ -25,7 +25,7 @@ It is a comp class, so you just add it in XML in the `<comps>` tag of the hediff
 
 ```xml
 <comps>
-        <li Class="VFECore.HediffCompProperties_Spreadable">
+        <li Class="VEF.Hediffs.HediffCompProperties_Spreadable">
 		<radiusToSpread>3</radiusToSpread>
 		<severityToInfect>0.1</severityToInfect>
 		<baseDiseaseContractChance>0.8</baseDiseaseContractChance>
