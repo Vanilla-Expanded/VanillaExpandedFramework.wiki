@@ -22,7 +22,7 @@ Right now, the Vanilla Expanded Framework has all these sub-libraries, which wil
 - [Genes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Genes): defines code to add new behaviours to the genetics system added by the Biotech DLC
 - [Global](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Global): code that is global or generic to the Framework, such as Toggleable patches
 - [Graphics](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Graphics): defines code to modify the graphics of things in the game
-- Hediffs
+- [Hediffs](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Hediffs): defines code to modify Hediffs
 - [Maps](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Maps): defines code to modify the way maps work
 - [Memes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Memes): defines code to add new behaviours to the ideoligion system added by the Ideology DLC
 - OptionalFeatures
