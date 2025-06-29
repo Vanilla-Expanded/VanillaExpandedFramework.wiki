@@ -72,8 +72,8 @@ For examples of several ProcessDefs, you can check out [our VFE Medieval 2 mod h
      public string labelOverride = "";
      public int priorityInBillList = 0;
      public bool hideProgressInInfobox = false;
-     public string uiIconPath;                                        // Path to the icon used in the UI
-     public bool disallowMixing;                                      // If true, this process can't be worked on at the same time as other processes in the same building that also have this flag.
+     public string uiIconPath;                                        // Optional path to the icon used in the UI. If not defined, pipe net resource icon is used if possible.
+     public bool disallowMixing;                                      // If true, different ingredients can't be mixed if you use thingCategory in ingredients
 
      // Sound handling
 
