@@ -14,7 +14,7 @@
 * [Genes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Genes)
 * [Global](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Global)
 * [Graphics](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Graphics)
-* Hediffs
+* [Hediffs](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Hediffs)
 * [Maps](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Maps)
 * [Memes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Memes)
 * OptionalFeatures
