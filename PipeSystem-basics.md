@@ -16,6 +16,8 @@ This def allows anyone to create a new network type.
   <convertAmount>10</convertAmount>
   <!-- If you want an alert to be displayed when there isn't any storage built for the network (off by default)-->
   <noStorageAlert>true</noStorageAlert>
+  <!-- If noStorageAlert is on and you want alerts to be displayed for storage covered by the fog of war (off by default) -->
+  <foggedNetAlert>true</foggedNetAlert>
   <resource>
     <!-- This is the name used in all the comps inspect panels -->
     <name>Chemfuel</name>
@@ -59,6 +61,15 @@ This def allows anyone to create a new network type.
       <ratio>1</ratio>
     </li>
   </linkToRefuelables>
+  <!-- List of buildings that won't display alerts if noStorageAlert is on -->
+  <alertProofDefs>
+    <li>PS_ChemfuelTank</li>
+  </alertProofDefs>
+  <!-- By default, if a non-pipe building is built next to a pipe, the pipe graphic will be rendered under such building -->
+  <!-- Any building on this list won't render pipes under them -->
+  <noLinkedGraphicDefs>
+    <li>VCHE_ChemfuelTap</li>
+  </noLinkedGraphicDefs>
 </PipeSystem.PipeNetDef>
 ```
 
