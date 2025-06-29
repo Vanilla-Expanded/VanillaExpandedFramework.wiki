@@ -12,6 +12,7 @@
 * [Cooking](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Cooking-Basics)
 * Factions
 * [Genes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Genes)
+* [Global](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Global)
 * [Graphics](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Graphics)
 * Hediffs
 * [Maps](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Maps)
@@ -80,7 +81,7 @@
 * [CompProperties_HomingProjectile](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Homing-Projectile)
 
 # General DefModExtensions
-* [ThoughtExtensions](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/ThoughtExtensions)
+
 * [WeatherLetterExtensions](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/WeatherLetterExtensions)
 * [WeatherOverlayExtension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Weather-overlays)
 * [WeatherEffectsExtension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/WeatherEffectsExtension)
