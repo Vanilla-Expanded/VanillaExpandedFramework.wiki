@@ -2,6 +2,7 @@
 
 The Pawns module of the Vanilla Expanded Framework includes classes that add functionality to thoughts, traits and other pawn-related stuff.
 
+* [New Pawn Stats](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/New-Pawn-Stats), a bunch of new pawn stats that can be used by hediffs, apparel, etc
 * [Pawn Mod Extensions](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Pawn-Mod-Extensions), a bunch of mod extensions to modify behaviour of Traits, Thoughts, PawnKindDefs, etc
 
 # How do I use this code?
