@@ -17,7 +17,7 @@
 * [Maps](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Maps)
 * [Memes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Memes)
 * OptionalFeatures
-* Pawns
+* [Pawns](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Pawns)
 * Planet
 * [Plants](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Plants)
 * Research
