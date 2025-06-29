@@ -1,4 +1,6 @@
-You can now add toggables patches, they can be turned on/off from the Vanilla Framework Expanded settings.
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Global)
+
+You can now add toggable patches, they can be turned on/off from the Vanilla Framework Expanded settings.
 This is how to define them (example from Vanilla Expanded - Royalty Patches), they still need to be in the Patches folder :
 
 ```xml
