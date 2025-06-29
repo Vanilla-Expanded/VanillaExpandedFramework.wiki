@@ -1,4 +1,4 @@
-![](https://i.imgur.com/NCzNia8.png)
+![](https://i.imgur.com/AnP5Qnd.jpg)
 
 The Pawns module of the Vanilla Expanded Framework includes classes that add functionality to thoughts, traits and other pawn-related stuff.
 
