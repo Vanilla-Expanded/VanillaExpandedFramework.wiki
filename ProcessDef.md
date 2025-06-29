@@ -1,8 +1,8 @@
 Think of ProcessDef as a vanilla base game bill / recipe, but for Advanced Resource Processors. It specifies all information necessary to make the building work.
 
-Processdefs are linked in [CompProperties_AdvancedResourceProcessor](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompAdvancedResourceProcessor).
+ProcessDefs are linked in [CompProperties_AdvancedResourceProcessor](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompAdvancedResourceProcessor).
 
-For examples of several Processdefs , you can check out [our VFE Medieval 2 mod here](https://github.com/Vanilla-Expanded/VanillaFactionsExpanded-Medieval2/blob/main/1.6/Defs/ProcessDefs/ProcessDefs.xml) 
+For examples of several ProcessDefs, you can check out [our VFE Medieval 2 mod here](https://github.com/Vanilla-Expanded/VanillaFactionsExpanded-Medieval2/blob/main/1.6/Defs/ProcessDefs/ProcessDefs.xml)
 
 ```
      public List<Ingredient> ingredients = new List<Ingredient>();   // Ingredients needed. What is Ingredient? A container class, defined below!
@@ -37,17 +37,24 @@ For examples of several Processdefs , you can check out [our VFE Medieval 2 mod 
 
      public bool noPowerDestroysProgress = false;                    // Can be ruined by a lack of power
      public string noPowerDestroysMessage = "IP_NoPowerDestroysMessage";
-     public string noPowerDestroysInitialWarning = "IP_NoPowerDestroysInitialWarning";      
+     public string noPowerDestroysInitialWarning = "IP_NoPowerDestroysInitialWarning";
 
-     public bool isLightDependingProcess = false;                    //This defines whether the process is affected by bright light or lack of light
+     public bool isLightDependingProcess = false;                    // This defines whether the process is affected by bright light or lack of light
      public float maxLight = 1f;
      public float minLight = 0f;
      public string messageIfOutsideLightRangesWarning = "IP_OutsideLightRange";
      public string messageIfOutsideLightRanges = "IP_SpoiledDueToLight";
 
-     public bool isRainDependingProcess = false;                    //This defines whether the process is affected by rain
+     public bool isRainDependingProcess = false;                     // This defines whether the process is affected by rain
      public string messageIfRainingWarning = "IP_ItRains";
      public string messageIfRaining = "IP_SpoiledDueToRain";
+
+     // Variables for temperature-based acceleration
+     
+     public bool isTemperatureAcceleratingProcess = false;           // This defines whether the process goes faster if temperature is in a given range. UNIMPLEMENTED ATM
+     public float maxAccelerationTemp = 1f;                           // The maximum temperature for the acceleration bonus
+     public float minAccelerationTemp = 0f;                           // The minimum temperature for the acceleration bonus
+     public float accelerationFactor = 1f;                            // The multiplier for ticks when temperature is in the ideal range
 
      // Variables handling ingredients and their handling
 
@@ -63,8 +70,10 @@ For examples of several Processdefs , you can check out [our VFE Medieval 2 mod 
      // Misc
 
      public string labelOverride = "";
-     public int priorityInBillList = 0;     
+     public int priorityInBillList = 0;
      public bool hideProgressInInfobox = false;
+     public string uiIconPath;                                        // Path to the icon used in the UI
+     public bool disallowMixing;                                      // If true, this process can't be worked on at the same time as other processes in the same building that also have this flag.
 
      // Sound handling
 
@@ -91,7 +100,18 @@ Container classes used by the def:
      {
          public PipeNetDef pipeNet;                          // Result as a piped resource
          public ThingDef thing;                              // Result as a thing
+         public Type workerClass;                            // Defines a custom class derived from ResultWorker (see below) that can add logic to how the result is produced (e.g., dynamically change the output thing).
          public int count;                                   // Count to produce
          public IntVec3 outputCellOffset = IntVec3.Invalid;  // Result cell output (offset based on center)
      }
+	 
+	public class ResultWorker
+    {
+        public Result result;
+
+        public virtual ThingDef GetResult(Process process)
+        {
+            return result.thing;
+        }
+    }
 ```
