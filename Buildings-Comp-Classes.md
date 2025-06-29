@@ -18,4 +18,4 @@ The Furniture module of the framework has several comp classes that can be added
 
 # How do I use this code?
 
-They are all comp classes, so you just add them in XML in the <comps> tag. Check any of the examples to see.
+They are all comp classes, so you just add them in XML in the `<comps>` tag. Check any of the examples to see.
