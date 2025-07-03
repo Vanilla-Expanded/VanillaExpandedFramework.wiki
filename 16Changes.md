@@ -89,7 +89,7 @@ If not mentioned, the code was previously under VFECore.WhateverClass
 - Moved Hediff shields here, HediffComp_DamageAura, HediffComp_Draw, HediffComp_Shield and ShieldsSystem
 
 ## ItemProcessor
-- Gone, reduced to atoms. The automation of machines now uses the PipeSystem library, which is SO MUCH BETTER!
+- Gone, reduced to atoms. The automation of machines now uses the PipeSystem library, which is SO MUCH BETTER! Guide to swap [here](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Item-Processor-Basics)
 
 ## Maps: 
 - Namespace is **VEF.Maps**
