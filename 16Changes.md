@@ -15,6 +15,8 @@ If you had a project using the VE Framework, this list of changes will help you 
 
 # Included libraries:
 
+If not mentioned, the code was previously under VFECore.WhateverClass
+
 ## Abilities:
 - Namespace is **VEF.Abilities**
 
