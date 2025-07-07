@@ -18,22 +18,22 @@ If you had a project using the VE Framework, this list of changes will help you 
 If not mentioned, the code was previously under VFECore.WhateverClass
 
 ## Abilities:
-- Namespace is **VEF.Abilities**
+- Namespace is **VEF.Abilities**, renamed from VFECore.Abilities
 
 ## Aesthetic scaling:
-- Namespace is **VEF.AestheticScaling**
+- Namespace is **VEF.AestheticScaling**, previously just in VFECore
 
 ## AI:
-- Namespace is **VEF.AI**
+- Namespace is **VEF.AI**, previously just in VFECore
 - Moved DraftedJobs here
 
 ## Animal Behaviours:
-- Namespace is **VEF.AnimalBehaviours**
+- Namespace is **VEF.AnimalBehaviours**, renamed from AnimalBehaviours
 - NocturnalAnimals namespace moved to VEF.AnimalBehaviours
 - Removed salamander code (from the old, now removed VAE Caves)
 
 ## Apparels: 
-- Namespace is **VEF.Apparels**
+- Namespace is **VEF.Apparels**, previously just in VFECore
 - Apparel_Shield moved here
 - Moved CompApparelHediffs here
 - Moved CompShield, CompShieldField and CompShieldBubble here
@@ -65,7 +65,7 @@ If not mentioned, the code was previously under VFECore.WhateverClass
 - Gone, reduced to atoms. It has been deprecated for a long time. Use FactionDefExtension's excludeFromQuests field.
 
 ## Factions: 
-- Namespace is **VEF.Factions**
+- Namespace is **VEF.Factions**, previously just in VFECore
 - Moved ScenPart_ForcedFactionGoodwill here
 - Moved StockGenerator_ThingSetMakerTags here
 - Moved FactionDefExtension here
@@ -75,7 +75,7 @@ If not mentioned, the code was previously under VFECore.WhateverClass
 - Moved HediffCompProperties_CustomBlood and HediffComp_CustomBlood here
 
 ## Graphics: 
-- Namespace is **VEF.Graphics**
+- Namespace is **VEF.Graphics**, previously just in VFECore
 - Moved GraphicCustomization here
 - Moved Graphic_Animated, Graphic_AnimatedMote, Graphic_DarklightMulti, Graphic_DarklightSingle, Graphic_Fleck_Animated, Graphic_FleckCollection and Graphic_StackCountByIngredient all here
 - Moved GraphicOffsets here
@@ -85,14 +85,14 @@ If not mentioned, the code was previously under VFECore.WhateverClass
 - Moved ConditionalGraphics, DynamicGraphics and TaggedGraphics here
 
 ## Hediffs
-- Namespace is **VEF.Hediffs**
+- Namespace is **VEF.Hediffs**, previously just in VFECore
 - Moved Hediff shields here, HediffComp_DamageAura, HediffComp_Draw, HediffComp_Shield and ShieldsSystem
 
 ## ItemProcessor
 - Gone, reduced to atoms. The automation of machines now uses the PipeSystem library, which is SO MUCH BETTER! Guide to swap [here](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Item-Processor-Basics)
 
 ## Maps: 
-- Namespace is **VEF.Maps**
+- Namespace is **VEF.Maps**, previously just in VFECore
 - Moved ActiveTerrain here
 - Moved LordJob_DefendShip here
 - Moved ObjectSpawnsDef here
@@ -101,11 +101,11 @@ If not mentioned, the code was previously under VFECore.WhateverClass
 - Namespace is **VEF.Memes**, instead of VanillaMemesExpanded
 
 ## OptionalFeatures
-- Namespace is **VEF.OptionalFeatures**
+- Namespace is **VEF.OptionalFeatures**, previously just in VFECore
 - Externalized creation of new features using XML
 
 ## Pawns
-- Namespace is **VEF.Pawns**
+- Namespace is **VEF.Pawns**, previously just in VFECore
 - Moved PawnKindDefExtension here
 - Moved ThoughtExtensions here
 - Moved TraitExtension here
@@ -119,7 +119,7 @@ If not mentioned, the code was previously under VFECore.WhateverClass
 - Moved ApparelDrawPosExtension here
 
 ## Planet
-- Namespace is **VEF.Planet**
+- Namespace is **VEF.Planet**, previously just in VFECore
 - MovingBases moved here
 - HireableSystem moved here
 - Moved LordToil_SiegeCustom here
@@ -128,15 +128,15 @@ If not mentioned, the code was previously under VFECore.WhateverClass
 - Moved ScenPart_ArriveAtEdge here
 
 ## Plants
-- Namespace is **VEF.Plants**
+- Namespace is **VEF.Plants**, renamed from VanillaPlantsExpanded 
 - A bunch of the plants classes in Vanilla Plants Expanded and More Plants moved here
 
 ## Research
-- Namespace is **VEF.Research**
+- Namespace is **VEF.Research**, previously just in VFECore
 - Moved ResearchProjectUtility here
 
 ## Storyteller
-- Namespace is **VEF.Storyteller**
+- Namespace is **VEF.Storyteller**, previously just in VFECore
 - Moved ExcludeFromQuestsExtension here
 - Moved IncidentWorker_RaidEnemySpecial here
 - Moved IncidentDefOf here
@@ -144,20 +144,20 @@ If not mentioned, the code was previously under VFECore.WhateverClass
 - Moved VanillaStorytellersExpanded here
 
 ## Sounds
-- Namespace is **VEF.Sounds**
+- Namespace is **VEF.Sounds**, previously just in VFECore
 - Moved ForcedMusicManager here
 - Moved SoundTest here
 - Moved CompAmbientSound here
 
 ## Things
-- Namespace is **VEF.Things**
+- Namespace is **VEF.Things**, previously just in VFECore
 - Moved CompLabelByIngredients here
 - Moved StuffExtension here
 - Moved ThingDefExtension here
 - Moved RandomOutcomeComp here
 
 ## Weapons
-- Namespace is **VEF.Weapons**
+- Namespace is **VEF.Weapons**, previously just in VFECore, or under the specific external assembly (VanillaWeaponsExpandedLaser, HeavyWeapons, etc)
 - Moved ExplosiveTrailsEffect here
 - Moved HeavyWeapons here
 - Moved NoCamShakeExplosions here
@@ -182,7 +182,7 @@ If not mentioned, the code was previously under VFECore.WhateverClass
 - Changed MoteLaserDectoration to MoteLaserDecoration
 - Moved DamageWorker_OPToxic here
 
-## Weathers
+## Weathers, previously just in VFECore
 - Namespace is **VEF.Weathers**
 - Moved WeatherOverlays here
 - Moved WeatherEffectsExtension here
