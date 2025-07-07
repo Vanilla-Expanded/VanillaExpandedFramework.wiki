@@ -13,6 +13,7 @@ The framework has a few StatDefs that can be used like the base game StatDefs. F
 * Stat - Range attack speed factor (**VEF_RangeAttackSpeedFactor**): A multiplier on range attack speed.
 * Stat - Melee attack damage factor (**VEF_MeleeAttackDamageFactor**): A multiplier on melee attack damage.
 * Stat - Range attack damage factor (**VEF_RangeAttackDamageFactor**): A multiplier on range attack damage.
+* Stat - Ranged Dodge Chance (**VEF_RangedDodgeChance**): Chance to dodge a ranged attack that would've otherwise hit.
 * Stat - Body food capacity multiplier (**VEF_FoodCapacityMultiplier**): Increases the size of the pawn's hunger bar. This does not affect hunger.
 * Stat - Growth point multiplier (**VEF_GrowthPointMultiplier**): Increases the amount of growth points accumulated by children when learning.
 * Stat - Body size offset (**VEF_BodySize_Offset**): Increases the size of the pawn relative to their current size.
@@ -26,6 +27,7 @@ The framework has a few StatDefs that can be used like the base game StatDefs. F
 * Stat - Thought duration factor - positive (**VEF_PositiveThoughtDurationFactor**): The duration of positive thoughts is multiplied by this value.
 * Stat - Thought duration factor - neutral (**VEF_NeutralThoughtDurationFactor**): The duration of neutral thoughts is multiplied by this value.
 * Stat - Thought duration factor - negative (**VEF_NegativeThoughtDurationFactor**): The duration of negative thoughts is multiplied by this value.
+
 
 # How do I use this code?
 
