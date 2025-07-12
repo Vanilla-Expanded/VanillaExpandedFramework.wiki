@@ -10,7 +10,7 @@
 * [Apparels](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Apparel)
 * [Buildings](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Buildings-Basics)
 * [Cooking](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Cooking-Basics)
-* Factions
+* [Factions](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Factions-Basics)
 * [Genes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Genes)
 * [Global](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Global)
 * [Graphics](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Graphics)
