@@ -19,7 +19,7 @@
 * [Memes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Memes)
 * OptionalFeatures
 * [Pawns](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Pawns)
-* Planet
+* [Planet](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Planet-Basics)
 * [Plants](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Plants)
 * Research
 * Storyteller
