@@ -21,8 +21,8 @@
 * [Pawns](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Pawns)
 * [Planet](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Planet-Basics)
 * [Plants](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Plants)
-* Storyteller
 * Sounds
+* Storyteller
 * Things
 * Weapons
 * Weathers
