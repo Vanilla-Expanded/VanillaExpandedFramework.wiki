@@ -29,7 +29,6 @@ Right now, the Vanilla Expanded Framework has all these sub-libraries, which wil
 - [Pawns](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Pawns): defines code that modified traits, thoughts and other pawn-related stuff
 - [Planet](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Planet-Basics): defines code modifying the behaviour of the world
 - [Plants](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Plants): defines code modifying the behaviour of plants
-- Research
 - Storyteller
 - Sounds
 - Things
