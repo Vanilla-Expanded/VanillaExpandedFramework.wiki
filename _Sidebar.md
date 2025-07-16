@@ -22,7 +22,7 @@
 * [Planet](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Planet-Basics)
 * [Plants](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Plants)
 * [Storyteller](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Storyteller-Basics)
-* Things
+* [Things](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Things-Basics)
 * Weapons
 * Weathers
 
