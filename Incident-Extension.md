@@ -1,6 +1,6 @@
 [<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Storyteller-Def-Extensions)
 
-IncidentDefExtension adds a few field to customize IncidentDefs:
+IncidentDefExtension adds a few fields to customize IncidentDefs:
 
 ```c#
 public FactionDef forcedFaction;
