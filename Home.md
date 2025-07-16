@@ -30,7 +30,7 @@ Right now, the Vanilla Expanded Framework has all these sub-libraries, which wil
 - [Planet](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Planet-Basics): defines code modifying the behaviour of the world
 - [Plants](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Plants): defines code modifying the behaviour of plants
 - [Storyteller](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Storyteller-Basics): a bunch of classes modifying storytellers and incidents
-- Things
+- [Things](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Things-Basics): classes that modify things in the game
 - Weapons
 - Weathers
 
