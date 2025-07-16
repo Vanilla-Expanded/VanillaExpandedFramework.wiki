@@ -62,7 +62,85 @@ public class ConstructionSkillRequirement
 }
 ```
 
-# How do I use this code?
+# Specifying draw offsets and angles for equipped weapons
+
+## Offsetting weapons regardless of stance
+
+For oversized weapons such as the Warcasket lasers and wardrone mini-blasters from Vanilla Factions Expanded - Pirates, you can use `weaponCarryDrawOffsets` to specify draw offsets and angles. These apply at all times, whenever the pawn is drafted, carrying weapons openly, watching for targets or actively aiming/attacking a target.
+```xml
+<!-- Example: VFEP_WarcasketGun_LaserBlaster from Vanilla Factions Expanded - Pirates -->
+<modExtensions>
+	<li Class="VEF.Things.ThingDefExtension">
+		<weaponCarryDrawOffsets>
+			<north>
+				<drawOffset>(0,0,-0.18)</drawOffset>
+			</north>
+			<east>
+				<drawOffset>(0,0,-0.18)</drawOffset>
+			</east>
+			<south>
+				<drawOffset>(0,0,-0.18)</drawOffset>
+			</south>
+			<west>
+				<drawOffset>(0,0,-0.18)</drawOffset>
+			</west>
+		</weaponCarryDrawOffsets>
+	</li>
+</modExtensions>
+```
+![Vanilla Factions Expanded - Pirate Warcasket armed with an oversized laser weapon from Vanilla Weapons Expanded - Laser (regular pawn with Charge Rifle for scale)](https://user-images.githubusercontent.com/4993380/197375956-4bf5cc16-be52-4dbc-b05e-6314cdd64c9d.png)
+
+## Offsetting weapons only when drafted but not attacking
+
+For long polearm weapons such as pikes and halberds, you can use `weaponDraftedDrawOffsets` to specify draw offsets and angles that *only* apply when the pawn is drafted, carrying weapons openly, watching for targets - aiming is not affected.
+```xml
+<!-- Example: Mousekin Pike from Mousekin Race -->
+<modExtensions>
+	<li Class="VEF.Things.ThingDefExtension">
+		<weaponDraftedDrawOffsets>
+			<north>
+				<drawOffset>(0.25, 0, 0.36)</drawOffset>
+				<angleOffset>-143</angleOffset>
+			</north>
+			<east>
+				<drawOffset>(0.1, 0, 0.42)</drawOffset>
+				<angleOffset>-122</angleOffset>
+			</east>
+			<south>
+				<drawOffset>(-0.25, 0, 0.47)</drawOffset>
+				<angleOffset>-143</angleOffset>
+			</south>
+			<west>
+				<drawOffset>(-0.1, 0, 0.42)</drawOffset>
+				<angleOffset>122</angleOffset>
+			</west>
+		</weaponDraftedDrawOffsets>
+	</li>
+</modExtensions>
+```
+![Mousekin marching with Pike](https://user-images.githubusercontent.com/4993380/161544731-7054fac6-5d21-40b7-8012-cd0c6ea09335.gif)
+![Mousekin attacking rock wall with Pike](https://user-images.githubusercontent.com/4993380/161544943-911bcefc-1a4e-45f8-9cbb-ccbcca095fad.gif)
+
+## General notes:
+
+- All orientations (north/south/east/west), position and angular offsets are optional, and default to 0,0,0 and 0 degrees respectively
+- Both `weaponCarryDrawOffsets` and `weaponDraftedDrawOffsets` can be used simultaneously
+- The offsets apply cumulatively over the base game's existing `equippedAngleOffset` parameter
+
+# Customizing the color of a deep lump for a minable resource/item
+
+For items or resources that can be mined using Deep drills, you can customize the color and transparency of their associated underground deposits detected by the Long-range mineral scanners:
+
+```xml
+<modExtensions>
+	<li Class="VEF.Things.ThingDefExtension">
+		<deepColor>(0.72, 0.29, 0.29)</deepColor> <!-- defaults to white if unspecified -->
+		<transparencyMultiplier>0.75</transparencyMultiplier> <!-- defaults to 0.5 if unspecified -->
+	</li>
+</modExtensions>
+```
+
+# More examples
 
 For example, this is the offset of warcasket weapons:
 
