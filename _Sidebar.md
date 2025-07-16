@@ -64,9 +64,8 @@
 * [Testing](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/MVCF:-Testing)
 
 <!--
-# VFE Core
+# To be moved
 * [QuestNode_GetFaction](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/QuestNode_GetFaction)
-* [Expandable projectiles](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Expandable-projectiles)
 * [CompHediffGiver](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompHediffGiver)
 * [CompProperties_HomingProjectile](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Homing-Projectile)
 * [WeatherLetterExtensions](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/WeatherLetterExtensions)
