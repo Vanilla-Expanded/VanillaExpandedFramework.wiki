@@ -1,6 +1,6 @@
 [<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Things-Def-Extensions)
 
-StuffExtension modifies the way a ThingDef is used by the game as a stuff ThingDef (for example, WoodLog is used as a Woody stuff to make Wood Table, and Wood Chairs, and etc):
+VEF Framework provides you with a way to manage commonality of stuff materials as you want for structure, weapon and apparel generations currently. It's done via a mod extension, StuffExtension:
 
 ```c#
 public float? structureGenerationCommonalityFactor;
@@ -11,6 +11,10 @@ public float? structureGenerationCommonalityOffset;
 public float? weaponGenerationCommonalityOffset;
 public float? apparelGenerationCommonalityOffset;
 ```
+
+Offset values allow you to offset the default commonality value that the game has for the given material. Factor fields are used to multiply on the default commonality value. You can combine both fields and offset values will be calculated first and then factor values.
+
+All the provided fields are optional. You can omit any fields that you do not want to set.
 
 # How do I use this code?
 
