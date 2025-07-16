@@ -29,8 +29,7 @@ Right now, the Vanilla Expanded Framework has all these sub-libraries, which wil
 - [Pawns](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Pawns): defines code that modified traits, thoughts and other pawn-related stuff
 - [Planet](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Planet-Basics): defines code modifying the behaviour of the world
 - [Plants](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Plants): defines code modifying the behaviour of plants
-- [Sounds](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Sounds-Basics): a few classes related to sounds
-- Storyteller
+- [Storyteller](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Storyteller-Basics): a bunch of classes modifying storytellers and incidents
 - Things
 - Weapons
 - Weathers
