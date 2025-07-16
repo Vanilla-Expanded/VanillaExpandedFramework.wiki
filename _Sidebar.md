@@ -23,7 +23,7 @@
 * [Plants](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Plants)
 * [Storyteller](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Storyteller-Basics)
 * [Things](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Things-Basics)
-* Weapons
+* [Weapons](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Weapons-Basics)
 * Weathers
 
 # PipeSystem
