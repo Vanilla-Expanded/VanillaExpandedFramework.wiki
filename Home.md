@@ -31,7 +31,7 @@ Right now, the Vanilla Expanded Framework has all these sub-libraries, which wil
 - [Plants](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Plants): defines code modifying the behaviour of plants
 - [Storyteller](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Storyteller-Basics): a bunch of classes modifying storytellers and incidents
 - [Things](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Things-Basics): classes that modify things in the game
-- Weapons
+- [Weapons](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Weapons-Basics): code to modify the way weapons and projectiles work in RimWorld
 - Weathers
 
 ## Multi Verb Combat Framework
