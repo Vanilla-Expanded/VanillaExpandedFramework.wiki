@@ -4,7 +4,6 @@ The Storyteller module adds several def mod extensions:
 
 * [Incident Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Incident-Extension): tweaks incidents
 * [Storyteller Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Storyteller-Extension): tweaks storytellers
-* [Unique Character Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Unique-Character-Extension): Used to create unique characters
 
 # How do I use this code?
 
