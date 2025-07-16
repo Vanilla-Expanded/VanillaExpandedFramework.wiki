@@ -52,13 +52,30 @@ Here are the examples for VQE - The Generator. First of all, the custom Def:
 ```
 (The worker class in this case mainly handles ```InventorFullName```)
 
-Here is then the QuestChainExtension for one of the quests in the mod:
+Here is then the QuestChainExtension for the first quest in the mod, VQE_PrototypeARC:
 
 ```xml
 <modExtensions>
             <li Class="VEF.Storyteller.QuestChainExtension">
                 <questChainDef>VQE_TheGeneratorQuestChain</questChainDef>
                 <conditionMinDaysSinceStart>20</conditionMinDaysSinceStart>
+                <isRepeatable>false</isRepeatable>
+                <grantAgainOnFailure>true</grantAgainOnFailure>
+                <daysUntilGrantAgainOnFailure>7</daysUntilGrantAgainOnFailure>
+            </li>
+</modExtensions>
+```
+
+And here is the extension for the second one, notice how it has VQE_PrototypeARC as a prerequisite:
+
+```xml
+<modExtensions>
+            <li Class="VEF.Storyteller.QuestChainExtension">
+                <questChainDef>VQE_TheGeneratorQuestChain</questChainDef>
+                <conditionSucceedQuests>
+                    <li>VQE_PrototypeARC</li>
+                </conditionSucceedQuests>
+                <ticksSinceSucceed>600</ticksSinceSucceed>
                 <isRepeatable>false</isRepeatable>
                 <grantAgainOnFailure>true</grantAgainOnFailure>
                 <daysUntilGrantAgainOnFailure>7</daysUntilGrantAgainOnFailure>
