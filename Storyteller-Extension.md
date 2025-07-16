@@ -17,6 +17,8 @@ public int startAfterTicks;
 public ThoughtDef thoughtDef;
 ```
 
+Note that the raid restlessness mechanic will need a ThoughtDef with a worker, [like this](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/blob/5530eb73d15bf9b6bbaa70a57be62e26311e390d/Source/VEF/Storyteller/ThoughtWorkers/ThoughtWorker_RaidRestlessness.cs#L4)
+
 - StorytellerThreat:
 
 ```c#
