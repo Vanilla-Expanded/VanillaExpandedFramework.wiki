@@ -1,9 +1,53 @@
-Expandable projectile def can be used to create flames or other liquid-shaped projectiles that need to expand in size. The basic XML example is:
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Projectiles)
+
+Expandable projectile def can be used to create flames or other liquid-shaped projectiles that need to expand in size. 
+
+```c#
+public int lifeTimeDuration = 100;
+public float widthScaleFactor = 1f;
+public float heightScaleFactor = 1f;
+public Vector3 startingPositionOffset = Vector3.zero;
+public float totalSizeScale = 1f;
+public new ExpandableGraphicData graphicData;
+public int tickFrameRate = 1;
+public int finalTickFrameRate = 0;
+public int tickDamageRate = 60;
+public float minDistanceToAffect;
+public bool disableVanillaDamageMethod;
+public bool dealsDamageOnce;
+public bool reachMaxRangeAlways;
+public bool stopWhenHit = true;
+public float arcSize = 2.5f;
+public float stopAtBuildingWithCover = 1f;
+public bool debugMode;
+public bool wideAtStart;
+public List<string> stopWhenHitAt = new List<string>();
+```
+
+ExpandableGraphicData is a container class:
+
+```c#
+public Type graphicClass;
+public ShaderTypeDef shaderType;
+public List<ShaderParameter> shaderParameters;
+public Color color = Color.white;
+public Color colorTwo = Color.white;
+public bool drawRotated = true;
+public bool allowFlip = true;
+public float flipExtraRotation;
+public ShadowData shadowData;
+public string texPath;
+public string texPathFadeOut;
+```
+
+# How do I use this code?
+
+The basic XML example is:
 ```xml
-	<VFECore.ExpandableProjectileDef ParentName="BaseBullet">
+	<VEF.Weapons.ExpandableProjectileDef ParentName="BaseBullet">
 		<defName>Flamethrower</defName>
 		<label>flamethrower</label>
-		<thingClass>VFECore.FlamethrowProjectile</thingClass> <!-- this class inherited from the ExpandableProjectile class, it inherits the DoDamage method, which is responsible for the appearance of fire and damaging all things under the projectile -->
+		<thingClass>VEF.Weapons.FlamethrowProjectile</thingClass> <!-- this class inherited from the ExpandableProjectile class, it inherits the DoDamage method, which is responsible for the appearance of fire and damaging all things under the projectile -->
 		<graphicData>
 			<texPath>Flamer</texPath> <!-- main texture series, it's just a folder with textures. it sorts them alphabetically, there is no need to fill in A-Z at the end and you are also not limited to all letters of the alphabet, 01, 02 will do -->
 			<texPathFadeOut>FlamerFadeOut</texPathFadeOut> <!-- optional, if set, fading out textures will be used in final projectile moments -->
@@ -27,5 +71,7 @@ Expandable projectile def can be used to create flames or other liquid-shaped pr
 		<finalTickFrameRate>9</finalTickFrameRate> <!-- speed of changing fade out textures per ticks -->
 		<tickDamageRate>1</tickDamageRate> <!-- determines through which each tick the damage is done by the custom class (fire class for example) -->
 		<minDistanceToAffect>2</minDistanceToAffect> <!-- can be set to ignore the affected cells nearby (useful if you do not need to burn sandbags or other buildings)
-	</VFECore.ExpandableProjectileDef>
+	</VEF.Weapons.ExpandableProjectileDef>
 ```
+
+thingClass can be ExpandableProjectile, ExpandableBullet, FlamethrowProjectile or GaussProjectile
