@@ -67,22 +67,12 @@
 # VFE Core
 * [QuestNode_GetFaction](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/QuestNode_GetFaction)
 * [Expandable projectiles](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Expandable-projectiles)
-* [Faction Def Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Faction-Def-Extension)
-* [Adding new backstories](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Adding-new-backstories-into-the-game)
-
-# General Comp classes
-
-
 * [CompHediffGiver](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompHediffGiver)
 * [CompProperties_HomingProjectile](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Homing-Projectile)
-
-# General DefModExtensions
-
 * [WeatherLetterExtensions](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/WeatherLetterExtensions)
 * [WeatherOverlayExtension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Weather-overlays)
 * [WeatherEffectsExtension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/WeatherEffectsExtension)
-* [ThingDefExtension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/ThingDefExtension)
-* [Stuff commonality extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Stuff-commonality-extension)
+
 -->
 # Deprecated
 * [ExcludeFromQuestsExtension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/ExcludeFromQuestsExtension)
