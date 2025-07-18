@@ -7,7 +7,9 @@ ExtendedRaceProperties makes animals Diurnal (default), Nocturnal or Crepuscular
 ```
 
 **Diurnal** animals (default ingame): active from 7 AM to 21 PM
+
 **Nocturnal** animals: active from 19 PM to 9 AM
+
 **Crepuscular** animals: active from 3 AM to 16 PM
 
 # How to use this code?
