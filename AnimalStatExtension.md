@@ -21,26 +21,28 @@ Image is recommended to be 300 x 300 px and have a transparent background.
 
 # How to use this code?
 
-As an example of AnimalStatExtension, the Lernaean Hydra in Magical menagerie uses this to display details about its roles and ranged abilities. All entries point to translateable strings in Languages/English/Keyed/Misc_Gameplay.xml
+As an example of AnimalStatExtension, the Aerofleet in Alpha Animals uses this to display details about its roles and abilities, as well as its art image. All entries point to translatable strings in Languages/English/Keyed/Misc_Gameplay.xml
 
 ```xml
 <modExtensions>
-	<li Class="VEF.AnimalBehaviours.AnimalStatExtension">			
+	<li Class="VEF.AnimalBehaviours.AnimalStatExtension">
 		<statToAdd>
-			<li>MM_SecondaryRole</li>
-			<li>MM_PrimaryRole</li>
-			<li>MM_RangedAttacks</li>					
+			<li>AA_SecondaryRole</li>
+			<li>AA_PrimaryRole</li>
+			<li>AA_RangedAttacks</li>
 		</statToAdd>
 		<statValues>
-			<li>MM_Tank</li>
-			<li>MM_DamageRanged</li>
-			<li>MM_Yes</li>					
+			<li>AA_Utility</li>
+			<li>AA_Boomer</li>
+			<li>AA_No</li>
 		</statValues>
 		<statDescriptions>
-			<li>MM_VenomousTankDesc</li>
-			<li>MM_DamageRangedDOTDesc</li>
-			<li>MM_Ranged</li>
-		</statDescriptions>					
+			<li>AA_UtilityPowerDesc</li>
+			<li>AA_BoomerDesc</li>
+			<li>AA_NoRanged</li>
+		</statDescriptions>
+		<showImageInInfoCard>true</showImageInInfoCard>
+		<ImageToShowInInfoCard>Art/AA_AerofleetArt</ImageToShowInInfoCard>
 	</li>
 </modExtensions>
 ```
