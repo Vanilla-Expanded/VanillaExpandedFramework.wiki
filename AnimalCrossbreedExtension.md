@@ -55,7 +55,7 @@ As for an example of `OtherPawnKind`, let's look into one that could potentially
 			<li>
 				<!-- The animal PawnKindDef -->
 				<key>AlphaThrumbo</key>
-				<!-- By making this weight much smaller we make alpha thrumbo less likely to be picked. Useful for having a very rare outcomes. -->
+				<!-- By making this weight much smaller we make alpha thrumbo less likely to be picked. Useful for having rare outcomes. -->
 				<value>0.25</value>
 			</li>
 		</otherPawnKindsByWeight>
