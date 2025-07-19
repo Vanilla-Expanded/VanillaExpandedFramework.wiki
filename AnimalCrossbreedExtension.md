@@ -4,13 +4,15 @@ AnimalCrossbreedExtension lets you modify the way animal crossbreed. By default,
 
 ```c#
 public class AnimalCrossbreedExtension : DefModExtension
-{
+{        
     public FatherOrMother crossBreedKindDef;
+
     // If crossBreedKindDef is set to OtherPawnKind, one of those needs to be set too, or it will default to mother.
     // otherPawnKindsByWeight, if specified, is used first. It allows for a list of outcomes with different probability.
-    public Dictionary<PawnKindDef, float> otherPawnKindsByWeight;
+    public List<PawnKindDefWeight> otherPawnKindsByWeight;
     // otherPawnKind will be used if otherPawnKindsByWeight is unspecified (or fails for whatever reason)
     public PawnKindDef otherPawnKind;
+
 }
 
 public enum FatherOrMother
@@ -46,18 +48,11 @@ As for an example of `OtherPawnKind`, let's look into one that could potentially
 		
 		<!-- List of all possible outcomes. Using this list takes priority over otherPawnKind. -->
 		<otherPawnKindsByWeight>
-			<li>
-				<!-- The animal PawnKindDef -->
-				<key>Thrumbo</key>
-				<!-- The selection weight. By making it bigger than the other option we make normal thrumbo more likely to be picked. -->
-				<value>2</value>
-			</li>
-			<li>
-				<!-- The animal PawnKindDef -->
-				<key>AlphaThrumbo</key>
-				<!-- By making this weight much smaller we make alpha thrumbo less likely to be picked. Useful for having rare outcomes. -->
-				<value>0.25</value>
-			</li>
+			<!-- The PawnKindDef. It will have the default weight of 1. -->
+			<Thrumbo />
+			<!-- The PawnKindDef with a specified weight. -->
+			<!-- By making this weight much smaller we make alpha thrumbo less likely to be picked. Useful for having rare outcomes. -->
+			<AlphaThrumbo>0.1</AlphaThrumbo>
 		</otherPawnKindsByWeight>
 	</li>
 </modExtensions>
