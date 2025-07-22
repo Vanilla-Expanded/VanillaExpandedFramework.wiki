@@ -6,8 +6,6 @@ The framework has a few StatDefs that can be used like the base game StatDefs. F
 * Stat - Ranged weapon cooldown factor (**VEF_VerbCooldownFactor**): The cooldown on weapons is multiplied by this value.
 * Stat - Shield max energy offset (**VEF_EnergyShieldEnergyMaxOffset**): Offset of the maximum shield energy that the user can boost through various means.
 * Stat - Shield max energy factor (**VEF_EnergyShieldEnergyMaxFactor**): Factor of the maximum shield energy that the user can boost through various means.
-* Stat - Shield max energy (**VEF_EnergyShieldEnergyMaxPawn**): The maximum energy a shield generator can have at one time. More energy absorbs more damage.
-* Stat - Shield recharge rate (**VEF_EnergyShieldRechargeRatePawn**): The rate at which a shield gains energy as long as it is not broken.
 * Stat - Shield radius (**VEF_EnergyShieldRadiusPawn**): The area covered when the energy shield is active.
 * Stat - Melee attack speed factor (**VEF_MeleeAttackSpeedFactor**): A multiplier on melee attack speed.
 * Stat - Range attack speed factor (**VEF_RangeAttackSpeedFactor**): A multiplier on range attack speed.
