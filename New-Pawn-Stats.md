@@ -52,3 +52,5 @@ You can do a drug that does this:
             <VEF_MassCarryCapacity>1.2</VEF_MassCarryCapacity>
 </statFactors>
 ```
+
+It would be a very stupid drug, but hey.
