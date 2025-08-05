@@ -16,99 +16,111 @@ GeneExtension is the main way to add custom behaviours to genes. You can use any
 * **Offsets**: Offset the gene graphic data depending on specific conditions like bodytype.
 
 ```cs
-    public class GeneExtension : DefModExtension
-    {
+public class GeneExtension : DefModExtension
+{
+    public bool renderCacheOff = false;
 
-        //Custom gene backgrounds
-        public string backgroundPathEndogenes;
-        public string backgroundPathXenogenes;
-        public string backgroundPathArchite;
+    //Custom gene backgrounds
+    public string backgroundPathEndogenes;
+    public string backgroundPathXenogenes;
+    public string backgroundPathArchite;
 
-        //Applies hediffs to existing body parts when the gene is acquired
-        public List<HediffToBodyparts> hediffsToBodyParts;
-        //Applies a hediff to the whole body when the gene is acquired
-        public HediffDef hediffToWholeBody;
+    //Applies hediffs to existing body parts when the gene is acquired
+    public List<HediffToBodyparts> hediffsToBodyParts;
+    //Applies a hediff to the whole body when the gene is acquired
+    public HediffDef hediffToWholeBody;
 
-        //Makes "fur" associated with this gene use the body's colour, instead of the hair
-        public bool useSkinColorForFur = false;
-        //Makes "fur" associated with this gene use the body's and hair's colours
-        public bool useSkinAndHairColorsForFur = false;
-        //Keeps "fur" untinted
-        public bool dontColourFur = false;
-        //Switches "fur" shader to be CutoutComplex rather than skin shader.
-        public bool useMaskForFur = false;
-        //Fur hides the body graphic underneath completely
-        public bool furHidesBody = false;
+    //Makes "fur" associated with this gene use the body's colour, instead of the hair
+    public bool useSkinColorForFur = false;
+    //Makes "fur" associated with this gene use the body's and hair's colours
+    public bool useSkinAndHairColorsForFur = false;
+    //Keeps "fur" untinted
+    public bool dontColourFur = false;
+    //Switches "fur" shader to be CutoutComplex rather than skin shader.
+    public bool useMaskForFur = false;
+    //Fur hides the body graphic underneath completely
+    public bool furHidesBody = false;
 
-        //Reference to a thingsetmaker that makes pawns with this gene start play with some things (only on game start)
-        public ThingSetMakerDef thingSetMaker = null;
+    //Reference to a thingsetmaker that makes pawns with this gene start play with some things (only on game start)
+    public ThingSetMakerDef thingSetMaker = null;
 
-        //Gender bender
-        public bool forceMale = false;
-        public bool forceFemale = false;
+    //Gender bender
+    public bool forceMale = false;
+    public bool forceFemale = false;
 
-        // Gene will be active for a given gender only
-        public Gender forGenderOnly;
+    // Gene will be active for a given gender only
+    public Gender forGenderOnly;
 
-        //Custom blood thingDef, custom blood icon, custom flood splash effecter, custom wounds from a fleshtype
-        public ThingDef customBloodThingDef = null;
-        public string customBloodIcon = "";
-        public EffecterDef customBloodEffect = null;
-        public FleshTypeDef customWoundsFromFleshtype = null;
-        public ThingDef customBloodSmearThingDef = null;
+    //Custom blood thingDef, custom blood icon, custom flood splash effecter, custom wounds from a fleshtype
+    public ThingDef customBloodThingDef = null;
+    public string customBloodIcon = "";
+    public EffecterDef customBloodEffect = null;
+    public FleshTypeDef customWoundsFromFleshtype = null;
+    public ThingDef customBloodSmearThingDef = null;
 
-        //Custom vomit thingDef, custom vomit effecter
-        public ThingDef customVomitThingDef = null;
-        public EffecterDef customVomitEffect = null;
-        //Custom meat thingDef when butchered. Looks like meat is back on the menu, boys!
-        public ThingDef customMeatThingDef = null;
-        //Custom leather thingDef when butchered
-        public ThingDef customLeatherThingDef = null;
-        //List of foods considered human meat
-        public List<ThingDef> defsTreatedAsHumanMeat = null;
-        //List of stuff considered human leather
-        public List<ThingDef> defsTreatedAsHumanLeather = null;
+    //Custom vomit thingDef, custom vomit effecter
+    public ThingDef customVomitThingDef = null;
+    public EffecterDef customVomitEffect = null;
+    //Custom meat thingDef when butchered. Looks like meat is back on the menu, boys!
+    public ThingDef customMeatThingDef = null;
+    //Custom leather thingDef when butchered
+    public ThingDef customLeatherThingDef = null;
+    //List of foods considered human meat
+    public List<ThingDef> defsTreatedAsHumanMeat = null;
+    //List of stuff considered human leather
+    public List<ThingDef> defsTreatedAsHumanLeather = null;
 
-        //Disease progression factor. Diseases will advance (when not immunized) by this factor
-        public float diseaseProgressionFactor = 1f;
+    //Disease progression factor. Diseases will advance (when not immunized) by this factor
+    public float diseaseProgressionFactor = 1f;
 
-        //Hide gene from appearing on the xenotype creation screen. Useful for special genes that only appear as rewards during gameplay.
-        public bool hideGene = false;
+    //Hide gene from appearing on the xenotype creation screen. Useful for special genes that only appear as rewards during gameplay.
+    public bool hideGene = false;
+    //Prevent the gene from being extracted in gene extractors. Useful for special/situational/temporary genes that would get removed if implanted into normal pawn.
+    public bool disableGeneExtraction = false;
 
-        //Makes this gene cause no skill loss for a given skill.
-        public SkillDef noSkillLoss = null;
-        //Makes this gene give the pawn recreation when gaining XP on a given skill.
-        public SkillDef skillRecreation = null;
-        //Makes this gene multiply skill loss of all skills by this factor
-        public float globalSkillLossMultiplier = 1f;
-        //Makes this gene make pawns lose skill when below 10
-        public bool skillDegradation = false;
+    //Makes this gene cause no skill loss for a given skill.
+    public SkillDef noSkillLoss = null;
+    //Makes this gene give the pawn recreation when gaining XP on a given skill.
+    public SkillDef skillRecreation = null;
+    //Makes this gene multiply skill loss of all skills by this factor
+    public float globalSkillLossMultiplier = 1f;
+    //Makes this gene make pawns lose skill when below 10
+    public bool skillDegradation = false;
 
-        //Makes pregancies advance faster or slower
-        public float pregnancySpeedFactor = 1f;
+    //Makes pregancies advance faster or slower
+    public float pregnancySpeedFactor = 1f;
 
-        // Makes pawns with this gene have a higher chance of getting food-binge mental break.
-        public float foodBingeMentalBreakSelectionChanceFactor = 1;
+    // Makes pawns with this gene have a higher chance of getting food-binge mental break.
+    public float foodBingeMentalBreakSelectionChanceFactor = 1;
 
-        public bool doubleNegativeFoodThought = false;
+    public bool doubleNegativeFoodThought = false;
 
-        // Size by age
-        public SizeByAge sizeByAge = null;
+    // Size by age
+    public SizeByAge sizeByAge = null;
 
-        //Makes genes scale body per lifestages, only works for gene graphics currently
-        public Dictionary<LifeStageDef, Vector2> bodyScaleFactorsPerLifestages;
+    //Makes genes scale body per lifestages, only works for gene graphics currently
+    public Dictionary<LifeStageDef, Vector2> bodyScaleFactorsPerLifestages;
 
-        public BodyTypeDef forcedBodyType;
-        public string bodyNakedGraphicPath;
-        public string bodyDessicatedGraphicPath;
-        public string headDessicatedGraphicPath;
-        public string skullGraphicPath;
+    public BodyTypeDef forcedBodyType;
+    public string bodyNakedGraphicPath;
+    public string bodyDessicatedGraphicPath;
+    public string headDessicatedGraphicPath;
+    public string skullGraphicPath;
 
-        public List<GeneDef> applySkinColorWithGenes;
+    public List<GeneDef> applySkinColorWithGenes;
 
-        public float? bodyScaleFactor, headScaleFactor;
+    public float? bodyScaleFactor, headScaleFactor;
 
-    }
+    // Pawn move speed factors, based off of PawnKindDef.moveSpeedFactorByTerrainTag.
+    // An additional feature is that you're able to include a speed factor that with
+    // a tag that will be only applied once across all genes with that specific tag,
+    // allowing you to create a multitude of genes with a bonus that will only apply once.
+    // Currently, just like PawnKindDef.moveSpeedFactorByTerrainTag,
+    // this does not apply to pathfinding calculation, only movement speed.
+    // Once Ludeon makes PawnKindDef.moveSpeedFactorByTerrainTag apply to
+    // pathfinding path cost we should match it in a similar manner.
+    public Dictionary<string, List<MoveSpeedFactor>> moveSpeedFactorByTerrainTag;
+}
 ```
 # How do I use this code?
 
