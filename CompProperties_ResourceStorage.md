@@ -68,8 +68,12 @@ You will also need to add to your def (if `drawStorageBar` is True):
 If you want the storage to explode when damaged, and the explosion size scaling with how full the storage is, you can use the `CompProperties_ExplosiveContent` comp.
 ```xml
 <li Class="PipeSystem.CompProperties_ExplosiveContent">
-  <!-- 0 when empty, 12 when full -->
+  <!-- 1.5 when empty, 12 when full. Min radius is optional and starts at 0 if unspecified. -->
+  <!-- You can swap those around so min radius is higher than max radius, making explosions smaller the more content there is in the container. -->
   <explosiveMaxRadius>12</explosiveMaxRadius>
+  <explosiveMinRadius>1.5</explosiveMinRadius>
+  <!-- The minimum radius an explosion needs to actually happen. Useful for preventing explosions when content is almost empty. -->
+  <radiusRequiredForExplosion>2.5</radiusRequiredForExplosion>
   <!-- Vanilla options below -->
   <explosiveDamageType>Flame</explosiveDamageType>
   <destroyThingOnExplosionSize>2</destroyThingOnExplosionSize>
