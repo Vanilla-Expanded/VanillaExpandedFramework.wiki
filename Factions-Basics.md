@@ -2,6 +2,7 @@
 
 Faction functionality in the VE Framework is mostly handled through a Def Mod Extension:
 
+* [Contraband system](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Contraband-system), a system that allows you to specify a list of objects that will provoke a faction reaction when sold / gifted 
 * [Faction Def Mod Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Faction-Def-Mod-Extension), def extension that handles all the faction functionality
 
 # How do I use this code?
