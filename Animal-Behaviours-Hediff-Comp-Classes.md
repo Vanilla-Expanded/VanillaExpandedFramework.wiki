@@ -9,6 +9,7 @@ The AnimalBehaviours module of the framework has some comp classes that can be a
 * [Animation](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Hediff-Animation): Makes the hediff carrier have a given animation
 * [Explode On X](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Explode-on-x): Makes the hediff carrier explode under certain conditions
 * [Heat Pusher](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Hediff-heat-pusher): Makes the hediff carrier push positive or negative heat
+* [Passive research](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Passive-research): Makes the hediff carrier passively add research points to the currently selected research project
 * [Polluter](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Hediff-Polluter): Makes the hediff carrier cause pollution on a timer
 * [Psyfocus regeneration](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Psyfocus-regeneration): Makes the hediff carrier restore psyfocus without meditation over time
 * [Turn When Dead](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Turn-When-Dead): When this hediff carrier dies, it will turn into another
