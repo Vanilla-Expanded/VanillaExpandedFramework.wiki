@@ -8,7 +8,7 @@ For an apparel (because this can be added to Pawns too!):
 You'll also need a comp class, VEF.Apparels.CompProperties_ShieldBubble:
 
 ```xml
-<li Class="VFECore.CompProperties_ShieldBubble">
+<li Class="VEF.Apparels.CompProperties_ShieldBubble">
 	<EnergyShieldRechargeRate>0.1</EnergyShieldRechargeRate>	<!-- Set the shield energy recharge rate -->
 	<EnergyShieldEnergyMax>100</EnergyShieldEnergyMax>	        <!-- Set the shield max energy -->
 	<blockRangedAttack>true</blockRangedAttack>	                <!-- Set if it blocks incoming ranged attack -->
