@@ -23,6 +23,8 @@ Thirdly, you need a mod extension that tells details to the main class what to p
 ```c#
     public ThingDef buildingLeft = null;
     public SoundDef deconstructSound = null;
+    //If swappingTimer is set to something higher than -1, the building will just swap on a timer on its own, no need for being called from code
+    public int swappingTimer = -1;
 ```
 
 # Please, I beg you, a crumb of example
