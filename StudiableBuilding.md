@@ -37,6 +37,8 @@ Thirdly, you need a mod extension that tells details to the main class what to p
     public bool craftingInspiration;
     public SkillDef skillForStudying;
     public string overlayTexture;
+    public bool showProgressBar = false;
+    public bool showResearchEffecter = true;
 ```
 
 # Please, I beg you, a crumb of example
