@@ -12,6 +12,7 @@ The Plants module of Vanilla Expanded Framework adds a few plant classes that wi
 * **Plant_PrefersRockyAndNoFrost**: plant will only grow at normal speed in rocky terrain. In other terrains with higher fertility it will grow at -40% speed. It will also receive penalties under 20ºC, till 10ºC
 * **Plant_Resistant**: plant will regenerate damage
 * **Plant_WaterNearby**: plant will only grow at normal speed if there is water in a 6 tile radius. Otherwise it will receive a -25% penalty
+* **Plant_WinterBlooming**: plant will change graphic in winter. You'll also need the [Winter Blooming Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Winter-Blooming-Extension), or your plant will just become an oak...
 
 # How do I use this code?
 
