@@ -9,6 +9,8 @@ WinterBloomingExtension allows you to change the graphic of the plant come winte
 
 # How do I use this code?
 
+This extension will only work for plants with the VEF.Plants.Plant_WinterBlooming class, you need to put this in the `<thingClass>` tag of the plant's def.
+
 Def Extensions are added to the `<modExtensions>` tag of the ThingDef of the plant you want to add them to.
 
 If you aren't sure if the def ALREADY has an extension (for example, if you think another mod will add their own), always use XPATH (xml patching) to add an extension, as there is already a PatchOperationAddModExtension to ensure they don't collide.
