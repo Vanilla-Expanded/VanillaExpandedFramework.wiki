@@ -24,12 +24,12 @@ Below, an example of the comp, the building do not need to tick (🟢 mean it de
   <!-- False if the bar should be horizontal, true if it should be vertical -->
   <barHorizontal>false</barHorizontal>
   <!-- False if the bar shouldn't rotate together with the building, true if it should -->
-  <rotateBarWithBuilding>true</rotateBarWithBuilding>
+  <rotateBarWithBuilding>true</rotateBarWithBuilding> 🟢
   <!-- True if the contents can spoil when unpowered, and the storage won't accept anymore stuff if it's unpowered -->
   <!-- Requires the storage to use any ticker type -->
   <contentRequirePower>false</contentRequirePower>
   <!-- True if the contents spoiling time is paused while held in a freezer (under 0°C/32°F) -->
-  <preventRotInNegativeTemp>true</preventRotInNegativeTemp>
+  <preventRotInNegativeTemp>true</preventRotInNegativeTemp> 🟢
   <!-- How many days it will take for the contents to spoil without power -->
   <daysToRotStart>0.75</daysToRotStart>
   <!-- Only use this if you want the player to be able to tell pawn to extract stuff -->
@@ -49,7 +49,7 @@ Below, an example of the comp, the building do not need to tick (🟢 mean it de
     <!-- True if only allowed to extract exact amount, false if any amount (at least 1) under the specified extractAmount can be extracted -->
     <extractExactAmount>false</extractExactAmount>
     <!-- True if extractTime will be multiplied by the amount extracted -->
-    <extractTimeScalesWithAmount>false</extractTimeScalesWithAmount>
+    <extractTimeScalesWithAmount>false</extractTimeScalesWithAmount> 🟢
     <!-- The thing spawned after extract -->
     <thing>Chemfuel</thing>
     <!-- 1 spawned, 1*X less in the grid (supports fractions) -->
@@ -82,14 +82,14 @@ Below, an example of the comp, the building do not need to tick (🟢 mean it de
       <!-- Required for filth, optional for items/buildings (treated as unlimited range) -->
       <maxRadius>4</maxRadius>
       <!-- True if the thing should be spawned when the storage is deconstructed by a pawn -->
-      <spawnWhenDeconstructed>true</spawnWhenDeconstructed>
+      <spawnWhenDeconstructed>true</spawnWhenDeconstructed> 🟢
       <!-- True if the thing should be spawned when the storage is destroyed -->
-      <spawnWhenDestroyed>true</spawnWhenDestroyed>
+      <spawnWhenDestroyed>true</spawnWhenDestroyed> 🟢
       <!-- True if the thing should be spawned when the storage building is refunded (for example, if pit gate starts opening under it) -->
       <!-- It's a separate option from others in case we only give partial refund when deconstructed/destroyed, while full one for actual refund -->
-      <spawnWhenRefunded>true</spawnWhenRefunded>
+      <spawnWhenRefunded>true</spawnWhenRefunded> 🟢
       <!-- When thing to spawn is a building, this determines if it should be spawned as a minified thing (if possible) or a building -->
-      <spawnMinified>true</spawnMinified>
+      <spawnMinified>true</spawnMinified> 🟢
     </li>
     <li>
       <!-- Additional things that can be spawned when destroyed -->
