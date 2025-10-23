@@ -21,4 +21,21 @@ In the PipeNetDef, there is this option:
   </li>
 </linkToRefuelables>
 ```
-It adds CompProperties_RefillWithPipes to all buildings that have CompRefuelable and that can be refuelled using `thing`. This option **do not** add the comp to ItemProcessors.
+It adds CompProperties_RefillWithPipes to all buildings that have CompRefuelable (or its subtypes) and that can be refueled using `thing`. This option **do not** add the comp to ItemProcessors.
+
+To disable automatic linking of refuelables, you can give such a refuelable the `AutoRefuelableLinkingExtension` def mod extension:
+```xml
+<ThingDef>
+  <!-- All your def data here -->
+  <modExtensions>
+    <li Class="PipeSystem.AutoRefuelableLinkingExtension">
+      <!-- A list of pipe nets which this refuelable won't automatically link with -->
+      <disabledAutoLinkingNetDefs>
+        <li>VCHE_ChemfuelNet</li>
+        <liVNPE_NutrientPasteNet></li>
+      </disabledAutoLinkingNetDefs>
+    </li>
+    <!-- Other mod extensions -->
+  </modExtensions>
+</ThingDef>
+```
