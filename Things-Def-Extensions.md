@@ -3,7 +3,7 @@
 The Things module adds a couple def mod extensions:
 
 * [Stuff Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Stuff-Extension): tweaks the way a ThingDef is used as a stuff
-* [ThingDef Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/ThingDeg-Extension): a catch-all extension that covers a lot of tweaks
+* [ThingDef Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/ThingDef-Extension): a catch-all extension that covers a lot of tweaks
 
 # How do I use this code?
 
