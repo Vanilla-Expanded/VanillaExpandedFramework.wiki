@@ -3,7 +3,8 @@
 The Plants module adds two def mod extensions:
 
 * [Dual Crop Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Dual-Crop-Extension): Allows dual crops, ie crops that harvest into two different ingredients.
-* [Winter Blooming Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Winter-Blooming-Extension): Congigurable graphics for plants during the winter period (for example, cherry trees)
+* [Winter Blooming Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Winter-Blooming-Extension): Configurable graphics for plants during the winter period (for example, cherry trees)
+* [Sower Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/SowerExtension): Allows you to assign extra sow tags to a sower building
 
 # How do I use this code?
 
