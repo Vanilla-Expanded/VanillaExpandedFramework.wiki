@@ -6,24 +6,25 @@ Below, an example of the comp, the building need to tick (🟢 mean it default t
 ```xml
 <li Class="PipeSystem.CompProperties_ResourceProcessor">
   <pipeNet>VCHE_ChemfuelNet</pipeNet>
-  <!-- Ttrue to see the fill percent in the inspect tab-->
+  <!-- True to see the fill percent in the inspect tab-->
   <showBufferInfo>false</showBufferInfo> 🟢
   <!-- The possible results, if only one is available, no choice gizmo will be added -->
   <results>
     <li>
-      <!-- Amount needed to start the process -->
+      <!-- Amount needed to start the process, supports fractions -->
       <countNeeded>1</countNeeded>
       <!-- Ticks to finish process -->
       <eachTicks>300</eachTicks>
       <!-- Output to net -->
       <net>AnotherNet</net>
-      <!-- Amount to output -->
+      <!-- Amount to output, supports fractions -->
       <netCount>3</netCount>
       <!-- It will always try to output to net first. 
            If the net have more than two buildings but no capacity, process stop -->
       <!-- Produced thing -->
       <thing>Chemfuel</thing>
       <!-- Stack size of produced thing -->
+      <!-- Supports fractions - value will be rounded down, and the fractional part will be added to the count the next time a thing is produced -->
       <thingCount>3</thingCount>
     </li>
   </results>
