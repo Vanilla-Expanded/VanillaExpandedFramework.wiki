@@ -14,7 +14,9 @@ CompThoughtEffecter is a comp class that causes nearby pawns to get a given Thou
 ```
 # How do I use this code?
 
-It is a comp class, so you just add it in XML in the `<comps>` tag. For example, this allows the Helixien Slug in Alpha Animals cause a "disgusted" thought in nearby pawns
+It is a comp class, so you just add it in XML in the `<comps>` tag. For example, this allows the Helixien Slug in Alpha Animals cause a "disgusted" thought in nearby pawns.
+
+**Note:** Thoughts are not applied if the pawn is downed, or has a psychic sensitivity of 0.
 
 ```xml
 <comps>
