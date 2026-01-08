@@ -49,7 +49,7 @@ As an example here is the chemdrench terrain in VFE Medieval 2:
     <designationHotKey>Misc6</designationHotKey>
     <uiOrder>2011</uiOrder>
 	<terrainComps>
-		<li Class="VFECore.TerrainCompProperties_FireSpreader">
+		<li Class="VEF.Maps.TerrainCompProperties_FireSpreader">
 			<spreadTimer>8</spreadTimer>		
 		</li>		
 	</terrainComps>
