@@ -4,7 +4,7 @@ ApparelExtension adds a few new behaviours to apparel:
 
 ```c#
        public float skillGainModifier = 1f;
-       public List<WorkTags> workDisables;
+       public WorkTags workDisables;
        public List<SkillDef> skillDisables;
 
        public List<StatModifier> equippedStatFactors;
