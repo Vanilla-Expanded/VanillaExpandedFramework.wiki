@@ -1,6 +1,6 @@
 [<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Apparel)
 
-ApparelExtension adds a few new behaviours to apparel:
+ApparelExtension adds a few new behaviours to apparel **or weapons**:
 
 ```c#
        public float priority = 0f;
@@ -19,11 +19,14 @@ ApparelExtension adds a few new behaviours to apparel:
        public bool preventKillingUntilBrainMissing;
        public bool preventBleeding;
 
+       // Apparel-only. Doesn't apply to weapons.
        public List<ThingDef> secondaryApparelGraphics;
        public bool isUnifiedApparel;
        public bool hideHead;
        public bool showBodyInBedAlways;
 ```
+
+ApparelExtension, despite what the name may suggest, support equipment (weapons/tools). The functionality was added later on, but the name was kept for backwards compatibility reasons.
 
 PawnCapacityMinLevel is a container class:
 
