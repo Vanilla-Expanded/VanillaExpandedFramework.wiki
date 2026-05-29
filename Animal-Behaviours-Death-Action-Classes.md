@@ -1,6 +1,6 @@
 [<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Animal-Behaviours-Basics)
 
-The AnimalBehaviours module of Vanilla Expanded Framework adds two death action classes:
+The AnimalBehaviours module of Vanilla Expanded Framework adds several death action classes:
 
 * DeathActionWorker_DropOnDeath: used by [CompDropOnDeath](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Drop-on-Death), explained there. This class is **OBSOLETE**, use [DeathActionWorker_SpawnItemsAndFilth](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/DeathActionWorker_SpawnItemsAndFilth) instead.
 * [DeathActionWorker_ConfigurableExplosion](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/DeathActionWorker_ConfigurableExplosion), like the base game class, only allows you to configure explosion parameters
