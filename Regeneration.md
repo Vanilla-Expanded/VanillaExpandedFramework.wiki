@@ -11,6 +11,9 @@ CompRegeneration is a comp class that allows an animal to regenerate wounds
           public bool needsWater = false;
           public bool onlyBleeding = false;
           public bool onlyTendButNotHeal = false;
+          public bool healOneTendOne = false;
+          public float tendMin = 0.7f;
+          public float tendMax = 1f;
 
           //If not null, regeneration will only affect this BodyPartDef
           public BodyPartDef bodypart =null;
