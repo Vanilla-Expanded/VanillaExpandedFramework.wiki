@@ -4,7 +4,7 @@ The Maps module adds several def mod extensions:
 
 * [Map Condition Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/MapConditionExtension): Provides new functionality for map conditions
 * [Roof Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/RoofExtension): Provides new roof functionality
-* [Tile Mutator Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/TileMutatorExtension): Provides new functionality for Odyssey's tile mutators
+* [Tile Mutator Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/TileMutatorExtension): Provides new functionality for Odyssey's tile mutators. **IMPORTANT**: This requires a feature to be toggled, learn how here: [OptionalFeatures](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/OptionalFeatures)
 * [World Object Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/WorldObjectExtension): Provides new functionality for world objects
 
 # How do I use this code?
