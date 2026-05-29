@@ -22,6 +22,6 @@ If you want your mod to use these parts of the code that are usually not loaded,
 
 See that "Activate" tag? There's where you can choose what to activate. At the moment there are several parts of the Framework using this system:
 
-* IdeoFloatMenuPlus: Adds an improved and expanded precept selection menu to the Ideology creation screen.
-* TileMutatorMechanics: Allows the TileMutatorExtension to work, which adds functionality for Odyssey's tile mutators
-* WeaponTraitDefMechanics: Allows the WeaponTraitDefExtension to work, which adds functionality for Odyssey's ranged weapon traits
+* **IdeoFloatMenuPlus**: Adds an improved and expanded precept selection menu to the Ideology creation screen.
+* **TileMutatorMechanics**: Allows the TileMutatorExtension to work, which adds functionality for Odyssey's tile mutators
+* **WeaponTraitDefMechanics**: Allows the WeaponTraitDefExtension to work, which adds functionality for Odyssey's ranged weapon traits
