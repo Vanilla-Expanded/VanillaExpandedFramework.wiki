@@ -13,6 +13,8 @@ The AnimalBehaviours module of the framework has some comp classes that can be a
 * [Polluter](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Hediff-Polluter): Makes the hediff carrier cause pollution on a timer
 * [Psyfocus regeneration](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Psyfocus-regeneration): Makes the hediff carrier restore psyfocus without meditation over time
 * [Turn When Dead](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Turn-When-Dead): When this hediff carrier dies, it will turn into another
+* [Reduce prisoner certainty](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Reduce-prisoner-certainty): This hediff will reduce prisoner certainty periodically
+* [Reduce prisoner resistance](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Reduce-prisoner-resistance): This hediff will reduce prisoner resistance periodically
 * [Resurrect](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Resurrect): When this hediff carrier dies, it will resurrect a configurable amount of times
 * [Spawner](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Hediff-Spawner): The carrier of this hediff periodically spawns items nearby
 * [Spawn pawn on max severity](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Spawn-pawn-on-max-severity): A new pawn will be spawned when the hediff reaches 1 severity
