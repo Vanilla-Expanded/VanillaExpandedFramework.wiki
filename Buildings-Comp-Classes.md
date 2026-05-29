@@ -3,6 +3,7 @@
 The Furniture module of the framework has several comp classes that can be added to any Building to provide special behaviours:
 
 - [Bouncing Arrow](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Bouncing-Arrow): Displays a bouncing arrow over the building
+- [Building Calls](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Building-Calls): Makes a building produce periodic noises, like some animals do in base game
 - [Configurable Spawner](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Configurable-Spawner): A slightly more configurable version of the base game spawner
 - [Custom Cause Hediff AoE](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Custom-Cause-Hediff-AoE): Roughly based off of CompCauseHediff_AoE, however it's changed to fit our needs, as well as making it possible to modify if further with subclasses
 - [Customizable Graphic](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Customizable-Graphic): Allows the building graphic to be customizable via menu
