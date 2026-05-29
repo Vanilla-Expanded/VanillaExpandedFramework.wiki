@@ -25,7 +25,7 @@ The AnimalBehaviours module of the framework has A LOT of comp classes that can 
 * [Diseases After Period](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Diseases-After-Period): After a set amount, the animal will begin to acquire hediffs
 * [Doesn't flee](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Doesnt-flee): Makes an animal not flee from combat when fired upon
 * [Draftability](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Draftability): Makes an animal draftable like any other colonist. They can be forced to move and attack
-* OBSOLETE, use [DeathActionWorker_SpawnItemsAndFilth](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/DeathActionWorker_SpawnItemsAndFilth) instead [Drop on Death](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Drop-on-Death): Makes an animal drop resources immediately when killed
+* [Drop on Death](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Drop-on-Death): Makes an animal drop resources immediately when killed. **OBSOLETE**, use [DeathActionWorker_SpawnItemsAndFilth](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/DeathActionWorker_SpawnItemsAndFilth) instead
 * [Eat Weird Food](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Eat-Weird-Food): Makes animals have any dietary needs you choose
 * [Electrified](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Electrified): Makes creatures recharge batteries nearby
 * [Enrage Other Pawns](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Enrage-Other-Pawns): Causes other animals to go manhunter when it does
