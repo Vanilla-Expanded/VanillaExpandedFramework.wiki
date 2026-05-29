@@ -17,7 +17,7 @@
 * [Hediffs](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Hediffs)
 * [Maps](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Maps)
 * [Memes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Memes)
-* OptionalFeatures
+* [OptionalFeatures](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/OptionalFeatures)
 * [Pawns](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Pawns)
 * [Planet](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Planet-Basics)
 * [Plants](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Plants)
