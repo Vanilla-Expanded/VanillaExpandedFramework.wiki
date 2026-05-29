@@ -61,6 +61,7 @@ The AnimalBehaviours module of the framework has A LOT of comp classes that can 
 * [Produces no filth](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Produces-no-filth): Makes the animal produce and spread no filth
 * [Refueling](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Refueling): Makes an animal refuel nearby specified buildings
 * [Regeneration](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Regeneration): Makes the animal regenerate its own health
+* [Spawn pawns on missing body parts](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Spawn-pawns-on-missing-body-parts): Makes the animal spawn other pawns when it loses a body part
 * [State After Health Loss](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/State-After-Health-Loss): Makes the animal get a given mind state after losing a given amount of health
 * [Summon On Spawn](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Summon-On-Spawn): Summons other animals when this animal is spawned on a map
 * [Swallow Whole](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Swallow-Whole): Makes animal capable of swallowing other animals or colonists whole, and digesting them after its stomach is full
