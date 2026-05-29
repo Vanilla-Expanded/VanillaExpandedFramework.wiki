@@ -1,5 +1,7 @@
 [<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Animal-Behaviours-Comp-Classes)
 
+This class is OBSOLETE, use [DeathActionWorker_SpawnItemsAndFilth](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/DeathActionWorker_SpawnItemsAndFilth) instead. We keep it for compatibility reasons, but there is no need to use it now that we have DeathActionProperties
+
 CompDropOnDeath is a comp class that makes an animal drop a resource on death, with a configurable drop chance. It is also customizable to produce a random item.
 ```c#
         //CompDropOnDeath makes an animal drop a resource when killed
