@@ -8,6 +8,9 @@ CompRandomBuildingGraphic allows you to assign random graphics to any building, 
         //A list of image paths
         public List<string> randomGraphics;
 
+        //A list of names that will be displayed instead of the image file names. Match the size of randomGraphics or it will explode
+        public List<string> optionalNames;
+
         //By default, the building will spawn with an image from randomGraphics chosen at random, but the modder can disable that 
         public bool startAsRandom = true;
 
@@ -19,6 +22,12 @@ CompRandomBuildingGraphic allows you to assign random graphics to any building, 
 
         //And I just noticed that this one is redundant (disables both buttons), but fuck it, I give you options and YOU'LL LIKE IT
         public bool disableAllButtons = false;
+
+        //By default images will use _north
+        public bool useSouthOrientation = false;
+
+        //This field is used to get around xml inheritance grabbing the comp for children of a def (eg Slab beds inheriting from Bed)
+        public ThingDef onlyApplyToThisDef = null;
 ```
 
 # How do I use this code?
