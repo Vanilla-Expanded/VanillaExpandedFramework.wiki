@@ -4,7 +4,7 @@ The Maps module includes code that modifies the way maps and biomes work
 
 * [Active Terrains](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Active-Terrains), by default, terrains in RimWorld don't tick, this system changes that
 * [Maps Def Classes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Maps-Def-Classes), new defs for maps
-
+* [Maps Def Mod Extensions](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Maps-Def-Mod-Extensions), new extensions providing new functionality for maps
 
 # How do I use this code?
 
