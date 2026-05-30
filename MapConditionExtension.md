@@ -1,4 +1,4 @@
-[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Memes)
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Maps-Def-Mod-Extensions)
 
 MapConditionExtension is a def extension that adds a few custom behaviours for map conditions. At the moment, it is mostly used by Vanilla Furniture Expanded - Power
 
