@@ -3,27 +3,30 @@
 ApparelExtension adds a few new behaviours to apparel **or weapons**:
 
 ```c#
-       public float priority = 0f;
+      public float priority = 0f;
 
-       public float skillGainModifier = 1f;
-       public WorkTags workDisables;
-       public List<SkillDef> skillDisables;
+      public float skillGainModifier = 1f;
+      public WorkTags workDisables = WorkTags.None;
+      public List<SkillDef> skillDisables;
 
-       public List<StatModifier> equippedStatFactors;
-       public List<TraitRequirement> traitsOnEquip;
-       public List<TraitRequirement> traitsOnUnequip;
-       public List<PawnCapacityMinLevel> pawnCapacityMinLevels;
-       public bool preventDowning;
-       public bool preventKilling;
-       public float preventKillingUntilHealthHPPercentage = 1f;
-       public bool preventKillingUntilBrainMissing;
-       public bool preventBleeding;
+      public List<StatModifier> equippedStatFactors;
+      // Using TraitRequirement. Specifying traits without a degree is still possible and done
+      // exactly the same as before, but it's now possible to include degree data as well.
+      public List<TraitRequirement> traitsOnEquip;
+      public List<TraitRequirement> traitsOnUnequip;
+      public List<PawnCapacityMinLevel> pawnCapacityMinLevels;
+      public bool preventDowning;
+      public bool preventKilling;
+      public float preventKillingUntilHealthHPPercentage = 1f;
+      public bool preventKillingUntilBrainMissing;
+      public bool preventBleeding;
+      public bool destroyedOnDeath = false;
 
-       // Apparel-only. Doesn't apply to weapons.
-       public List<ThingDef> secondaryApparelGraphics;
-       public bool isUnifiedApparel;
-       public bool hideHead;
-       public bool showBodyInBedAlways;
+      // Apparel-only properties.
+      public List<ThingDef> secondaryApparelGraphics;
+      public bool isUnifiedApparel;
+      public bool hideHead;
+      public bool showBodyInBedAlways;
 ```
 
 ApparelExtension, despite what the name may suggest, support equipment (weapons/tools). The functionality was added later on, but the name was kept for backwards compatibility reasons.
