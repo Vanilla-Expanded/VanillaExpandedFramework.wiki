@@ -1,6 +1,8 @@
 [<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Maps)
 
-The Maps module adds several tile mutator workers that interface with our def extension, [TileMutatorExtension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/TileMutatorExtension):
+The Maps module adds several tile mutator workers that interface with our def extension, [TileMutatorExtension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/TileMutatorExtension).
+
+If you don't also define a TileMutatorExtension these workers do nothing and probably spew errors. TileMutatorExtension requires an optional feature to be toggled, learn how here: [OptionalFeatures](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/OptionalFeatures)
 
 * [TileMutatorWorker_ExtraAnimal](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/TileMutatorWorker_ExtraAnimal): Adds a worker for mutators that add new animals to maps
 * [TileMutatorWorker_GenericKCSGSpawner](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/TileMutatorWorker_GenericKCSGSpawner): Adds a worker for mutators that spawn structures created through our [KCSG](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Exporting-buildings) system
