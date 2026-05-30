@@ -4,7 +4,7 @@ TileMutatorWorker_ExtraAnimal allows you to add a worker to a tile mutator that 
 
 However, since patching the wild spawner is a bit of a pain, what this worker does is detect when a new animal is naturally spawned and then on a configurable chance spawn one of the animals indicated in the TileMutatorExtension. 
 
-If you don't also define a TileMutatorExtension this worker does nothing and probably spews errors. TileMutatorExtension  equires an optional feature to be toggled, learn how here: [OptionalFeatures](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/OptionalFeatures)
+If you don't also define a TileMutatorExtension this worker does nothing and probably spews errors. TileMutatorExtension requires an optional feature to be toggled, learn how here: [OptionalFeatures](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/OptionalFeatures)
 
 # How do I use this code?
 
