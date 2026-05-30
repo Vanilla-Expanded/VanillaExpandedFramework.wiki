@@ -15,7 +15,7 @@ This Def Extension is added to the WorldObjectDef of the roof you want to add th
 
 If you aren't sure if the WorldObjectDef ALREADY has an extension (for example, if you think another mod will add their own), always use XPATH (xml patching) to add an extension, as there is already a PatchOperationAddModExtension to ensure they don't collide.
 
-For example, on Vanilla Gravship Expanded:
+For example, on Vanilla Gravship Expanded, this allows us to disable Vanilla Vehicles Expanded vehicle wrecks from spawning in space maps
 
 ```xml
 <modExtensions>
