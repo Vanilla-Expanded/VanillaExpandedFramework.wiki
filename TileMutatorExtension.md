@@ -5,21 +5,26 @@
 TileMutatorExtension is a def extension that adds a few custom behaviours for the tile mutators added by Odyssey.
 
 ```c#
+      //This is used by TileMutatorWorker_ExtraAnimal
       public List<PawnKindDefAndChance> forcedPawnKindDefs;
 
+      //This is used by TileMutatorWorker_GenericSpawner
       public ThingDef thingToSpawn;
       public IntRange thingToSpawnAmount;
       public List<TerrainDef> terrainValidation;
       public bool allowWater = true;
 
+      //These are used by TileMutatorWorker_GenericPrefabSpawner
       public List<PrefabDef> prefabsToSpawn;
       public IntRange prefabsToSpawnAmount = new IntRange(1, 1);
       public int minSeparationBetweenPrefabs = 10;
 
+      //These are used by TileMutatorWorker_GenericKCSGSpawner
       public List<KCSG.StructureLayoutDef> KCSGStructuresToSpawn;
       public IntRange KCSGStructuresToSpawnAmount = new IntRange(1, 1);
       public int minSeparationBetweenKCSGStructures = 10;
 
+      //These are used by TileMutatorWorker_TerrainSwapper
       public TerrainDef terrainToSwap;
       public TerrainDef terrainToSwapTo;
 
