@@ -1,4 +1,4 @@
-[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Maps-Basics)
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Maps)
 
 The Maps module adds several def mod extensions:
 
