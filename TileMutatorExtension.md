@@ -5,7 +5,7 @@
 TileMutatorExtension is a def extension that adds a few custom behaviours for the tile mutators added by Odyssey.
 
 ```c#
-     public List<PawnKindDefAndChance> forcedPawnKindDefs;
+      public List<PawnKindDefAndChance> forcedPawnKindDefs;
 
       public ThingDef thingToSpawn;
       public IntRange thingToSpawnAmount;
