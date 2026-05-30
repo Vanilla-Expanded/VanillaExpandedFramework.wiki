@@ -5,7 +5,6 @@ The framework has a few StatDefs that can be used like the base game StatDefs. F
 * Stat - Weapon range factor (**VEF_VerbRangeFactor**): The range on weapons is multiplied by this value.
 * Stat - Shield max energy offset (**VEF_EnergyShieldEnergyMaxOffset**): Offset of the maximum shield energy that the user can boost through various means.
 * Stat - Shield max energy factor (**VEF_EnergyShieldEnergyMaxFactor**): Factor of the maximum shield energy that the user can boost through various means.
-* Stat - Shield radius (**VEF_EnergyShieldRadiusPawn**): The area covered when the energy shield is active.
 * Stat - Melee attack damage factor (**VEF_MeleeAttackDamageFactor**): A multiplier on melee attack damage.
 * Stat - Range attack damage factor (**VEF_RangeAttackDamageFactor**): A multiplier on range attack damage.
 * Stat - Ranged Dodge Chance (**VEF_RangedDodgeChance**): Chance to dodge a ranged attack that would've otherwise hit.
