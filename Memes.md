@@ -4,6 +4,7 @@ The Memes module of the Vanilla Expanded Framework includes classes that add fun
 
 * [Meme Custom Defs](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Meme-Custom-Defs), new defs to add new behaviours
 * [Meme Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Meme-Extension), the main way modders have to add new functionality to memes
+* [Optional features](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Memes-Optional-Features), a single optional feature that can be toggled by mod makers
 
 # How do I use this code?
 
