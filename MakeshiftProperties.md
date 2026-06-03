@@ -41,3 +41,7 @@ And then:
 	</li>
 </modExtensions>
 ```
+
+# Current limitation
+
+At the moment Verb_MakeshiftShoot inherits from Verb_ShootWithSmoke, and that needs [MoteProperties](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/MoteProperties) to be defined too. If you need them to be separated please let us know
