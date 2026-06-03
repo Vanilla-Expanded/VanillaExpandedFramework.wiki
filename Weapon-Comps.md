@@ -2,7 +2,7 @@
 
 The Weapons module of the framework has several comp classes that can be added to weapons, projectiles and turrets to provide special behaviours:
 
-- [Explosive shells](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompProperties_Explosive_Shells)
+- [Explosive shells](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompProperties_Explosive_Shells): will make a building explode into shell projectiles when destroyed
 
 # How do I use this code?
 
