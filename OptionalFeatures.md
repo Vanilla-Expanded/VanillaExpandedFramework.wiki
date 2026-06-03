@@ -24,4 +24,4 @@ See that "Activate" tag? There's where you can choose what to activate. At the m
 
 * **IdeoFloatMenuPlus**: Adds an improved and expanded precept selection menu to the Ideology creation screen, allowing search and scroll bars. Used by VE Memes and Alpha Memes, for example.
 * **TileMutatorMechanics**: Allows the [TileMutatorExtension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/TileMutatorExtension) to work, which adds functionality for Odyssey's tile mutators
-* **WeaponTraitDefMechanics**: Allows the WeaponTraitDefExtension to work, which adds functionality for Odyssey's ranged weapon traits
+* **WeaponTraitDefMechanics**: Allows the [WeaponTraitDefExtension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/WeaponTraitDefExtension) to work, which adds functionality for Odyssey's ranged weapon traits
