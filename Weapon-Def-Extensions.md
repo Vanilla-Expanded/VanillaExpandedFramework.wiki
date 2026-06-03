@@ -7,6 +7,7 @@ The Weapons module adds several def mod extensions:
 * [Heavy Weapon](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/HeavyWeapon): Provides some extra functionality for a weapon, turning it into a heavy weapon from Vanilla Weapons Expanded - Heavy weapons
 * [Makeshift Properties](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/MakeshiftProperties): Provides some extra functionality for a weapon, turning it into a makeshift weapon from Vanilla Weapons Expanded - Makeshift
 * [Mote Properties](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/MoteProperties): Provides some extra functionality for a weapon, making it produce motes when firing
+* [Projectile Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/ProjectileExtension): Provides some extra functionality for projectiles
 * [Weapon Trait Def Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/WeaponTraitDefExtension): Provides new functionality for Odyssey's ranged weapon traits. **IMPORTANT**: This requires a feature to be toggled, learn how here: [OptionalFeatures](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/OptionalFeatures)
 
 # How do I use this code?
