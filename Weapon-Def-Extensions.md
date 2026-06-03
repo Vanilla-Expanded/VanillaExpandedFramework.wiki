@@ -3,6 +3,7 @@
 The Weapons module adds several def mod extensions:
 
 * [Damage Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/DamageExtension): Provides some extra functionality for damages
+* [Expanded show turret radius extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/ExpandedShowTurretRadiusExtension): Provides some extra functionality for turrets
 * [Weapon Trait Def Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/WeaponTraitDefExtension): Provides new functionality for Odyssey's ranged weapon traits. **IMPORTANT**: This requires a feature to be toggled, learn how here: [OptionalFeatures](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/OptionalFeatures)
 
 # How do I use this code?
