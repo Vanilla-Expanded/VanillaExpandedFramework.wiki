@@ -5,6 +5,7 @@ The Weapons module of the framework has several comp classes that can be added t
 - [Explosive shells](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompProperties_Explosive_Shells): will make a building explode into shell projectiles when destroyed
 - [Guided projectiles](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompProperties_GuidedProjectile): projectiles that track different targets independently
 - [Homing projectiles](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompProperties_HomingProjectile): projectiles that home into their target
+- [Weapon hediffs](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompProperties_WeaponHediffs): allows you to add hediffs to the pawn that wields a weapon
 
 # How do I use this code?
 
