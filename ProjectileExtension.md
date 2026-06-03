@@ -23,7 +23,7 @@ ProjectileExtension is a def extension that adds new functionality for projectil
       /// The amount of <see cref="filthOnMiss"/> to spawn.
       public IntRange filthOnMissCount;
 
-      //This static collection is accessed for external mods, for example as a projectile blacklist in Alpha Armoury
+      //This static collection is accessed by external mods, for example as a projectile blacklist in Alpha Armoury
       public bool excludeFromStaticCollection = false;
 ```
 
