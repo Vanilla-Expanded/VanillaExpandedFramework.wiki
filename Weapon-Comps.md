@@ -2,7 +2,7 @@
 
 The Weapons module of the framework has several comp classes that can be added to weapons, projectiles and turrets to provide special behaviours:
 
-- [Apply Weapon Traits](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompApplyWeaponTraits): Works in tandem with [WeaponTraitDefExtension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/WeaponTraitDefExtension)
+- [Explosive shells](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompProperties_Explosive_Shells)
 
 # How do I use this code?
 
