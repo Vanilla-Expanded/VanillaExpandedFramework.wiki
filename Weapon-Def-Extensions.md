@@ -2,6 +2,7 @@
 
 The Weapons module adds several def mod extensions:
 
+* [AutoRefuel Manned Turrets](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/AutoRefuelMannedTurrets): For use with CompProperties_Mannable turrets
 * [Damage Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/DamageExtension): Provides some extra functionality for damages
 * [Expanded show turret radius extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/ExpandedShowTurretRadiusExtension): Provides some extra functionality for turrets
 * [Heavy Weapon](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/HeavyWeapon): Provides some extra functionality for a weapon, turning it into a heavy weapon from Vanilla Weapons Expanded - Heavy weapons
