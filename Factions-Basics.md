@@ -1,4 +1,4 @@
-![](https://i.imgur.com/McHYYo3.png)
+![](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/blob/main/About/WikiFactions.png?raw=true)
 
 Faction functionality in the VE Framework is mostly handled through a Def Mod Extension:
 
