@@ -1,4 +1,4 @@
-![](https://i.imgur.com/kgwdF6I.png)
+![](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/blob/main/About/WikiStorytellers.png?raw=true)
 
 The Storyteller module includes code that modifies base game storyteller behaviours or incidents:
 
