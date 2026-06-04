@@ -2,6 +2,7 @@
 
 The Buildings module adds several def mod extensions:
 
+* [Affected By Facilities Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/AffectedByFacilitiesExtension): extends the way buildings are affected by linkables
 * [Facility Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Facility-Extension): Adds ways to tweak the way some linkables link to each other
 * [Lootable Building Details](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/LootableBuilding): Used by LootableBuilding
 * [Recipe Inheritance](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Recipes-Inheritance): Allows a building to inherit recipes from another building
