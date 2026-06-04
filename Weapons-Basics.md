@@ -1,4 +1,4 @@
-![](https://i.imgur.com/jjyloA9.png)
+![](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/blob/main/About/WikiWeapons.png?raw=true)
 
 The Weapons module includes code that modifies the behaviour of weapons. This includes projectiles and turrets.
 
