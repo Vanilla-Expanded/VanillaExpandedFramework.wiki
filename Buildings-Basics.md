@@ -1,4 +1,4 @@
-![](https://i.imgur.com/KsQi4Wj.png)
+![](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/blob/main/About/WikiBuildings.png?raw=true)
 
 The buildings module includes code that affects, well... Buildings!
 
