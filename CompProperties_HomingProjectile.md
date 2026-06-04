@@ -11,7 +11,7 @@ CompProperties_HomingProjectile allows you to make projectiles for weapons that 
 
 # How do I use this code?
 
-It is a comp class, so you just add it in XML in the `<comps>` tag. For example, this is the degrade projectile in Vanilla Psycasts Expanded - Puppeteer
+It is a comp class, so you just add it in XML in the `<comps>` tag of the projectile. For example:
 
 ```xml
 <comps>
