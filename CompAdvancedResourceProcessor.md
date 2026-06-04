@@ -41,6 +41,14 @@ For an example of how to use all this, you can take a look at our [VFE Medieval 
         public string inProgressTexture="";
         public string finishedTexture="";
 
+        //Advanced processors that can be overclocked
+        public bool canOverclock = false;
+        public string overclockGizmo;
+        public string overclockLabel;
+        public string overclockWindowLabel;
+        public string overclockDesc;
+        public float minOverclock = 0.1f;
+        public float maxOverclock = 2;
 ```
 
 # How do I use this code?
