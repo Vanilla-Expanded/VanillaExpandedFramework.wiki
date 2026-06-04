@@ -1,4 +1,4 @@
-[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Weapon-Def-Extensions)
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Weapon-Verbs)
 
 Verb_MakeshiftShoot is a verb class that turns a weapon into a makeshift weapon from Vanilla Weapons Expanded - Makeshift
 
