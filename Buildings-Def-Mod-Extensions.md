@@ -7,6 +7,7 @@ The Buildings module adds several def mod extensions:
 * [Lootable Building Details](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/LootableBuilding): Used by LootableBuilding
 * [Recipe Inheritance](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Recipes-Inheritance): Allows a building to inherit recipes from another building
 * [Ghost Graphic Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Ghost-Graphic-Extension): change what graphic is shown for a building's ghost (it's a continuation of the now obsolete [Show Blueprint Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Show-Blueprint-Extension))
+* [Research Building Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/ResearchBuildingExtension): extends the behaviour of a research building
 * [Studiable Building Details](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/StudiableBuilding): Used by StudiableBuilding
 * [Swappable Building Details](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/SwappableBuilding): Used by SwappableBuilding
 
