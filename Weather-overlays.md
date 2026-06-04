@@ -1,4 +1,19 @@
-With VEF you can make new weathers with new custom weather overlays. For example, to add an acidic yellow rain or to add a new fog with a new texture. Example of usage:
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Weather-Def-Extensions)
+
+With VEF you can make new weathers with new custom weather overlays. For example, to add an acidic yellow rain or to add a new fog with a new texture. 
+
+```c#
+      public string overlayPath;
+      public string copyPropertiesFrom;
+      public float worldOverlayPanSpeed1;
+      public Vector2 worldPanDir1;
+      public float worldOverlayPanSpeed2;
+      public Vector2 worldPanDir2;
+```
+
+# How do I use this code?
+
+Example of usage:
 ```xml
 <WeatherDef>
   <defName>RG_Monsoon</defName>
