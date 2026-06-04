@@ -46,18 +46,18 @@ Secondly, you'll need to make a list of ingredients and their offset in an image
 
 And here is an image of the item's folder:
 
-![](https://i.imgur.com/Uhtxo0y.png)
+![](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/blob/main/About/WikiGraphics.png?raw=true)
 
 I marked them so that you can see groups of threes. 
 
-![](https://i.imgur.com/vyE4GF2.png)
+![](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/blob/main/About/WikiGraphics2.png?raw=true)
 
 If you don't make a VEF.Graphics.GraphicOffsets, the image chosen for the item will always be the first group. As specified in the example above, the value field for RawCorn is 3, so if the ingredients contain corn, the game will choose the third group (remember, count starts at 0!), so these:
 
-![](https://i.imgur.com/jsp5mJE.png)
+![](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/blob/main/About/WikiGraphics3.png?raw=true)
 
 If the ingredients contain smokeleaf, the game will choose the fifth group (again, count starts at 0), so these:
 
-![](https://i.imgur.com/tDYfCE4.png)
+![](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/blob/main/About/WikiGraphics4.png?raw=true)
 
 Furthermore, new entries can be patched into a VEF.Graphics.GraphicOffsets, that's why there are more oils in that image, as patches for different VE mods will insert Avocado with a value of 7 (the last group of three, greenish), olives and canola, for example.
