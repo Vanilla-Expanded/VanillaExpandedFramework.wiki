@@ -1,4 +1,4 @@
-![](https://i.imgur.com/v8ATOLS.png)
+![](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/blob/main/About/WikiPlanet.png?raw=true)
 
 The Planet module of the Framework adds code that modifies the way the world in RimWorld works
 
