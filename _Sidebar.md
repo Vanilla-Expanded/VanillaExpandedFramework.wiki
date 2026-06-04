@@ -24,7 +24,7 @@
 * [Storyteller](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Storyteller-Basics)
 * [Things](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Things-Basics)
 * [Weapons](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Weapons-Basics)
-* Weathers
+* [Weathers](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Weathers-Basics)
 
 # PipeSystem
 * [PipeSystem basics](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/PipeSystem-basics)
