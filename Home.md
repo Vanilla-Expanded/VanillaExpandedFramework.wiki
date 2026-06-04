@@ -25,14 +25,14 @@ Right now, the Vanilla Expanded Framework has all these sub-libraries, which wil
 - [Hediffs](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Hediffs): defines code to modify Hediffs
 - [Maps](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Maps): defines code to modify the way maps work
 - [Memes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Memes): defines code to add new behaviours to the ideoligion system added by the Ideology DLC
-- OptionalFeatures
+- [OptionalFeatures](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/OptionalFeatures): a system that allows us to have parts of the Vanilla Expanded Framework that don't load unless a mod requests to load them
 - [Pawns](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Pawns): defines code that modified traits, thoughts and other pawn-related stuff
 - [Planet](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Planet-Basics): defines code modifying the behaviour of the world
 - [Plants](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Plants): defines code modifying the behaviour of plants
 - [Storyteller](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Storyteller-Basics): a bunch of classes modifying storytellers and incidents
 - [Things](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Things-Basics): classes that modify things in the game
 - [Weapons](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Weapons-Basics): code to modify the way weapons and projectiles work in RimWorld
-- Weathers
+- [Weathers](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Weathers-Basics): code related to weather
 
 ## Multi Verb Combat Framework
 
