@@ -1,4 +1,4 @@
-![](https://i.imgur.com/Xsv2y2r.png)
+![](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/blob/main/About/WikiCooking.png?raw=true)
 
 Most of the code in the cuisine mods (Cooking, Brewing, Plants and Fishing) is very specific to the mods, so we haven't included it in the framework, but there are a bunch of things that we think could be useful for other people:
 
