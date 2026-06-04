@@ -63,16 +63,6 @@
 * [Examples](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Examples)
 * [Testing](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/MVCF:-Testing)
 
-<!--
-# To be moved
-* [QuestNode_GetFaction](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/QuestNode_GetFaction)
-* [CompHediffGiver](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompHediffGiver)
-* [CompProperties_HomingProjectile](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Homing-Projectile)
-* [WeatherLetterExtensions](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/WeatherLetterExtensions)
-* [WeatherOverlayExtension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Weather-overlays)
-* [WeatherEffectsExtension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/WeatherEffectsExtension)
-
--->
 # Deprecated
 * [ExcludeFromQuestsExtension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/ExcludeFromQuestsExtension)
 * [Item Processor](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Item-Processor-Basics)
