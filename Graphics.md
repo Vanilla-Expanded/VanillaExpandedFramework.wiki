@@ -1,4 +1,4 @@
-![](https://i.imgur.com/Uhtxo0y.png)
+![](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/blob/main/About/WikiGraphics.png?raw=true)
 
 The Graphics module includes code that modifies the graphics of things in the game
 
