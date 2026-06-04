@@ -1,4 +1,4 @@
-![](https://i.imgur.com/Qlg7Xv4.jpg)
+![](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/blob/main/About/WikiHediffs.jpg?raw=true)
 
 The Hediffs module includes code that modifies Hediffs. A hediff is a pawn health condition (diseases, implants, etc)
 
