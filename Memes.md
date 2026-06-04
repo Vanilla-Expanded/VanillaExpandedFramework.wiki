@@ -1,4 +1,4 @@
-![](https://i.imgur.com/NCzNia8.png)
+![](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/blob/main/About/WikiMemes.png?raw=true)
 
 The Memes module of the Vanilla Expanded Framework includes classes that add functionality to the ideoligion system added with the Ideology DLC.
 
