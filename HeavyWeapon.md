@@ -11,6 +11,12 @@ HeavyWeapon is a def extension that turns a weapon into a heavy weapon from Vani
       public bool isHeavy;
 ```
 
+The verb used by the weapon will need to use the VEF.Weapons.Verb_Shoot verbClass
+
+```xml
+<verbClass>VEF.Weapons.Verb_Shoot</verbClass>
+```
+
 # How do I use this code?
 
 This Def Extension is added to the ThingDef of the weapon you want to add it to.
@@ -33,4 +39,24 @@ For example, the autocannon in Vanilla Weapons Expanded - Heavy weapons:
 		<disableOptionLabelKey>VWE.CannotEquipHeavy</disableOptionLabelKey>
 	</li>
 </modExtensions>
+```
+
+The verb used by the weapon:
+
+```xml
+<verbs>
+	<li>
+		<verbClass>VEF.Weapons.Verb_Shoot</verbClass>
+		<defaultProjectile>Bullet_AutocannonTurret</defaultProjectile>
+		<hasStandardCommand>true</hasStandardCommand>
+		<warmupTime>0</warmupTime>
+		<minRange>5.9</minRange>
+		<range>32.9</range>
+		<ticksBetweenBurstShots>17</ticksBetweenBurstShots>
+		<burstShotCount>7</burstShotCount>
+		<soundCast>Shot_Autocannon</soundCast>
+		<soundCastTail>GunTail_Heavy</soundCastTail>
+		<muzzleFlashScale>12</muzzleFlashScale>
+	</li>
+</verbs>
 ```
