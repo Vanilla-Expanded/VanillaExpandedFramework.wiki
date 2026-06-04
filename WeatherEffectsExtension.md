@@ -1,3 +1,5 @@
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Weather-Def-Extensions)
+
 This DefModExtension can be added to weather defs, in their `<modExtensions>` tag. You also need to add `<li>WeatherOverlay_Effects</li>` to `<overlayClasses>`.
 
 Here is an example:
