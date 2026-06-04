@@ -1,4 +1,4 @@
-![](https://i.imgur.com/sakIR80.png)
+![](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/blob/main/About/WikiThings.png?raw=true)
 
 The Things module includes code that modifies base game things behaviours. In the game, a thing is anything that can be hauled. Food, armors, weapons, leathers, etc. In this sense, there is an obvious overlap with other modules in the Framework, so we have tried to keep these classes as general as possible:
 
