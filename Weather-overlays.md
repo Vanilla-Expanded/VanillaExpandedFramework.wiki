@@ -5,12 +5,12 @@ With VEF you can make new weathers with new custom weather overlays. For example
   <label>monsoon</label>
   ...
   <overlayClasses>
-    <li>VFECore.WeatherOverlay_Custom</li> <!-- overlay class, responsible for drawing overlay. Takes values from VFECore.WeatherOverlayExtension mod extension -->
-    <!--<li>VFECore.WeatherOverlay_CustomTwo</li> --> <!-- optional overlay, used only if you want more than one overlay. Takes values from VFECore.WeatherOverlayExtensionTwo mod extension -->
+    <li>VEF.Weathers.WeatherOverlay_Custom</li> <!-- overlay class, responsible for drawing overlay. Takes values from VFECore.WeatherOverlayExtension mod extension -->
+    <!--<li>VEF.Weathers.WeatherOverlay_CustomTwo</li> --> <!-- optional overlay, used only if you want more than one overlay. Takes values from VEF.Weathers.WeatherOverlayExtensionTwo mod extension -->
   </overlayClasses>
   ...
   <modExtensions>
-    <li Class="VFECore.WeatherOverlayExtension">
+    <li Class="VEF.Weathers.WeatherOverlayExtension">
       <overlayPath>Weather/CloudyWorldOverlay</overlayPath>            <!-- path to the texture to be used as an overlay -->
       <copyPropertiesFrom>Weather/FogOverlayWorld</copyPropertiesFrom> <!-- the shader properties will be used from this shader -->
         <!-- You can use following shaders: 
@@ -22,8 +22,8 @@ With VEF you can make new weathers with new custom weather overlays. For example
       <worldPanDir2>(1, -1)</worldPanDir2>                  <!-- second direction to pan into -->
       <worldOverlayPanSpeed2>0.0004</worldOverlayPanSpeed2> <!-- speed of the second direction pan -->
     </li>
-    <!-- optional extension, used only if you have ReGrowthCore.WeatherOverlay_CustomTwo overlay class in the def
-    <li Class="VFECore.WeatherOverlayExtensionTwo">
+    <!-- optional extension, used only if you have VEF.Weathers.WeatherOverlay_CustomTwo overlay class in the def
+    <li Class="VEF.Weathers.WeatherOverlayExtensionTwo">
       <overlayPath>Weather/MonsoonWorldOverlay</overlayPath>
       <copyPropertiesFrom>Weather/RainOverlayWorld</copyPropertiesFrom>
       <worldOverlayPanSpeed1>0.015</worldOverlayPanSpeed1>
