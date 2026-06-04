@@ -1,4 +1,4 @@
-![](https://i.imgur.com/XhXVDao.png)
+![](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/blob/main/About/WikiGenes.png?raw=true)
 
 The Genes module of the Vanilla Expanded Framework includes a lot of classes that add functionality to the genetics system added with the Biotech DLC.
 
