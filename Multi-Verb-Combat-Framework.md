@@ -1,3 +1,5 @@
+**IMPORTANT**: we have phased out MVCF from Vanilla Expanded mods, due to its coder leaving long ago, and the fact that most of what it does is now handled by AbilityDefs in base game. We only keep it for compatibility reasons and discourage modders using it unless 100% necessary.
+
 Multi Verb Combat Framework (MVCF) enables pawns to use ranged attacks provided by hediffs, apparel, and their race. In addition, it provides many unique features for additional flexibility in defining your attacks.
 
 # Getting started
