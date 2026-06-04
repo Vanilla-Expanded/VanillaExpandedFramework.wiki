@@ -1,4 +1,4 @@
-![](https://i.imgur.com/QHyGrAG.png)
+![](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/blob/main/About/WikiAnimals.png?raw=true)
 
 The Animal Behaviours part of the Vanilla Expanded Framework includes a lot of classes that can be used to modify the way animals act in RimWorld.
 
