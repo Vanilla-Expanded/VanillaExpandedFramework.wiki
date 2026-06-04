@@ -1,4 +1,4 @@
-![](https://i.imgur.com/604gnvs.png)
+![](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/blob/main/About/WikiMaps.png?raw=true)
 
 The Maps module includes code that modifies the way maps and biomes work
 
