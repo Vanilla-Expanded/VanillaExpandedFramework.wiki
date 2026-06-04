@@ -1,4 +1,4 @@
-![](https://i.imgur.com/aXPW0MQ.png)
+![](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/blob/main/About/WikiApparel.png?raw=true)
 
 # Comp classes
 
