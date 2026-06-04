@@ -7,6 +7,7 @@ The Furniture module of the framework has several comp classes that can be added
 - [Configurable Spawner](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Configurable-Spawner): A slightly more configurable version of the base game spawner
 - [Custom Cause Hediff AoE](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Custom-Cause-Hediff-AoE): Roughly based off of CompCauseHediff_AoE, however it's changed to fit our needs, as well as making it possible to modify if further with subclasses
 - [Customizable Graphic](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Customizable-Graphic): Allows the building graphic to be customizable via menu
+- [Extended Biosculpter Pod](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Extended-Biosculpter-Pod): extends behaviour of the biosculpter pod
 - [Extended Schedule](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Extended-Schedule): A more configurable version of base game's CompSchedule
 - [Jammed Airlock](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Jammed-Airlock): Adds doors that need to be unjammed by colonists to be opened
 - [Mountable on Wall](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Mountable-on-Wall): Adds buildings that need to be over a wall, without them needing to be wall attachments like wall lights
