@@ -12,7 +12,7 @@ This Def Extension is added to the ThingDef of the weapon you want to add it to.
 
 If you aren't sure if the ThingDef ALREADY has an extension (for example, if you think another mod will add their own), always use XPATH (xml patching) to add an extension, as there is already a PatchOperationAddModExtension to ensure they don't collide.
 
-You will also need Verb_MakeshiftShoot in the weapon!
+You will also need [Verb_MakeshiftShoot](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Verb_MakeshiftShoot) in the weapon!
 
 For example, the makeshift pistol in Vanilla Weapons Expanded - Makeshift:
 ```xml
