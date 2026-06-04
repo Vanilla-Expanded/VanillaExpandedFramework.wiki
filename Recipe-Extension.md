@@ -1,4 +1,4 @@
-[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Cooking-Def-Mod-Extensions)
+[<- Back](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Things-Def-Extensions)
 
 Recipe_Extension does a single thing, it allows you to create a recipe specifying categories for each ingredient, for example, Vegetable, Vegetable, Meat and Meat, and the pawns will choose different vegetables for the first two, and different meats for the latter.
 
