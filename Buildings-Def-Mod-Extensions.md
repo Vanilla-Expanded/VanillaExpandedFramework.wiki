@@ -2,7 +2,7 @@
 
 The Buildings module adds several def mod extensions:
 
-* [Facility Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Facility-Extension): At the moment, just allows you to tweak the way some linkables link to each other
+* [Facility Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Facility-Extension): Adds ways to tweak the way some linkables link to each other
 * [Lootable Building Details](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/LootableBuilding): Used by LootableBuilding
 * [Recipe Inheritance](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Recipes-Inheritance): Allows a building to inherit recipes from another building
 * [Ghost Graphic Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Ghost-Graphic-Extension): change what graphic is shown for a building's ghost (it's a continuation of the now obsolete [Show Blueprint Extension](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Show-Blueprint-Extension))
