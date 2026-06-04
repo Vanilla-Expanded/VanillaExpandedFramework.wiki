@@ -1,4 +1,4 @@
-![](https://i.imgur.com/SfHQrv5.png)
+![](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/blob/main/About/WikiPlants.png?raw=true)
 
 The Plants module includes code shared by the Vanilla Plants Expanded series of mods:
 
