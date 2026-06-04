@@ -37,3 +37,13 @@ For example, the heavy incinerator complex in Vanilla Furniture Expanded-Securit
 	</li>
 </modExtensions>
 ```
+
+You will also need to add PlaceWorker_ExpandedShowTurretRadius:
+
+
+```xml
+<placeWorkers>
+      <li>PlaceWorker_TurretTop</li>
+      <li>VEF.Weapons.PlaceWorker_ExpandedShowTurretRadius</li>
+</placeWorkers>
+```
