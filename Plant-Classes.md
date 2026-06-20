@@ -2,7 +2,7 @@
 
 The Plants module of Vanilla Expanded Framework adds a few plant classes that will modify quite a lot how a plant behaves
 
-<!--* [Blooming plants](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Blooming-plants): This is a pretty complex system that we have used for Vanilla Plants Expanded - Flowers, it allows you to create plants that enter a blooming stage during a given period, affecting their beauty.-->
+* [Blooming plants](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Blooming-plants): This is a pretty complex system that we have used for Vanilla Plants Expanded - Flowers, it allows you to create plants that enter a blooming stage during a given period, affecting their beauty.
 
 * **Plant_AffectedByFog**: plant will grow 30% faster in maps when the weather contains the word "fog"
 * **Plant_AffectedBySnow**: plant will grow 50% faster in maps when the weather has a SnowRate higher than 0
