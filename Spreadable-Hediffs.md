@@ -3,20 +3,33 @@
 HediffCompProperties_Spreadable creates a hediff that can spread between different pawns
 
 ```c#
-        public float radiusToSpread;
-        public float severityToInfect;
-        public float baseDiseaseContractChance;
-        public IntRange spreadingTickInterval;
-        public float socialInteractionTransmissionChance;
-        public bool requiresLineOfSightToSpread;
-        public List<RaceCategory> speciesCanCatch;
-        public List<ThingDef> apparelsPreventingSpreading;
-        public List<StatModifier> statsPreventingSpreading;
-        public FleckDef fleckDefOnPawn;
-        public IntRange fleckSpawnInterval;
-        public Color fleckColor;
-        public float fleckScale = 1f;
-        public string spreadingMessageWarningKey;
+public float radiusToSpread;
+public float severityToInfect;
+public float baseDiseaseContractChance;
+public IntRange spreadingTickInterval;
+public float socialInteractionTransmissionChance;
+public bool requiresLineOfSightToSpread;
+public List<RaceCategory> speciesCanCatch;
+public List<ThingDef> apparelsPreventingSpreading;
+public List<StatModifier> statsPreventingSpreading;
+public FleckDef fleckDefOnPawn;
+public IntRange fleckSpawnInterval;
+public Color fleckColor;
+public float fleckScale = 1f;
+public string spreadingMessageWarningKey;
+
+public enum RaceCategory
+{
+    Humanlike, // Any humanlike (including mutants like shamblers or ghouls)
+    Animal, // Any animal (including insects)
+    Mechanoid, // Any mechanoid
+    Insect, // Any insect
+    Drone, // Odyssey drones
+    AnomalyEntity, // Any anomaly entity that isn't a humanlike mutant (shamblers, ghoul)
+    HumanlikeNotMutant, // Humanlike, but not mutants (so no shamblers or ghoul)
+    HumanlikeMutant, // Humanlike mutants (like shamblers or ghoul)
+    AnimalNotInsect, // Any animal besides insects
+}
 ```
 
 # How do I use this code?
