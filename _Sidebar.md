@@ -4,7 +4,6 @@
 * [List of 1.6 changes](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/16Changes)
 
 # Core
-* Abilities
 * [Animal Behaviours](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Animal-Behaviours-Basics)
 * [Apparels](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Apparel)
 * [Buildings](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Buildings-Basics)
