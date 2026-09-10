@@ -2,8 +2,6 @@ Welcome to the Vanilla Expanded Framework wiki!
 
 ![](https://raw.githubusercontent.com/Vanilla-Expanded/VanillaExpandedFramework/main/About/Preview.png)
 
-## REWORKING THIS AT THE MOMENT!
-
 The Vanilla Expanded Framework is a code library that adds some shared behaviours for several of the Vanilla Expanded series of mods. We have tried to document everything and to make it as modular as possible, so you can use it as a dependency in your own mods and access all these extra behaviours.
 
 1.6 has brought a plethora of exciting changes for the Framework, making it more performant, more accessible and overall better than it ever was. We have created a [short list of the changes here](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/16Changes), so previous users can properly update their mods.
@@ -12,7 +10,6 @@ Right now, the Vanilla Expanded Framework has all these sub-libraries, which wil
 
 ## Framework Core:
 
-- Abilities
 - [Animal Behaviours](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Animal-Behaviours-Basics): defines code to add new behaviours to animals
 - [Apparels](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Apparel): defines code handling apparel
 - [Buildings](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/Buildings-Basics): defines code to modify the behaviour of buildings
