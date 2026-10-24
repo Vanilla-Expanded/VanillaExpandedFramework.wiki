@@ -70,6 +70,27 @@ This def allows anyone to create a new network type.
   <noLinkedGraphicDefs>
     <li>VCHE_ChemfuelTap</li>
   </noLinkedGraphicDefs>
+
+  <!-- Overflow is a "hidden" extra storage in pipe nets. Its main purpose is to avoid wasting produced resources. -->
+  <!-- Some buildings, like resource traders, can produce more resource than the pipe net can currently store, thus -->
+  <!-- wasting the extra production. Overflow allows to store that tiny bit of extra without wasting it. -->
+
+  <!-- If the overflow should be enabled or not. On by default. -->
+  <enableOverflow>true</enableOverflow>
+  <!-- The ratio of produced resources to overflow capacity, if any. If production goes down the excess is NOT removed. -->
+  <productionToOverflowCapacityRatio>2.0</productionToOverflowCapacityRatio>
+  <!-- Minimum amount of overflow the pipe net will have at all times, regardless of production. -->
+  <overflowAmount>1.0</overflowAmount>
+
+  <!-- The format (argument passed to float.ToString(String format)) that will be used by the format worker (if relevant). -->
+  <!-- For more details, check one of the following pages: -->
+  <!-- https://learn.microsoft.com/en-us/dotnet/standard/base-types/standard-numeric-format-strings -->
+  <!-- https://learn.microsoft.com/en-us/dotnet/standard/base-types/custom-numeric-format-strings -->
+  <resourceAmountFormat>F0</resourceAmountFormat>
+  <!-- Supported workers are: -->
+  <!-- PipeSystem.ResourceAmountFormatWorker - uses the resourceAmountFormat while formatting. -->
+  <!-- PipeSystem.ResourceAmountFormatWorker_DecimalIfSmall - ignores the format. Displays 1/2 decimal places for numbers for numbers smaller than 10/1 -->
+  <resourceAmountFormatWorkerType>PipeSystem.ResourceAmountFormatWorker</resourceAmountFormatWorkerType>
 </PipeSystem.PipeNetDef>
 ```
 
