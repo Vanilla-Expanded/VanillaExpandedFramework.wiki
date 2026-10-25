@@ -7,7 +7,9 @@ Below, an example of the comp, the building do not need to tick (🟢 mean it de
 <li Class="PipeSystem.CompProperties_ResourceStorage">
   <!-- Accept a PipeNetDef -->
   <pipeNet>VCHE_ChemfuelNet</pipeNet>
-  <!-- Amount that can be stored -->
+  <!-- StatDef used for amount that can be stored. If specified, it'll take priority over <storageCapacity> tag. -->
+  <storageCapacityStat>VCHE_ChemfuelStorageCapacity</storageCapacityStat>
+  <!-- Amount that can be stored. Only used if <storageCapacityStat> is not set. -->
   <storageCapacity>1500</storageCapacity>
   <!-- False if you don't want the storage bar to show -->
   <drawStorageBar>True</drawStorageBar> 🟢
