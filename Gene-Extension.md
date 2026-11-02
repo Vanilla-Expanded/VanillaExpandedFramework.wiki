@@ -67,6 +67,8 @@ public class GeneExtension : DefModExtension
     public ThingDef customLeatherThingDef = null;
     //List of foods considered human meat
     public List<ThingDef> defsTreatedAsHumanMeat = null;
+    // List of food types treated as human meat
+    public List<FoodTypeFlags> foodTypesTreatedAsHumanMeat = null;
     //List of stuff considered human leather
     public List<ThingDef> defsTreatedAsHumanLeather = null;
 
@@ -134,20 +136,37 @@ It will also move the gene graphic of the addon by (0.01, 0.2, -0.7) if the pawn
 ```xml
 <modExtensions>
 	<li Class="VEF.Genes.GeneExtension">		
-               
-                <forceMale>true</forceMale>
-                <thingSetMaker>GreenThings</thingSetMaker>  
+		
+		<forceMale>true</forceMale>
+		<thingSetMaker>GreenThings</thingSetMaker>  
 		<customBloodThingDef>Filth_GreenBlood</customBloodThingDef>
 		<customBloodIcon>UI/Icons/Medical/GreenBlood_BleedingIcon</customBloodIcon>
 		<customBloodEffect>Damage_HitGreenFlesh</customBloodEffect>
 		<customWoundsFromFleshtype>GreenWoundsFlesh</customWoundsFromFleshtype>
-
+		<foodTypesTreatedAsHumanMeat>
+			<!-- This is a list of applicable flags. -->
+			<!-- For food to be considered human meat, at least one of those must be matched. -->
+			<li>
+				<!-- This is a list of values applied to this particular flag. -->
+				<!-- For food to be considered human meat, all of those must be matched. -->
+				<li>Fungus</li>
+			</li>
+			<li>
+				<li>VegetableOrFruit</li>
+				<li>Meal</li>
+			</li>
+			
+			<!-- In this example, for the food to be considered human meat, it must -->
+			<!-- either contain the fungus flag OR contain both the meal and vegetable/fruit flags. -->
+			<!-- If you need just 1 value, you could do "<li><li>Fungus</li></li>" instead. -->
+		</foodTypesTreatedAsHumanMeat>
+		
 		<offsets>
-		 <north>
-		  <bodyTypes>
-		   <Thin>(0.01, 0.2, -0.7)</Thin>
-		  </bodyTypes>
-		 </north>
+			<north>
+				<bodyTypes>
+					<Thin>(0.01, 0.2, -0.7)</Thin>
+				</bodyTypes>
+			</north>
 		</offsets>
 	</li>
 </modExtensions>
