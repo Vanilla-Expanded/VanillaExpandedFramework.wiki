@@ -17,16 +17,9 @@ Below, an example of the comp, the building do not need to tick (🟢 mean it de
   <addStorageInfo>True</addStorageInfo> 🟢
   <!-- False if player shouldn't be able to transfer content to other comps -->
   <addTransferGizmo>True</addTransferGizmo> 🟢
-  <!-- Lenght and Width of the bar -->
-  <barSize>(1.3, 0.25)</barSize>
-  <!-- 0 mean there is no bar outline -->
-  <margin>0.1</margin>
-  <!-- Bar center offset -->
-  <centerOffset>(0, 0, 0.35)</centerOffset>
-  <!-- False if the bar should be horizontal, true if it should be vertical -->
-  <barHorizontal>false</barHorizontal>
-  <!-- False if the bar shouldn't rotate together with the building, true if it should -->
-  <rotateBarWithBuilding>true</rotateBarWithBuilding> 🟢
+  <!-- True if the contents can spoil, even if power comp is not present. -->
+  <!-- Requires the storage to use any ticker type -->
+  <contentCanRot>false</contentCanRot>
   <!-- True if the contents can spoil when unpowered, and the storage won't accept anymore stuff if it's unpowered -->
   <!-- Requires the storage to use any ticker type -->
   <contentRequirePower>false</contentRequirePower>
@@ -103,6 +96,45 @@ Below, an example of the comp, the building do not need to tick (🟢 mean it de
       <!-- Additional things that can be spawned when destroyed -->
     </li>
   </destroyOptions>
+  <!-- Data for drawing the storage bar. -->
+  <!-- This replaces the now obsolete <barSize>, <margin>, <centerOffset>, <barHorizontal>, and <rotateBarWithBuilding> tags. -->
+  <!-- The old tags are still supported for the time being. -->
+  <barData>
+    <!-- 0 mean there is no bar outline -->
+    <margin>0.1</margin>
+    <!-- False if the bar should be horizontal, true if it should be vertical -->
+    <horizontalBar>false</horizontalBar>
+    <!-- False if the bar shouldn't rotate together with the building, true if it should -->
+    <rotateBarWithBuilding>true</rotateBarWithBuilding> 🟢
+
+    <!-- The color of the filled part of the bar. -->
+    <!-- If not set it'll default to the default filled bar color, same as vanilla batteries. -->
+    <barFilledColor>(0.68, 0.43, 0.19)</barFilledColor>
+    <!-- The color of the unfilled part of the bar. -->
+    <!-- If not set it'll default to the default empty bar color, same as vanilla batteries. -->
+    <barUnfilledColor>(0.3, 0.3, 0.3)</barUnfilledColor>
+    <!-- The color of the filled part of the bar if the bar is currently 100% full. -->
+    <!-- If not set it'll use the default filled color. -->
+    <barFullColor>(0.8, 0.6, 0.15)</barFullColor>
+
+    <!-- Size of the bar for each rotation. You need to either specify each rotation, use the singular value for all, or mix them up. -->
+    <!-- Length and Width of the bar, regardless of rotation. -->
+    <size>(1.3, 0.25)</size>
+    <!-- Length and Width of the bar, depending on rotation. If all are set, then <size> won't do anything. -->
+    <sizeNorth>(1.3, 0.25)</sizeNorth>
+    <sizeSouth>(1.3, 0.25)</sizeSouth>
+    <sizeEast>(1.3, 0.25)</sizeEast>
+    <sizeWest>(1.3, 0.25)</sizeWest>
+
+    <!-- Offset of the bar for each rotation. You need to either specify each rotation, use the singular value for all, or mix them up. -->
+    <!-- Bar center offset, regardless of rotation. -->
+    <centerPositionOffset>(0, 0, 0.35)</centerPositionOffset>
+    <!-- Bar center offset, depending on rotation. If all are set, then <centerPositionOffset> won't do anything. -->
+    <centerPositionOffsetNorth>(0, 0, 0.35)</centerPositionOffsetNorth>
+    <centerPositionOffsetSouth>(0, 0, 0.35)</centerPositionOffsetSouth>
+    <centerPositionOffsetEast>(0, 0, 0.35)</centerPositionOffsetEast>
+    <centerPositionOffsetWest>(0, 0, 0.35)</centerPositionOffsetWest>
+  </barData>
 </li>
 ```
 
