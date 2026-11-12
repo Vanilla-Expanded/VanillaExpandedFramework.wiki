@@ -34,6 +34,12 @@ Below, an example of the comp, the building do not need to tick (🟢 mean it de
   <preventRotInNegativeTemp>true</preventRotInNegativeTemp> 🟢
   <!-- How many days it will take for the contents to spoil without power -->
   <daysToRotStart>0.75</daysToRotStart>
+  <!-- Translation key that will be used displaying info about the storage, like contents and capacity. List of all named arguments in a section below. -->
+  <resourceStoredKey>VCHE_ResourceStored</resourceStoredKey>
+  <!-- Translation key that will be used when resource is marked for transfer. List of all named arguments in a section below. -->
+  <markedToTransferContentKey>VCHE_MarkedToTransferContent</markedToTransferContentKey>
+  <!-- Translation key that will be used when resource can rot. List of all named arguments in a section below. -->
+  <contentWillRotKey>VCHE_ContentWillRot</contentWillRotKey>
   <!-- Only use this if you want the player to be able to tell pawn to extract stuff -->
   <extractOptions>
     <!-- Extract gizmo icon -->
@@ -106,20 +112,6 @@ You will also need to add to your def:
 - If `contentRequirePower` is True:
   - `<tickerType>Normal</tickerType>` or `<tickerType>Rare</tickerType>` or `<tickerType>Long</tickerType>`
 
-### Additional translation key arguments
-
-When using `<extractOptions>`, the `<labelKey>`, `<descKey>`, and `<disabledReasonKey>` will receive the following arguments that may be used:
-* `{0}` or `{RESOURCEMIN}` - the minimum amount of resource that's needed to extract it.
-* `{1}` or `{RESOURCECOUNT}` - the current amount of resource in storage.
-* `{2}` or `{RESOURCEEXTRACTCOUNT}` - the amount of resource that would be extracted to match the current `{THINGCOUNT}` count.
-* `{3}` or `{RESOURCEMAX}` - the maximum amount of resource we can extract at a time.
-* `{4}` or `{THINGMIN}` - the minimum amount of items we can extract.
-* `{5}` or `{THINGCOUNT}` - the current amount of items in storage.
-* `{6}` or `{THINGEXTRACTCOUNT}` - the current amount of items we can extract (same as above, included for consistency).
-* `{7}` or `{THINGMAX}` - the maximum amount of items we can extract at a time.
-
-If using `<ratio>1</ratio>` all of those (besides `{RESOURCEEXTRACTCOUNT}`) will match 1-to-1. If using `<extractExactAmount>true</extractExactAmount>`, `{RESOURCEMIN}`/`{THINGMIN}` will match `{RESOURCEMAX}`/`{THINGMAX}`.
-
 ### Linked comp
 
 If you want the storage to explode when damaged, and the explosion size scaling with how full the storage is, you can use the `CompProperties_ExplosiveContent` comp.
@@ -144,4 +136,27 @@ If you want the storage to explode when damaged, and the explosion size scaling 
 ### Advanced usage
 
 If your building have this comp. Use the `GetComp<CompResourceStorage>()` method. Then you have access to everything inherited from [CompProperties_Resource](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/CompProperties_Resource);
-```
+
+
+### Translation arguments
+
+This comp uses [default PipeSystem arguments](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/PipeSystem-basics#translation-arguments). On top of that, it supports the following arguments:
+
+* `RESOURCEAMOUNT` - the amount of the resource in the current storage, formatted.
+* `RESOURCEAMOUNTUNFORMATTED` - the amount of resource in the current storage, with no formatting.
+* `STORAGECAPACITY` - the storage capacity of the current storage, formatted.
+* `STORAGECAPACITYUNFORMATTED` - the storage capacity of the current storage, with no formatting.
+* `TICKSTOROT` - amount of ticks before the contents will rot. Generally only useful with `contentWillRotKey`, as it may yield incorrect value otherwise. You may want to use it as such: `{TICKSTOROT_time}`.
+
+When using `<extractOptions>`, the `<labelKey>`, `<descKey>`, and `<disabledReasonKey>`, the following arguments may be used (those are the only ones that will be safe to used indexed):
+
+* `{0}` or `{RESOURCEMIN}` - the minimum amount of resource that's needed to extract it.
+* `{1}` or `{RESOURCECOUNT}` - the current amount of resource in storage.
+* `{2}` or `{RESOURCEEXTRACTCOUNT}` - the amount of resource that would be extracted to match the current `{THINGCOUNT}` count.
+* `{3}` or `{RESOURCEMAX}` - the maximum amount of resource we can extract at a time.
+* `{4}` or `{THINGMIN}` - the minimum amount of items we can extract.
+* `{5}` or `{THINGCOUNT}` - the current amount of items in storage.
+* `{6}` or `{THINGEXTRACTCOUNT}` - the current amount of items we can extract (same as above, included for consistency).
+* `{7}` or `{THINGMAX}` - the maximum amount of items we can extract at a time.
+
+If using `<ratio>1</ratio>` all of those (besides `{RESOURCEEXTRACTCOUNT}`) will match 1-to-1. If using `<extractExactAmount>true</extractExactAmount>`, `{RESOURCEMIN}`/`{THINGMIN}` will match `{RESOURCEMAX}`/`{THINGMAX}`.
