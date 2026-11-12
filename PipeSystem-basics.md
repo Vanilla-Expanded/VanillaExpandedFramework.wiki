@@ -227,7 +227,7 @@ Arguments related to the pipe net def itself, and not a specific pipe net that e
 * `RESOURCENAME` - the name of the resource. Useful when making translation keys that are re-used for multiple pipe nets.
 * `RESOURCEUNIT` - the unit of the resource. Useful when making translation keys that are re-used for multiple pipe nets.
 
-Arguments related to a pipe net that exists. This is accessible in most translation keys, including all the comps.
+Arguments related to a pipe net that exists. This is accessible in most translation keys, including all the comps - as long as the comp is actively connected to a pipe network (for example, a valve that's flicked off is disconnected from the pipe net).
 
 * `NETAMOUNTSTORED` - the total amount of resource stored across the pipe net, formatted.
 * `NETAMOUNTSTOREDUNFORMATTED` - the total amount of resource stored across the pipe net, with no formatting.
