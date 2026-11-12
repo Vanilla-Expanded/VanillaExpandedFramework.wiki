@@ -36,6 +36,12 @@ public List<ThingStyleChance> playerCraftedStyles;
 public bool playerCraftedStylesOverrideOtherStyles = false;
 // Chance for the player crafted style to be applied.
 public float playerCraftedStyleChance = 1f;
+
+// For CompAssignableToPawn
+// Always hide the overlay showing the assigned pawn
+public bool hideAssignedPawnOverlay = false;
+// Hide the overlay if there's no assigned pawn
+public bool hideUnownedAssignedPawnOverlay = false;
 ```
 
 WeaponDrawOffsets is a container class:
