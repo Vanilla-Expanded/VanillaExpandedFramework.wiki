@@ -13,6 +13,10 @@ Below, an example of the comp, the building do not need to tick.
   <!-- This includes: not connected, stored amount, production data, and god mode data. -->
   <!-- This can be useful if applying multiple different resource comps on a single building. -->
   <displayBasicInspectStringData>true</displayBasicInspectStringData>
+  <!-- Translation key that will be used for the not connected text. List of all named arguments in a section below. -->
+  <notConnectedKey>TestNetNotConnectedKey</notConnectedKey>
+  <!-- . List of all named arguments in a section below. -->
+  <pipeNetStoredKey>TestNetPipeNetStoredKey</pipeNetStoredKey>
 </li>
 ```
 
@@ -43,3 +47,7 @@ public void EndSustainer();
 /// <param name="check">Should make sound?</param>
 public void UpdateSustainer(bool check);
 ```
+
+### Translation arguments
+
+Currently, this comp only uses [default PipeSystem arguments](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/PipeSystem-basics#translation-arguments).
