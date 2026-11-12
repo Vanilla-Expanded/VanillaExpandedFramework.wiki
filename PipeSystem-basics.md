@@ -33,6 +33,8 @@ This def allows anyone to create a new network type.
     <onlyShowStored>True</onlyShowStored>
     <!-- This is the texture that will be used to indicate a building is missing resource -->
     <offTexPath>Things/Item/Resource/Chemfuel</offTexPath>
+    <!-- The icon used for the pipe net resource. Currently only used for Advanced Resource Processor. -->
+    <uiIconPath>Things/Item/Resource/Chemfuel</uiIconPath>
   </resource>
   <!-- All the pipe defs that can be part of this net -->
   <pipeDefs>
@@ -44,6 +46,10 @@ This def allows anyone to create a new network type.
     <deconstructIconPath>UI/Gizmos/ChemfuelPipes_Deconstruct</deconstructIconPath>
     <!-- Designation category -->
     <designationCategoryDef>VCHE_PipeNetworks</designationCategoryDef>
+    <!-- Translation key that will be used as a label for deconstruct designator. List of all named arguments in a section below. -->
+    <deconstructLabel>VCHE_DeconstructPipeLabel</deconstructLabel>
+    <!-- Translation key that will be used as a description for deconstruct designator. List of all named arguments in a section below. -->
+    <deconstructDesc>VCHE_DeconstructPipeDesc</deconstructDesc>
   </designator>
   <!-- The overlay show up when you select any building that connect to the net -->
   <overlayOptions>
@@ -91,6 +97,46 @@ This def allows anyone to create a new network type.
   <!-- PipeSystem.ResourceAmountFormatWorker - uses the resourceAmountFormat while formatting. -->
   <!-- PipeSystem.ResourceAmountFormatWorker_DecimalIfSmall - ignores the format. Displays 1/2 decimal places for numbers for numbers smaller than 10/1 -->
   <resourceAmountFormatWorkerType>PipeSystem.ResourceAmountFormatWorker</resourceAmountFormatWorkerType>
+
+  <!-- Overrides for the default labels for a lot of pipe net components. -->
+  <!-- Those are the default values for the entire pipe network. -->
+  <!-- You can still specify the keys on a case-by-case basis in their respective comps. -->
+  <!-- For the list of all named arguments, check the pages of the respective comp, as well as in the section below. -->
+  <!-- A translation key specified in the comp itself will take precedence over the global overrides. -->
+  <keyOverrides>
+    <!-- CompResource -->
+    <notConnectedKey>VCHE_NotConnected</notConnectedKey>
+    <pipeNetStoredKey>VCHE_PipeNetStored</pipeNetStoredKey>
+
+    <!-- CompConvertToThing -->
+    <amountOutKey>VCHE_AmountOut</amountOutKey>
+    
+    <!-- CompDeepExtractor -->
+    <resourceLeftKey>VCHE_ResourceLeft</resourceLeftKey>
+    <noStorageLeftKey>VCHE_NoStorageLeft</noStorageLeftKey>
+    <noResourcesKey>VCHE_NoResources</noResourcesKey>
+    
+    <!-- CompPipeValve -->
+    <valveOpenedKey>VCHE_ValveOpened</valveOpenedKey>
+    <valveClosedKey>VCHE_ValveClosed</valveClosedKey>
+    
+    <!-- CompResourceProcessor -->
+    <processorBufferKey>VCHE_ProcessorBuffer</processorBufferKey>
+    <notWorkingKey>VCHE_NotWorking</notWorkingKey>
+    <producingKey>VCHE_Producing</producingKey>
+    
+    <!-- CompResourceStorage -->
+    <resourceStoredKey>VCHE_ResourceStored</resourceStoredKey>
+    <markedToTransferContentKey>VCHE_MarkedToTransferContent</markedToTransferContentKey>
+    <contentWillRotKey>VCHE_ContentWillRot</contentWillRotKey>
+    
+    <!-- CompResourceTrader -->
+    <resourceNeededKey>VCHE_ResourceNeeded</resourceNeededKey>
+    <resourceOutputKey>VCHE_ResourceOutput</resourceOutputKey>
+    
+    <!-- CompSpawnerOrNet -->
+    <nextSpawnedItemInKey>VCHE_NextSpawnedItemIn</nextSpawnedItemInKey>
+  </keyOverrides>
 </PipeSystem.PipeNetDef>
 ```
 
@@ -171,3 +217,19 @@ Now you are ready to add all the others buildings your net might need:
 * [PipeValve](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/PipeValve)
 
 Put your request here: https://github.com/Vanilla-Expanded/VanillaExpandedFramework/issues/39
+
+### Translation arguments
+
+**Always use the argument names! Don't use indexed arguments, like {0} or {1}!** The argument indexes may change in the future as new ones are added in the future.
+
+Arguments related to the pipe net def itself, and not a specific pipe net that exists on the map. This is accessible in all translation keys. For example, this is used by the deconstruct pipe designator.
+
+* `RESOURCENAME` - the name of the resource. Useful when making translation keys that are re-used for multiple pipe nets.
+* `RESOURCEUNIT` - the unit of the resource. Useful when making translation keys that are re-used for multiple pipe nets.
+
+Arguments related to a pipe net that exists. This is accessible in most translation keys, including all the comps.
+
+* `NETAMOUNTSTORED` - the total amount of resource stored across the pipe net, formatted.
+* `NETAMOUNTSTOREDUNFORMATTED` - the total amount of resource stored across the pipe net, with no formatting.
+* `NETPRODUCTION` - net production (or consumption) across the entire pipe net, formatted.
+* `NETPRODUCTIONUNFORMATTED` - net production (or consumption) across the entire pipe net, with no formatting.
