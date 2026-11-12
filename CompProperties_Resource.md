@@ -9,6 +9,10 @@ Below, an example of the comp, the building do not need to tick.
   <pipeNet>TestNet</pipeNet>
   <!-- If you plan on using the premade sustainer methods -->
   <sustainer>SoundDef</sustainer>
+  <!-- If the basic inspect string data should be displayed or not. -->
+  <!-- This includes: not connected, stored amount, production data, and god mode data. -->
+  <!-- This can be useful if applying multiple different resource comps on a single building. -->
+  <displayBasicInspectStringData>true</displayBasicInspectStringData>
 </li>
 ```
 
